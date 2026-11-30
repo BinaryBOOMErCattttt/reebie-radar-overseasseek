@@ -2,8 +2,6 @@ name: overseas-collect
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
   schedule:
     # Every 2 hours. GitHub may delay scheduled jobs; this is a batch sync, not real-time.
     - cron: '0 */2 * * *'
