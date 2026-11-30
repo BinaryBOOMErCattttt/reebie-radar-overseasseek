@@ -17,10 +17,8 @@ const UA = 'freebie-radar-overseas/0.1 (+https://github.com/BinaryBOOMErCattttt/
 
 const sources = [
   { id: 'ozbargain', name: 'Ozbargain', type: 'rss', url: 'https://www.ozbargain.com.au/feed', kindHint: 'deal', categoryHint: 'goods' },
-  { id: 'lowendtalk', name: 'LowEndTalk Offers', type: 'rss', url: 'https://lowendtalk.com/categories/offers/feed.rss', kindHint: 'deal', categoryHint: 'vps' },
-  { id: 'freestufftimes', name: 'FreeStuffTimes', type: 'rss', url: 'https://www.freestufftimes.com/feed', kindHint: 'freebie', categoryHint: 'other' },
-  { id: 'slickdeals-free', name: 'Slickdeals Free', type: 'rss', url: 'https://slickdeals.net/newsearch.php?rss=1&searcharea=deals&searchin=first&q=free', kindHint: 'deal', categoryHint: 'goods' },
-  { id: 'reddit-freebies', name: 'Reddit r/freebies', type: 'rss', url: 'https://www.reddit.com/r/freebies/new/.rss', kindHint: 'freebie', categoryHint: 'other' },
+  { id: 'lowendbox', name: 'LowEndBox', type: 'rss', url: 'https://lowendbox.com/feed/', kindHint: 'deal', categoryHint: 'vps' },
+  { id: 'freebieshark', name: 'Freebieshark', type: 'rss', url: 'https://www.freebieshark.com/feed/', kindHint: 'freebie', categoryHint: 'other' },
   { id: 'gamerpower', name: 'GamerPower', type: 'json', url: 'https://www.gamerpower.com/api/giveaways?platform=pc', kindHint: 'freebie', categoryHint: 'game' },
 ];
 
