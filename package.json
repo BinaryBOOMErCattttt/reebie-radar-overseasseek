@@ -1,0 +1,13 @@
+{
+  "name": "freebie-radar-overseas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Overseas feed collector for freebie-radar (GitHub Actions + local ingest)",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "probe": "node scripts/collect.mjs --probe",
+    "pull": "node scripts/pull-overseas.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-11-30T12:00:25.082Z",
+  "sources": [
+    {
+      "source": "ozbargain",
+      "name": "Ozbargain",
+      "ok": true,
+      "count": 20,
+      "ms": 1892
+    },
+    {
+      "source": "lowendtalk",
+      "name": "LowEndTalk Offers",
+      "ok": true,
+      "count": 40,
+      "ms": 1250
+    },
+    {
+      "source": "freestufftimes",
+      "name": "FreeStuffTimes",
+      "ok": false,
+      "count": 0,
+      "ms": 869,
+      "error": "HTTP 403"
+    },
+    {
+      "source": "slickdeals-free",
+      "name": "Slickdeals Free",
+      "ok": false,
+      "count": 0,
+      "ms": 564,
+      "error": "HTTP 403"
+    },
+    {
+      "source": "reddit-freebies",
+      "name": "Reddit r/freebies",
+      "ok": false,
+      "count": 0,
+      "ms": 10198,
+      "error": "fetch failed"
+    },
+    {
+      "source": "gamerpower",
+      "name": "GamerPower",
+      "ok": true,
+      "count": 40,
+      "ms": 1314
+    }
+  ]
+}
