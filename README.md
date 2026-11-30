@@ -1,4 +1,4 @@
-# freebie-radar-overseas
+﻿# freebie-radar-overseas
 
 GitHub Actions acts as the overseas collector for a local **freebie-radar** instance.
 
@@ -31,7 +31,7 @@ Content-Type: application/json
 {"name":"Overseas Collector","url":"https://www.ozbargain.com.au/feed","intervalSec":7200}
 ```
 
-The generated id is normally `rss-overseas-collector`; set it as
+The generated id is normally `rss-overseas`; set it as
 `OVERSEAS_SOURCE_ID` if it differs.
 
 ## 2. Local puller
@@ -40,7 +40,7 @@ The generated id is normally `rss-overseas-collector`; set it as
 OVERSEAS_URL=https://raw.githubusercontent.com/BinaryBOOMErCattttt/reebie-radar-overseasseek/main/data/overseas.json \
 RADAR_URL=http://127.0.0.1:8788 \
 INGEST_TOKEN=<random-token> \
-OVERSEAS_SOURCE_ID=rss-overseas-collector \
+OVERSEAS_SOURCE_ID=rss-overseas \
 node scripts/pull-overseas.mjs
 ```
 
