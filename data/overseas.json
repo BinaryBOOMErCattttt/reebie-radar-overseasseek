@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-01T21:10:18.438Z",
+  "generatedAt": "2026-12-01T23:10:20.546Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986941",
+          "url": "https://www.ozbargain.com.au/node/986941",
+          "title": "12 Days of Deals [Day 1]: Sony 85\" BRAVIA 3 II 4K Google TV $2,199.99 Delivered (Save $1,300) + More @ Costco [Membership Req]",
+          "summary": "Costco's 12 Days of Deals has kicked off, with some decent savings on Day 1. Note: Will update this deal as they come everyday The standout deal is the Sony 85\" BRAVIA 3 II 4K Google TV … ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 09:18:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/986933",
           "url": "https://www.ozbargain.com.au/node/986933",
@@ -20,9 +32,21 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986930",
           "url": "https://www.ozbargain.com.au/node/986930",
-          "title": "[PS5] Death Stranding 2: On The Beach $32.98 + Delivery ($0 with Prime/ $59 Spend) @ Amazon Germany via AU",
+          "title": "[PS5] Death Stranding 2: On The Beach $32.98 + Delivery ($0 with Prime/$59 Spend) @ Amazon Germany via AU",
           "summary": "Dropped price from $48.11 during BF from DE, it was also $57 from AU. Note: This is part of PS Plus Extra/Deluxe. Allow ~ 2 weeks for delivery. Free delivery with $59 spend or Amazon Prime … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 07:17:05 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986928",
+          "url": "https://www.ozbargain.com.au/node/986928",
+          "title": "Gooloo GP2000 2000A Portable Jump Starter $55.99 with Code @ Gooloo eBay",
+          "summary": "GOOLOO is dropping the GP2000 jump starter to $55.99 with eBay code CBTDEC20 (usually listed at $69.99). The code runs 1-11 Dec. Specs: - 2000A peak, 12V, suits petrol engines up to 8.0L and diesel … ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 07:01:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -186,11 +210,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/986835",
-          "url": "https://www.ozbargain.com.au/node/986835",
-          "title": "$5 Standard Movie Tickets (Limit 4,000 Tickets, Max 2 Per Person) @ Toyota Go",
-          "summary": "Just got an email from ToyotaGo - $5 movie tickets - expires 18 December 2026 - cheap way to enjoy the new Avengers Movie. Come aboard and leave the boredom behind, here’s your ticket to … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 15:09:57 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/986842",
+          "url": "https://www.ozbargain.com.au/node/986842",
+          "title": "TP-Link Tapo H500 Smart HomeBase $159 Delivered @ Telstra",
+          "summary": "Expandable Local Storage, No Monthly Fee: Delivers massive, secure, and free local storage with a built-in 16GB eMMC, expandable up to 16TB via an HDD/SDD drive. Enhanced AI Detection: Provides … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 15:32:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Flashforge Creator 5 Pro 3D Printer $879.20 Delivered @ Flashforge 3D ebay",
           "summary": "Was checking this deal https://www.ozbargain.com.au/node/984900 and noticed the Pro comes to AU $879.20 with the discount code CBTDEC20. It worked for me. ]]>",
           "publishedAt": "Tue, 01 Dec 2026 12:21:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986792",
-          "url": "https://www.ozbargain.com.au/node/986792",
-          "title": "Google Pixel 11 Pro 256GB $848.88 on Repayment Plan + $15/Month off SIM Plan for 12 Months + $500 Trade-in Credit @ Telstra",
-          "summary": "Similar to previous deals, Telstra is offering discounted Google Pixel 11 Pro handsets on repayments and bonus trade-in credit. Storage Price (device repayment total) Price (device + one … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 11:34:05 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986787",
-          "url": "https://www.ozbargain.com.au/node/986787",
-          "title": "20% off Minimum $20 Order (App Only, Pickup Only) @ Hungry Jack’s",
-          "summary": "20% off via the Hungry Jacks app is back with a minimum $20 spend. However the hack still works to get around this. '20% off app orders' available between 01.12.26 and 14.12.26. Minimum … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 11:13:52 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/tryazon-favorite-finds-sweepstakes-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/tryazon-favorite-finds-sweepstakes-5-winners.html",
+          "title": "Tryazon “Favorite Finds” Sweepstakes (5 Winners)",
+          "summary": "5 winners will each score up to $100 toward anything on their holiday wishlist! GOOD LUCK! 🎉🎁 The post Tryazon “Favorite Finds” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 23:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/gift-ideas-for-pets-4.html",
+          "url": "https://www.freebieshark.com/2026/12/gift-ideas-for-pets-4.html",
+          "title": "Gift Ideas for Pets",
+          "summary": "If your furry friends are family – this one is for you! Santa can drop down the chimney to offer […] The post Gift Ideas for Pets appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 22:30:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/popular-woodworking-december-to-remember-sweepstakes-24-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/popular-woodworking-december-to-remember-sweepstakes-24-winners.html",
+          "title": "Popular Woodworking “December to Remember” Sweepstakes (24 Winners)",
+          "summary": "I would love to see some FreebieSharkers win a new woodworking prize every day this December! GOOD LUCK! 🎉🪨 The post Popular Woodworking “December to Remember” Sweepstakes (24 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 22:00:15 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-208.html",
+          "url": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-208.html",
+          "title": "TikTok Made Me Buy It – Viral TikTok Products",
+          "summary": "TikTok definitely influences us in a lot of ways. You may find yourself humming a popular song, trying a trend, […] The post TikTok Made Me Buy It – Viral TikTok Products appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 21:30:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/ripple-street-possible-free-blue-buffalo-dental-chews.html",
           "url": "https://www.freebieshark.com/2026/12/ripple-street-possible-free-blue-buffalo-dental-chews.html",
           "title": "Ripple Street: Possible FREE Blue Buffalo Dental Chews",
@@ -717,54 +765,6 @@
           "title": "ECOS “Healthy Kitchen” Instagram Giveaway",
           "summary": "Don’t miss your chance at a Staub French oven and ECOS plant-based cleaning products this holiday season! GOOD LUCK! 🎉🍳 The post ECOS “Healthy Kitchen” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 30 Nov 2026 22:00:14 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/11/amazon-sharkys-top-10-deals-54.html",
-          "url": "https://www.freebieshark.com/2026/11/amazon-sharkys-top-10-deals-54.html",
-          "title": "Amazon: Sharky’s Top 10 Deals",
-          "summary": "Amazon is definitely Sharky’s go-to for everything from laundry soap to board games, kitchen storage to summer clothing, and unique […] The post Amazon: Sharky’s Top 10 Deals appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 21:30:55 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/11/capitol-music-lauren-daigle-christmas-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/11/capitol-music-lauren-daigle-christmas-sweepstakes.html",
-          "title": "Capitol Music “Lauren Daigle Christmas” Sweepstakes",
-          "summary": "A signed Lauren Daigle vinyl, holiday treats, tour merch, and more could all be yours this Christmas season. GOOD LUCK! 🎉🎄 The post Capitol Music “Lauren Daigle Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 21:00:14 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/11/featherweight-shop-christmas-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/11/featherweight-shop-christmas-sweepstakes.html",
-          "title": "Featherweight Shop “Christmas” Sweepstakes",
-          "summary": "Don't miss your chance at a $3,150 Singer Featherweight sewing machine bundle this holiday season! GOOD LUCK! 🎉🧵 The post Featherweight Shop “Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 20:00:14 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/11/ole-red-family-friendly-orlando-flyaway-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/11/ole-red-family-friendly-orlando-flyaway-sweepstakes.html",
-          "title": "Ole Red “Family Friendly Orlando Flyaway” Sweepstakes",
-          "summary": "The holidays just got more magical with a chance at a fully loaded Orlando trip for the whole family! GOOD LUCK! 🎉✨ The post Ole Red “Family Friendly Orlando Flyaway” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 19:00:14 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
