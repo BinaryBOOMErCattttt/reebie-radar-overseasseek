@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-01T01:10:21.441Z",
+  "generatedAt": "2026-12-01T03:10:24.165Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986812",
+          "url": "https://www.ozbargain.com.au/node/986812",
+          "title": "10 Pieces Wicked Boneless for $10.95 Pickup @ KFC (Online/App Order Required)",
+          "summary": "10 Wicked Boneless for $10.95 is on again for Wicked Wednesday at KFC. Valid for app/online pickup orders until 10pm. ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 13:01:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986807",
+          "url": "https://www.ozbargain.com.au/node/986807",
+          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 Delivered (Was $220) @ Coles Mobile",
+          "summary": "Coles Mobile 175GB 365 Day Prepaid Plan $149 (Was $220) – eSIM Available Pretty decent deal from Coles Mobile, works out to just $12.42 a month with around 14.6GB of data per month if you spread … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 12:46:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986802",
+          "url": "https://www.ozbargain.com.au/node/986802",
+          "title": "Flashforge Creator 5 Pro 3D Printer $879.20 Delivered @ Flashforge 3D ebay",
+          "summary": "Was checking this deal https://www.ozbargain.com.au/node/984900 and noticed the Pro comes to AU $879.20 with the discount code CBTDEC20. It worked for me. ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 12:21:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/986792",
           "url": "https://www.ozbargain.com.au/node/986792",
@@ -35,30 +71,6 @@
           "title": "[PC, Steam] Silent Hill f $27.98 (72% off), Silent Hill f + Silent Hill 2 Dual Pack $50.73 (65% off) @ Steam",
           "summary": "ATL for this classic??? Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror. The Dual Pack … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 09:56:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986737",
-          "url": "https://www.ozbargain.com.au/node/986737",
-          "title": "Shark MessMaster Portable Wet/Dry Vacuum $63.99 Delivered @ Amazon AU",
-          "summary": "Apply $5.01 coupon Features: SELF-CLEANING CONVENIENCE: Rinse and Ready means your vacuum can rinse itself in seconds ; Just vacuum up a cup of water, and clean out the hose and dust bin … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 09:43:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986727",
-          "url": "https://www.ozbargain.com.au/node/986727",
-          "title": "10-25% off selected Qantas/American Airlines Economy Classic Flight Rewards",
-          "summary": "Spotted on Point Hacks – a small flash sale with 10-25% off some Qantas and American Airlines reward flights. Economy only and only during specified months. Fees and taxes not included or … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 09:17:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -114,18 +126,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/986707",
-          "url": "https://www.ozbargain.com.au/node/986707",
-          "title": "GL.iNet Flint 2 (GL-MT6000) Wi-Fi 6 Router US$75.75 (~A$114.34) AU Stock Delivered @ GL-iNet Overseas Store AliExpress",
-          "summary": "Missed out on the Flint 2 specials during Black Friday? It's back and even cheaper for Cyber Monday. AU$ based on current Mastercard rate at time of posting. Apply AUBF90 at checkout for US$17 … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 05:16:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/986706",
           "url": "https://www.ozbargain.com.au/node/986706",
           "title": "[Pre Order] My27 Zeekr 7GT Free Colour + Charger + 2 Services + Gift from $55,900 + on-Roads @ Zeekr Australia",
@@ -167,6 +167,18 @@
           "title": "$10 off $200 Spend in 1 Transaction on Eligible Items with Mastercard @ Amazon AU",
           "summary": "Receive $10 off when you spend $200 or more in one transaction on eligible items on Amazon.com.au or in the Amazon app, use the promotion code MCAMZ10 at the checkout, and use an eligible Mastercard … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 00:28:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986685",
+          "url": "https://www.ozbargain.com.au/node/986685",
+          "title": "Dyson OnTrac ANC Over-Ear Wireless Headphones $99 + Delivery @ BIG W Online via BIG W Market",
+          "summary": "Delivery only, Not available instore Weight 0.451 kg Dyson OnTrac CNC Aluminium Dyson OnTrac Slimline case USBC Charging cable ]]>",
+          "publishedAt": "Mon, 30 Nov 2026 22:11:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Free 3-4 Months of Amazon Music Unlimited @ Amazon Music",
           "summary": "Alright babes, I found a little gem and had to share before someone accuses me of gatekeeping the good stuff. 😉 So… I wandered over here: https://music.amazon.com.au/unlimited/signup Note: … ]]>",
           "publishedAt": "Mon, 01 Dec 2025 17:35:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986577",
-          "url": "https://www.ozbargain.com.au/node/986577",
-          "title": "Anker EverFrost Powered Cooler 30 (Battery Included) $399 Delivered @ Anker Solix AU",
-          "summary": "Hi OzBargainers, We’re back with another limited offer from Anker SOLIX AU. This time it’s the Anker EverFrost Powered Cooler 30 — a battery-powered cooler built for camping, road trips and … ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 14:16:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/11/florida-panthers-yuengling-flyaway-sweepstakes-fl-only.html",
+          "url": "https://www.freebieshark.com/2026/11/florida-panthers-yuengling-flyaway-sweepstakes-fl-only.html",
+          "title": "Florida Panthers “Yuengling Flyaway” Sweepstakes (FL Only)",
+          "summary": "One lucky Florida fan could win a flyaway trip to Philly to catch the Panthers live! GOOD LUCK! 🎉🏒 The post Florida Panthers “Yuengling Flyaway” Sweepstakes (FL Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 02:16:31 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/11/half-price-books-seasons-readings-sweepstakes-5-winners-2.html",
           "url": "https://www.freebieshark.com/2026/11/half-price-books-seasons-readings-sweepstakes-5-winners-2.html",
@@ -753,18 +765,6 @@
           "title": "Texas A&M “Scratch & Win” Sweepstakes (Texas Only)",
           "summary": "A $5,000 Visa gift card or signed Aggies gear could be yours with this Texas A&M giveaway! GOOD LUCK! 🎉🏈 The post Texas A&M “Scratch & Win” Sweepstakes (Texas Only) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sun, 29 Nov 2026 22:00:06 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/11/lunchbox-packs-lunch-is-on-us-sweepstakes-8-winners.html",
-          "url": "https://www.freebieshark.com/2026/11/lunchbox-packs-lunch-is-on-us-sweepstakes-8-winners.html",
-          "title": "Lunchbox Packs “Lunch Is On Us” Sweepstakes (8 Winners)",
-          "summary": "Eight winners will score up to $250 in Lunchbox Packs goodies, so many chances to win! GOOD LUCK! 🎉🍽️ The post Lunchbox Packs “Lunch Is On Us” Sweepstakes (8 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 29 Nov 2026 21:00:43 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
