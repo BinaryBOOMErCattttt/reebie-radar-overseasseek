@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-01T03:10:24.165Z",
+  "generatedAt": "2026-12-01T04:24:13.435Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/986820",
+          "url": "https://www.ozbargain.com.au/node/986820",
+          "title": "Corsair K70 Core TKL Wireless RGB MLX Red V2 Switch Mechanical Gaming Keyboard $129 (RRP $249) + Delivery ($0 C&C) @ Centre Com",
+          "summary": "Features: Space-Saving Tenkeyless Layout: The compact tenkeyless footprint fits in tight gaming setups and leaves more room for sweeping mouse movements Pre-Lubed MLX Red v2 Switches: Pre-lubricated … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 13:33:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/986812",
           "url": "https://www.ozbargain.com.au/node/986812",
           "title": "10 Pieces Wicked Boneless for $10.95 Pickup @ KFC (Online/App Order Required)",
           "summary": "10 Wicked Boneless for $10.95 is on again for Wicked Wednesday at KFC. Valid for app/online pickup orders until 10pm. ]]>",
           "publishedAt": "Tue, 01 Dec 2026 13:01:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986808",
+          "url": "https://www.ozbargain.com.au/node/986808",
+          "title": "China Southern to Amsterdam, Budapest, Frankfurt, London & Madrid Return: MEL - Madrid from $1,169 @ Google Flights",
+          "summary": "Some pretty nice prices to Europe - especially in the current market. The Sydney to Budapest route was cheaper on Turkish Airlines, so have included that link above. All other flights are on China … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 12:56:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -44,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986792",
           "url": "https://www.ozbargain.com.au/node/986792",
-          "title": "Google Pixel 11 Pro 256GB with Trade-in & 50GB $62/Month Plan for 1-Month: $410.88 Delivered @ Telstra",
+          "title": "Google Pixel 11 Pro 256GB $848.88 on a Phone Repayment Plan + $15/Month off Plan for 12 Months + $500 Trade-in Credit @ Telstra",
           "summary": "Similar to previous deals, Telstra is offering discounted Google Pixel 11 Pro handsets on repayments and bonus trade-in credit. Storage Price (device repayment total) Price (device + one … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 11:34:05 +1100",
           "kindHint": "deal",
@@ -66,21 +90,9 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/986747",
-          "url": "https://www.ozbargain.com.au/node/986747",
-          "title": "[PC, Steam] Silent Hill f $27.98 (72% off), Silent Hill f + Silent Hill 2 Dual Pack $50.73 (65% off) @ Steam",
-          "summary": "ATL for this classic??? Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror. The Dual Pack … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 09:56:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/986723",
           "url": "https://www.ozbargain.com.au/node/986723",
-          "title": "Sungrid 20A Mppt Solar Controller with LifePo4 | $16 + Delivery @saltycaptain",
+          "title": "Sungrid 20A MPPT Solar Controller (with LiFePO4 Charging Profile) $16 + Delivery @ Salty Captain",
           "summary": "Great small MPPT with LifePo4 charging profile. Crazy price, same OEM is $40+ anywhere else. Same product as this, which I own and is perfectly fine: … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 08:41:16 +1100",
           "kindHint": "deal",
@@ -167,18 +179,6 @@
           "title": "$10 off $200 Spend in 1 Transaction on Eligible Items with Mastercard @ Amazon AU",
           "summary": "Receive $10 off when you spend $200 or more in one transaction on eligible items on Amazon.com.au or in the Amazon app, use the promotion code MCAMZ10 at the checkout, and use an eligible Mastercard … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 00:28:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986685",
-          "url": "https://www.ozbargain.com.au/node/986685",
-          "title": "Dyson OnTrac ANC Over-Ear Wireless Headphones $99 + Delivery @ BIG W Online via BIG W Market",
-          "summary": "Delivery only, Not available instore Weight 0.451 kg Dyson OnTrac CNC Aluminium Dyson OnTrac Slimline case USBC Charging cable ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 22:11:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
