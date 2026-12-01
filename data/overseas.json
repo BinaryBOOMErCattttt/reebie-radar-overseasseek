@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-01T04:24:13.435Z",
+  "generatedAt": "2026-12-01T05:10:18.832Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986845",
+          "url": "https://www.ozbargain.com.au/node/986845",
+          "title": "Bottomless Churros (for 2-Hour Sitting) Every Tuesdays from 6pm $14.95 Per Person @ San Churro",
+          "summary": "i just received this message, and found out to be every Tuesday. link doesn't show the deal, but i saw it on their FB page as well. Unlimited Churros for $14.95 Every Tuesday San Churro’s … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 15:46:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/986835",
+          "url": "https://www.ozbargain.com.au/node/986835",
+          "title": "$5 Standard Movie Tickets @ Toyota Go",
+          "summary": "Just got an email from ToyotaGo - $5 movie tickets - expires 18 December 2026 - cheap way to enjoy the new Avengers Movie. Come aboard and leave the boredom behind, here’s your ticket to … ]]>",
+          "publishedAt": "Tue, 01 Dec 2026 15:09:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/986820",
           "url": "https://www.ozbargain.com.au/node/986820",
@@ -68,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986792",
           "url": "https://www.ozbargain.com.au/node/986792",
-          "title": "Google Pixel 11 Pro 256GB $848.88 on a Phone Repayment Plan + $15/Month off Plan for 12 Months + $500 Trade-in Credit @ Telstra",
+          "title": "Google Pixel 11 Pro 256GB $848.88 on Repayment Plan + $15/Month off SIM Plan for 12 Months + $500 Trade-in Credit @ Telstra",
           "summary": "Similar to previous deals, Telstra is offering discounted Google Pixel 11 Pro handsets on repayments and bonus trade-in credit. Storage Price (device repayment total) Price (device + one … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 11:34:05 +1100",
           "kindHint": "deal",
@@ -128,7 +152,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986708",
           "url": "https://www.ozbargain.com.au/node/986708",
-          "title": "Free Large Frozen Coke at McDonald's via MyMacca's App",
+          "title": "Free Large Frozen Coke @ McDonald's via MyMacca's App",
           "summary": "Enjoy a free Large Frozen Coke in the MyMaccas App. Doesn’t appear to have a minimum spend . Could be targeted … decent expiry period of 18 December 2026. Terms of this Offer Redeem the offer by … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 06:08:37 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "Discount Vouchers Valid from 1st December 2026 to 26th January 2027 (Excludes TAS, NT & ACT) @ Hungry Jack's",
           "summary": "More or less the same as last coupon, with a 10c increase on the Classic Jack's Fried Chicken Meal. Valid only at participating Hungry Jack's Stores. One voucher per customer, per … ]]>",
           "publishedAt": "Mon, 30 Nov 2026 19:26:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986633",
-          "url": "https://www.ozbargain.com.au/node/986633",
-          "title": "½ Price: Cobram Estate Extra Virgin Olive Oil 750mL $12.50 at Coles + 197 More @ Coles and Woolworths",
-          "summary": "This very popular olive oil deal from 5 weeks ago is back at ½ price but this time at Coles. Catalogue Half-Price Report - 2026-12-02 Valid from Wed 2 December to Tue 8 December. Taken from the … ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 17:50:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/937866",
-          "url": "https://www.ozbargain.com.au/node/937866",
-          "title": "Free 3-4 Months of Amazon Music Unlimited @ Amazon Music",
-          "summary": "Alright babes, I found a little gem and had to share before someone accuses me of gatekeeping the good stuff. 😉 So… I wandered over here: https://music.amazon.com.au/unlimited/signup Note: … ]]>",
-          "publishedAt": "Mon, 01 Dec 2025 17:35:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
