@@ -1,15 +1,39 @@
 {
-  "generatedAt": "2026-12-02T07:10:25.554Z",
+  "generatedAt": "2026-12-02T09:10:20.219Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/987041",
+          "url": "https://www.ozbargain.com.au/node/987041",
+          "title": "[PC, VR, Steam] Free - STARVAULT VR @ Steam",
+          "summary": "Starvault VR is the first true VR MOBA shooter, blending classic MOBA strategy with explosive hero-shooter action. Squad up, master unique heroes, unlock insane skins, and jump into intense 5v5 … ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 19:07:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987028",
+          "url": "https://www.ozbargain.com.au/node/987028",
+          "title": "6 Days of Deals for DashPass Members (e.g. Oporto 50% off Chicken Rappa Strip Box) @ DoorDash",
+          "summary": "DashPass Holiday Haul - A new gift unlocks every day until 6 Dec and is only valid for that day at participating locations. Only for DashPass members and only for delivery. The offer may only appear … ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 18:18:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987026",
           "url": "https://www.ozbargain.com.au/node/987026",
           "title": "Westpac - $50 Cashback for 30 x $3+ Debit Card Purchases",
-          "summary": "Targeted Westpac offer: Get $50 cashback when you make 30 eligible debit card purchases of $3+ between 1–31 December 2026. Minimum transaction: $3 Online and in-store purchases count Apple Pay / … ]]>",
+          "summary": "How it works. Use your eligible debit card to make 30 eligible purchases of $3 or more between 1-31 December 2026. We’ll keep track and you’ll get $50 cashback deposited directly into your linked … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 17:36:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -44,8 +68,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986997",
           "url": "https://www.ozbargain.com.au/node/986997",
-          "title": "Increased Trade-in bonus for consoles | PS5 digital $585+ | Xbox Series X $801+ | Switch 2 $486+ | @ EB Games",
-          "summary": "Prices listed in title are cash - full list of console value in link. ]]>",
+          "title": "Increased Trade-in for Consoles: PS5 Digital $585 Cash / $650 Credit, Xbox Series X 1TB $801/$890, Switch 2 $486/$540 @ EB Games",
+          "summary": "Full list of console value in link. Trade for cash not available in WA. EB Trade policy applies. Consoles, controller and all components must be included and in good, working, resalable condition. … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 15:25:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -68,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/986983",
           "url": "https://www.ozbargain.com.au/node/986983",
-          "title": "2000 Bonus Flybuys Points w/ Minimum 2000 Points Redemption in Store @ Bunnings Warehouse (Activation Required)",
+          "title": "Redeem Minimum 2000 Flybuys Points in-Store, Get 2000 Bonus Flybuys Points @ Bunnings Warehouse (Activation Required)",
           "summary": "Might be targeted. Works out to basically be a free $10 discount with minimum $10 spend. Earn 2,000 bonus points on your shop when you activate this offer, shop in-store at Bunnings Warehouse, scan … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 13:58:19 +1100",
           "kindHint": "deal",
@@ -107,18 +131,6 @@
           "title": "50% off RRP on Selected Bose Products @ MYER",
           "summary": "50% RRP on Selected Bose Products at Myer. some good deals to be had BOSE Smart Ultra Soundbar - $749.98 - Out of Stock Online BOSE Ultra Open Earbuds - $224.98 BOSE Sound Link Micro Portable … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 12:46:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986965",
-          "url": "https://www.ozbargain.com.au/node/986965",
-          "title": "LEGO 10954 DUPLO Number Train Toy $18, LEGO 11217 Bluey Brick-Built Family $49 + Delivery ($0 Prime/$59+) @ Amazon AU / Target",
-          "summary": "LEGO DUPLO My First Number Train 10954 $18 Learn to Count Building Toy, Learning & Education Kids Toy, Educational Number Blocks Train Helps Preschoolers Learn Counting, Baby and Toddler Toy … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 11:58:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Bundaberg Diet Ginger Beer 12 x 375ml $14.99 ($12.84 Sub & Save EXPIRED) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
           "summary": "ATL? - just spotted $6.55 coupon - even cheaper with S&S.. Going to stock up. Features: Offers the same great taste with fewer calories Real Aussie Ginger Brewed over 3 days … ]]>",
           "publishedAt": "Tue, 01 Dec 2026 22:13:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986895",
-          "url": "https://www.ozbargain.com.au/node/986895",
-          "title": "Fanxiang S101Q 4TB 2.5\" SATA III SSD $383.99 Delivered @ fanxiang-online-store (eBay)",
-          "summary": "Spotted this after seeing Twboy's post on the 1TB Fanxiang M.2 SATA drive using the same CBTDEC20 code. Thanks for the heads up. Edit: Just to clarify, this is a standard 2.5\" SATA drive, … ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 21:32:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
