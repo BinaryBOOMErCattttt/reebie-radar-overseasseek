@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-02T23:10:28.264Z",
+  "generatedAt": "2026-12-02T23:43:08.435Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987109",
+          "url": "https://www.ozbargain.com.au/node/987109",
+          "title": "Doritos Original/Cheese 380g, Smiths Original/S&V 380g $4.25 ($3.82 S&S / [Prime] 2 for $7.22) + Delivery ($0 Prime) @ Amazon AU",
+          "summary": "Price matching 1/2 price Coles $4.25 special + extra 10% off with subscribe & save. You can also get a further 5% off buying 2 or more (add 2 at $4.25 to your cart, then activate subscribe & … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 09:31:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987108",
           "url": "https://www.ozbargain.com.au/node/987108",
@@ -203,18 +215,6 @@
           "title": "Gaming PC: RX 9070 XT, 7800X3D, 32GB CL30 RAM, 1TB G4 SSD, B850, 750W Gold PSU $3119+ Del ($0 Headset with VIC C&C) @ Evatech",
           "summary": "Very possibly the last OzBargain deal post of the year from us as we roll into the end of year! Much ❤️ for the support all throughout the years [with many more to come!] Grab it while it's … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 15:23:20 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986983",
-          "url": "https://www.ozbargain.com.au/node/986983",
-          "title": "Redeem Minimum 2000 Flybuys Points in-Store, Get 2000 Bonus Flybuys Points @ Bunnings Warehouse (Activation Required)",
-          "summary": "Might be targeted. Works out to basically be a free $10 discount with minimum $10 spend. Earn 2,000 bonus points on your shop when you activate this offer, shop in-store at Bunnings Warehouse, scan … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 13:58:19 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
