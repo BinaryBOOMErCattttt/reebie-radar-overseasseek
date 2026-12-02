@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:10:22.219Z",
+  "generatedAt": "2026-12-02T15:10:35.073Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -20,7 +20,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987068",
           "url": "https://www.ozbargain.com.au/node/987068",
-          "title": "Get 50% off 2 Months of Apple Music [Existing Customers]",
+          "title": "Customer Retention Offer: 50% off Apple Music Subscription Fees for Next 2 Months @ Apple Music",
           "summary": "Bit of an odd one, I got an email from Spotify asking me to come back, 2 Months for $7.99 which itself is a better deal then the 50% off Apple Music, Never the less I went into my Apple account, … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 22:35:37 +1100",
           "kindHint": "deal",
@@ -496,6 +496,18 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/mamma-mia-12-days-of-christmas-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/mamma-mia-12-days-of-christmas-sweepstakes-12-winners.html",
+          "title": "MAMMA MIA! “12 Days of Christmas” Sweepstakes (12 Winners)",
+          "summary": "Win a bundle of exclusive MAMMA MIA! prizes across 12 festive days, with 12 winners total! GOOD LUCK! 🎉🎁 The post MAMMA MIA! “12 Days of Christmas” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 14:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/bhg-winner-wonderland-sweepstakes-31-winners.html",
           "url": "https://www.freebieshark.com/2026/12/bhg-winner-wonderland-sweepstakes-31-winners.html",
           "title": "BHG “Winner Wonderland” Sweepstakes (31 Winners)",
@@ -758,24 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/swig-life-tis-the-season-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/swig-life-tis-the-season-instagram-giveaway.html",
-          "title": "Swig Life “‘Tis The Season” Instagram Giveaway",
-          "summary": "A $500 Swig Life drinkware gift card could be yours this holiday season, enter now! GOOD LUCK! 🎉🎁 The post Swig Life “‘Tis The Season” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 12:20:36 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+          "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+          "title": "Overclocked: A History of Violence (GOG) Giveaway",
+          "summary": "Claim Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+          "publishedAt": "2026-12-02 09:06:34",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$14.99",
+            "platforms": "PC, GOG, DRM-Free"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
           "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
@@ -1359,21 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "url": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "title": "Idle Champions Lae'zel Key Giveaway",
-          "summary": "Claim your free Idle Champions Lae'zel Key and unlock the Champion Lae'zel and Three Gold Lae'zel Chests. Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
-          "publishedAt": "2026-04-16 12:32:43",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e10f2ba97f6.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
           }
         }
       ]
