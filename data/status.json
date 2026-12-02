@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-02T21:10:20.415Z",
+  "generatedAt": "2026-12-02T23:10:28.264Z",
   "sources": [
     {
       "source": "ozbargain",
       "name": "Ozbargain",
       "ok": true,
       "count": 20,
-      "ms": 1198
+      "ms": 494
     },
     {
       "source": "lowendbox",
       "name": "LowEndBox",
       "ok": true,
       "count": 20,
-      "ms": 481
+      "ms": 377
     },
     {
       "source": "freebieshark",
       "name": "Freebieshark",
       "ok": true,
       "count": 23,
-      "ms": 2436
+      "ms": 1510
     },
     {
       "source": "gamerpower",
       "name": "GamerPower",
       "ok": true,
       "count": 40,
-      "ms": 496
+      "ms": 315
     }
   ]
 }
