@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-03T03:10:24.599Z",
+  "generatedAt": "2026-12-03T05:10:21.695Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987170",
+          "url": "https://www.ozbargain.com.au/node/987170",
+          "title": "Samsung Galaxy S25 Ultra 256GB $1199.40 Shipped @ Samsung EPP",
+          "summary": "Good price for last year's ultra model. Apologies for the link. I only had the Westpac link and couldn't find a generic EPP link. Only Titanium Black available. You could also use the … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 14:48:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987153",
+          "url": "https://www.ozbargain.com.au/node/987153",
+          "title": "1/2 Price Easy Tiger Wonton or Gyoza 355-455g $5.50 @ Woolworths",
+          "summary": "Back to 1/2 price for your Easy Tiger Wontons + Gyoza @ your Woolworths until next Tuesday. Don't forget you can get a raincheck at Woolworths now if there aren't any at your local store. ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 13:29:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987151",
           "url": "https://www.ozbargain.com.au/node/987151",
@@ -210,35 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987026",
-          "url": "https://www.ozbargain.com.au/node/987026",
-          "title": "$50 Cash Back for 30 x $3+ Debit Card Purchases @ Westpac",
-          "summary": "How it works. Use your eligible debit card to make 30 eligible purchases of $3 or more between 1-31 December 2026. We’ll keep track and you’ll get $50 cashback deposited directly into your linked … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 17:36:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987016",
-          "url": "https://www.ozbargain.com.au/node/987016",
-          "title": "$20 off $100+ Prezzee Groceries or Fuel Swap Gift Cards When Paying with PayPal @ Prezzee",
-          "summary": "Just received an email. Not sure if targeted, but looks like a unique code. Mine starts with PPB and ends in 22A. Spend $100 or more on Grocery and Fuel gift cards and get $20 off with code at … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 16:56:46 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/818657",
-          "url": "https://www.ozbargain.com.au/node/818657",
-          "title": "Bendigo Bank - Ready Credit Card - $0 Annual Fee, 0% International Fee, Travel Insurance",
-          "summary": "Bendigo Bank Ready Credit Card This is a repost from the original deal here: https://www.ozbargain.com.au/node/742184/ Remember OzBargain has their Wiki here for all cards similar to Bendigo … ]]>",
-          "publishedAt": "Wed, 06 Dec 2023 16:40:24 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987028",
+          "url": "https://www.ozbargain.com.au/node/987028",
+          "title": "6 Days of Deals for DashPass Members (e.g. Oporto 50% off Chicken Rappa Strip Box) @ DoorDash",
+          "summary": "DashPass Holiday Haul - A new gift unlocks every day until 6 Dec and is only valid for that day at participating locations. Only for DashPass members and only for delivery. The offer may only appear … ]]>",
+          "publishedAt": "Wed, 02 Dec 2026 18:18:32 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -897,21 +897,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-          "title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
-          "summary": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites filled with rubble, broken concrete, and debris.",
-          "publishedAt": "2026-11-17 08:23:27",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$4.99",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
           "url": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
           "title": "Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway",
@@ -1212,21 +1197,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
-          "title": "Tim-Tim 2: The Almighty Gnome (itch.io) Giveaway",
-          "summary": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
-          "publishedAt": "2026-07-02 09:13:34",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$3.99",
-            "platforms": "PC"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys",
           "url": "https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys",
           "title": "Crystal Saga Nova: Free Gift Pack Keys",
@@ -1374,6 +1344,36 @@
             "source": "gamerpower",
             "worth": "$9.99",
             "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
+          "title": "Star Trek Online: Corruption Gift Pack Key Giveaway",
+          "summary": "Claim your free Star Trek Online: Corruption Gift Pack Key and unlock free in-game items, including 1 Terran Empire Odyssey Outfit, 1 Elite Services Pack, and 1 Small XP Boost. Please note that 5 ARP (Arena Reward Points) are required to claim this key.",
+          "publishedAt": "2026-03-03 12:22:02",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69a718ba231fc.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
+          "url": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
+          "title": "Blade and Soul NEO Anniversary Weapon Skin Key Giveaway",
+          "summary": "Claim your free Blade and Soul NEO Anniversary Weapon Skin Key to unlock a Hot Pink Illusion Weapon Chest and one Character Alteration Voucher. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-02-25 12:08:14",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/699f2c7ebf7f6.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
           }
         }
       ]
