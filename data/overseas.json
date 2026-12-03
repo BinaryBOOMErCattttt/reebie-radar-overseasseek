@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-03T23:10:19.236Z",
+  "generatedAt": "2026-12-03T23:17:27.632Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987323",
+          "url": "https://www.ozbargain.com.au/node/987323",
+          "title": "Razer Ornata V3 Tenkeyless Low Profile Gaming Keyboard Espeon / Umbreon and Pikachu / Eevee Edition $39 + Delivery @ JB Hi-FI",
+          "summary": "Razer Ornata V3 Tenkeyless Low Profile Gaming Keyboard Pikachu / Eevee Edition Key Features Low-profile Keys for an ergonomic gaming experience With slimmer keycaps and shorter switches, enjoy … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 09:55:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987308",
           "url": "https://www.ozbargain.com.au/node/987308",
@@ -227,18 +239,6 @@
           "title": "[Switch] Catan - Console Edition Super Deluxe $8.99 (80% off) @ Nintendo eShop",
           "summary": "I was looking for a board game to play during long holiday, then this one pop up on my feeds. This product Bundle Contents: CATAN® - Console Edition $29.95 CATAN® - Console Edition: Championship … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 12:16:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987139",
-          "url": "https://www.ozbargain.com.au/node/987139",
-          "title": "[Switch, Switch 2, PS5] Bluey’s Happy Snaps (Activity Book or Deluxe Edition) $34 + Delivery ($0 with Prime/$59 Spend) @ Amazon",
-          "summary": "Bluey’s Happy Snaps: Activity Book Edition Switch - Out of Stock Switch 2 - Out of Stock PS5 - Out of Stock Activity Book Edition: Includes a playful 44-page mix of drawing pages and simple … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 12:06:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
