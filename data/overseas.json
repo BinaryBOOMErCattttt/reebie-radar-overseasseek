@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-03T01:10:18.388Z",
+  "generatedAt": "2026-12-03T03:10:24.599Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/987132",
-          "url": "https://www.ozbargain.com.au/node/987132",
-          "title": "[Used] Qantas Group Full Bar Cart 10 Empty Drawers 50,000 Pts or $369 Shipped (Select Areas Only) @ Qantas Wine",
-          "summary": "Just in time for Christmas, Qantas has a deal again on their preloved bar carts, ready for you to relive the elbow-knocking experience at home. Previous deal here. Note the website also has a … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 11:18:31 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987151",
+          "url": "https://www.ozbargain.com.au/node/987151",
+          "title": "Hot Wheels Basic Car Assorted $1 (Save $1) + Delivery ($0 OnePass/C&C/in-Store) @ Kmart",
+          "summary": "$1 hot wheels back at K-Mart. Seems it's an annual thing. ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 13:12:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987144",
+          "url": "https://www.ozbargain.com.au/node/987144",
+          "title": "Halfy Slabs $35, Middy 24 Packs $39, Zero Carb Slabs $47 + Up to 50% Off Merch @ Better Beer",
+          "summary": "Three Day Sale – Halfy Slabs $35, Middy 24 Packs $39, Zero Carb Slabs $47 + Up to 50% Off Merch Better Beer is running a three-day sale from Thursday 3 December to Saturday 5 December 2026. Some … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:33:20 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987142",
+          "url": "https://www.ozbargain.com.au/node/987142",
+          "title": "[Switch] Catan - Console Edition Super Deluxe $8.99 (80% off) @ Nintendo eShop",
+          "summary": "I was looking for a board game to play during long holiday, then this one pop up on my feeds. This product Bundle Contents: CATAN® - Console Edition $29.95 CATAN® - Console Edition: Championship … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:16:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987139",
+          "url": "https://www.ozbargain.com.au/node/987139",
+          "title": "[Switch, Switch 2, PS5] Bluey’s Happy Snaps (Activity Book or Deluxe Edition) $34 + Delivery ($0 with Prime/$59 Spend) @ Amazon",
+          "summary": "Bluey’s Happy Snaps: Activity Book Edition Switch Switch 2 - Out of Stock PS5 Activity Book Edition: Includes a playful 44-page mix of drawing pages and simple activities for kids, along … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:06:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -21,7 +57,7 @@
           "externalId": "https://www.ozbargain.com.au/node/987128",
           "url": "https://www.ozbargain.com.au/node/987128",
           "title": "[Switch 2] Bluey’s Happy Snaps $29 + Delivery ($0 C&C/In-Store) @ BIG W",
-          "summary": "https://www.bigw.com.au/product/bluey-s-happy-snaps-nintendo… Big W - Blueys Happy Snaps switch 2 is $29 (Switch 1 version is at $44). ]]>",
+          "summary": "https://www.bigw.com.au/product/bluey-s-happy-snaps-nintendo… Big W - Blueys Happy Snaps switch 2 is $29 (Switch 1 version is at $44). Edit: switch 1 is also $29 now. Thanks … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 11:09:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -54,18 +90,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987108",
-          "url": "https://www.ozbargain.com.au/node/987108",
-          "title": "12 Days of Deals - Day 2: Dyson r1 Nurovi Robot Vacuum $549.99 Delivered (Save $350) + More @ Costco (Membership Req)",
-          "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 2, with savings of up to 56%. Product Was Now Save Discount Roughneck E-Z Read Tape Measure 3 Piece Set $26.99 … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 09:00:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987107",
           "url": "https://www.ozbargain.com.au/node/987107",
           "title": "[Android] 10% off $25-$100 Uber & Uber Eats, Red Balloon, Event Cinemas, MAC Cosmetics eGift Cards @ Google Play",
@@ -80,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987095",
           "url": "https://www.ozbargain.com.au/node/987095",
-          "title": "Samsung Soundbar HW-Q990H 11.1.4ch Soundbar with Subwoofer & Rear Speaker $949.52 + Delivery @ Samsung Government Store",
+          "title": "Samsung HW-Q990H 11.1.4ch Soundbar with Subwoofer & Rear Speaker $949.52 + Delivery @ Samsung Government Store",
           "summary": "Screenshot Delivery showing $15 for me. Blah blah blah 65\" The Frame 4K Samsung Vision AI Smart TV - Slim Fit Wall Mount included (QA65LS03FAWXXY) for $999 but showing OOS. ]]>",
           "publishedAt": "Thu, 03 Dec 2026 03:13:26 +1100",
           "kindHint": "deal",
@@ -186,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987028",
-          "url": "https://www.ozbargain.com.au/node/987028",
-          "title": "6 Days of Deals for DashPass Members (e.g. Oporto 50% off Chicken Rappa Strip Box) @ DoorDash",
-          "summary": "DashPass Holiday Haul - A new gift unlocks every day until 6 Dec and is only valid for that day at participating locations. Only for DashPass members and only for delivery. The offer may only appear … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 18:18:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987026",
           "url": "https://www.ozbargain.com.au/node/987026",
           "title": "$50 Cash Back for 30 x $3+ Debit Card Purchases @ Westpac",
@@ -227,18 +239,6 @@
           "title": "Bendigo Bank - Ready Credit Card - $0 Annual Fee, 0% International Fee, Travel Insurance",
           "summary": "Bendigo Bank Ready Credit Card This is a repost from the original deal here: https://www.ozbargain.com.au/node/742184/ Remember OzBargain has their Wiki here for all cards similar to Bendigo … ]]>",
           "publishedAt": "Wed, 06 Dec 2023 16:40:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/986997",
-          "url": "https://www.ozbargain.com.au/node/986997",
-          "title": "Increased Trade-in for Consoles: PS5 Digital $585 Cash / $650 Credit, Xbox Series X 1TB $801/$890, Switch 2 $486/$540 @ EB Games",
-          "summary": "Full list of console value in link. Trade for cash not available in WA. EB Trade policy applies. Consoles, controller and all components must be included and in good, working, resalable condition. … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 15:25:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
+          "title": "ATP Tour “Perfect Year of Tennis” Sweepstakes",
+          "summary": "Your shot at a 3-night ATP Tournament trip starts now, enter before December 4! GOOD LUCK! 🎉 The post ATP Tour “Perfect Year of Tennis” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 02:15:28 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/seagrams-escapes-holiday-escape-instagram-giveaway-10-winners.html",
           "url": "https://www.freebieshark.com/2026/12/seagrams-escapes-holiday-escape-instagram-giveaway-10-winners.html",
@@ -753,18 +765,6 @@
           "title": "Gift Ideas for Pets",
           "summary": "If your furry friends are family – this one is for you! Santa can drop down the chimney to offer […] The post Gift Ideas for Pets appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 01 Dec 2026 22:30:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/popular-woodworking-december-to-remember-sweepstakes-24-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/popular-woodworking-december-to-remember-sweepstakes-24-winners.html",
-          "title": "Popular Woodworking “December to Remember” Sweepstakes (24 Winners)",
-          "summary": "I would love to see some FreebieSharkers win a new woodworking prize every day this December! GOOD LUCK! 🎉🪨 The post Popular Woodworking “December to Remember” Sweepstakes (24 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 22:00:15 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
