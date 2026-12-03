@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:10:19.265Z",
+  "generatedAt": "2026-12-03T19:10:19.196Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -95,6 +95,18 @@
           "title": "[PC, Epic] Free - MAFIA HOTEL @ Epic Games",
           "summary": "MAFIA HOTEL is a multiplayer social deduction game for up to 16 players. Talk, lie, accuse, and vote by day, then return to your hotel room at night—where the Mafia may come knocking. Survive the … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 17:23:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987197",
+          "url": "https://www.ozbargain.com.au/node/987197",
+          "title": "50% off Residential Services for 6 Months (from $37.50/M, Select Location) + $110 Cash or Service Credit via Referral @ Starlink",
+          "summary": "Same as the Black Friday offer. Plus new customers get $110 credit or cash back using a referral link. \"Availability and price may vary based on location. This offer is valid for Residential … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 17:17:40 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[Android] 10% off $25-$100 Uber & Uber Eats, Red Balloon, Event Cinemas, MAC Cosmetics eGift Cards @ Google Play",
           "summary": "10% off a few places on Google Play Gift Cards Limit of two per Google Account, per purchase. T&C: Offer valid until December 18, 2026 or while supplies last. Valid for 10% off a digital … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 08:38:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987098",
-          "url": "https://www.ozbargain.com.au/node/987098",
-          "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-          "summary": "SHiFT code for free loot keys in the Borderlands and Wonderlands games: HX6TB-JC9HT-JTJB3-3JTTB-JWCXX Redeem in-game or at shift.gearbox.com. Expires 9/12. Good luck, and happy looting! Reminder … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 06:36:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/ryan-seacrest-italys-treasures-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/ryan-seacrest-italys-treasures-sweepstakes.html",
+          "title": "Ryan Seacrest “Italy’s Treasures” Sweepstakes",
+          "summary": "One lucky winner scores a 12-day trip to Italy for two this holiday season. GOOD LUCK! 🎉✈️ The post Ryan Seacrest “Italy’s Treasures” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 19:00:59 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/kinder-bueno-yes-bueno-instant-win-game-3509-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/kinder-bueno-yes-bueno-instant-win-game-3509-winners.html",
+          "title": "Kinder Bueno “Yes Bueno” Instant Win Game (3,509 Winners)",
+          "summary": "A $50,000 certified check could be yours, plus over 3,500 instant win prizes are up for grabs daily! GOOD LUCK! 🎉🍫 The post Kinder Bueno “Yes Bueno” Instant Win Game (3,509 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 18:00:15 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/extended-stay-12-days-of-holiday-cheer-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/extended-stay-12-days-of-holiday-cheer-sweepstakes-12-winners.html",
+          "title": "Extended Stay “12 Days of Holiday Cheer” Sweepstakes (12 Winners)",
+          "summary": "12 lucky winners will score a $300 Amazon gift card just in time for the holidays! GOOD LUCK! 🎉🎁 The post Extended Stay “12 Days of Holiday Cheer” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 17:25:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/medieval-times-12-days-of-christmas-sweepstakes-120-winners-4.html",
           "url": "https://www.freebieshark.com/2026/12/medieval-times-12-days-of-christmas-sweepstakes-120-winners-4.html",
           "title": "Medieval Times “12 Days of Christmas” Sweepstakes (120 Winners)",
@@ -734,42 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/grizzly-holiday-game-instant-win-game-2635-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/grizzly-holiday-game-instant-win-game-2635-winners.html",
-          "title": "Grizzly “Holiday Game” Instant Win Game (2,635 Winners)",
-          "summary": "The holidays just got more rewarding with 2,635 instant-win prizes up to $500 each, GOOD LUCK! 🎉💰 The post Grizzly “Holiday Game” Instant Win Game (2,635 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 17:00:01 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/cash-app-lightning-lake-sweepstakes-251101-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/cash-app-lightning-lake-sweepstakes-251101-winners.html",
-          "title": "Cash App “Lightning Lake” Sweepstakes (251,101 Winners)",
-          "summary": "Imagine waking up with a whole bitcoin in your wallet, enter now for your shot, with 251,101 winners total! GOOD LUCK! 🎉💰 The post Cash App “Lightning Lake” Sweepstakes (251,101 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 16:00:01 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bass-pro-shops-the-great-outdoors-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/bass-pro-shops-the-great-outdoors-sweepstakes-3-winners.html",
-          "title": "Bass Pro Shops “The Great Outdoors” Sweepstakes (3 Winners)",
-          "summary": "Be one of 3 winners scoring a truck, a boat, or an ATV in this epic outdoor giveaway! GOOD LUCK! 🎉🏕️ The post Bass Pro Shops “The Great Outdoors” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 15:00:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -777,10 +777,25 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.gamerpower.com/open/die-young",
+          "url": "https://www.gamerpower.com/open/die-young",
+          "title": "Die Young (IndieGala) Giveaway",
+          "summary": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+          "publishedAt": "2026-12-03 13:09:24",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$19.99",
+            "platforms": "PC, DRM-Free"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway",
           "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway",
           "title": "World of Warships: Holiday Pack Giveaway",
-          "summary": "Celebrate the holiday season with a free Tier IX warship of your choice, 500 Doubloons, 1,5 Million Credits and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever. New players only!",
+          "summary": "Celebrate the holiday season with a free Tier IX warship of your choice, a bonus bundle and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever. New players only!",
           "publishedAt": "2026-12-03 11:36:51",
           "kindHint": "freebie",
           "categoryHint": "game",
@@ -1359,21 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "url": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "title": "Idle Champions Lae'zel Key Giveaway",
-          "summary": "Claim your free Idle Champions Lae'zel Key and unlock the Champion Lae'zel and Three Gold Lae'zel Chests. Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
-          "publishedAt": "2026-04-16 12:32:43",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e10f2ba97f6.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
           }
         }
       ]
