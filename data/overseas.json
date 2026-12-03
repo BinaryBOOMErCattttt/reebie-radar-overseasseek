@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-03T09:10:22.782Z",
+  "generatedAt": "2026-12-03T11:10:18.958Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987221",
+          "url": "https://www.ozbargain.com.au/node/987221",
+          "title": "Tesla Accessories: MENNEKES 22kW Charging Cable 7.5m $248 + $10 Delivery @ Tesla",
+          "summary": "Tesla Supercharged Week Accessories Sale: https://shop.tesla.com/en_au/category/special-collections Tesla Australia has added a bunch of accessories and apparel to the Supercharged Week sale section … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 19:41:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987208",
           "url": "https://www.ozbargain.com.au/node/987208",
@@ -21,7 +33,7 @@
           "externalId": "https://www.ozbargain.com.au/node/987206",
           "url": "https://www.ozbargain.com.au/node/987206",
           "title": "[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store",
-          "summary": "Hi OzBargainers After 14 years of on-and-off development (mostly off), I've finally released my arcade game, ViRaid, on iOS and Android Life kept getting in the way, but with AI now, I figured … ]]>",
+          "summary": "No more iOS codes left Hi OzBargainers After 14 years of on-and-off development (mostly off), I've finally released my arcade game, ViRaid, on iOS and Android Life kept getting in the way, but … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 18:21:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -35,6 +47,18 @@
           "title": "Motorola Moto G86 Power 5G 8GB/128GB $267.30, Moto G06 4G 4GB/64GB $114.30 + 10% off All Motorola & Free Delivery @ Mobileciti",
           "summary": "Motorola Moto G86 Power 5G 8GB RAM/128GB Storage - $267.30 with code https://www.mobileciti.com.au/motorola-moto-g86-5g-128gb Motorola Moto Smart Watch - Stainless Steel Black - $86.40 with … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 18:03:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987198",
+          "url": "https://www.ozbargain.com.au/node/987198",
+          "title": "[PC, Epic] Free - MAFIA HOTEL @ Epic Games",
+          "summary": "MAFIA HOTEL is a multiplayer social deduction game for up to 16 players. Talk, lie, accuse, and vote by day, then return to your hotel room at night—where the Mafia may come knocking. Survive the … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 17:23:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -117,7 +141,7 @@
           "externalId": "https://www.ozbargain.com.au/node/987139",
           "url": "https://www.ozbargain.com.au/node/987139",
           "title": "[Switch, Switch 2, PS5] Bluey’s Happy Snaps (Activity Book or Deluxe Edition) $34 + Delivery ($0 with Prime/$59 Spend) @ Amazon",
-          "summary": "Bluey’s Happy Snaps: Activity Book Edition Switch Switch 2 - Out of Stock PS5 Activity Book Edition: Includes a playful 44-page mix of drawing pages and simple activities for kids, along … ]]>",
+          "summary": "Bluey’s Happy Snaps: Activity Book Edition Switch - Out of Stock Switch 2 - Out of Stock PS5 - Out of Stock Activity Book Edition: Includes a playful 44-page mix of drawing pages and simple … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 12:06:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -155,6 +179,18 @@
           "title": "Doritos Original/Cheese 380g, Smiths Original/S&V 380g $4.25 ($3.82 S&S / [Prime] 2 for $7.22) + Delivery ($0 Prime) @ Amazon AU",
           "summary": "Price matching 1/2 price Coles $4.25 special + extra 10% off with subscribe & save. You can also get a further 5% off buying 2 or more (add 2 at $4.25 to your cart, then activate subscribe & … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 09:31:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987108",
+          "url": "https://www.ozbargain.com.au/node/987108",
+          "title": "12 Days of Deals - Day 2: Roughneck E-Z Read Tape Measure 3 Piece $11.99 Delivered (Save $15) + More @ Costco (Membership Req)",
+          "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 2, with savings of up to 56%. Product Was Now Save Discount Roughneck E-Z Read Tape Measure 3 Piece Set $26.99 … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 09:00:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "[PC] Free - Overclocked: A History of Violence @ GOG",
           "summary": "Set against the backdrop of a catastrophic thunderstorm raging over New York City, Overclocked explores an archetypical, yet actual condition of mankind: violence. This psychological thriller mixes … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 01:01:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/629355",
-          "url": "https://www.ozbargain.com.au/node/629355",
-          "title": "[eBook] Free - Sesame Street Autism Children's Book (A Little Bit Different, A Little Bit The Same) @ Amazon",
-          "summary": "I was searching for children's books about autism and stumbled across this free Sesame Street book that was published recently. A Little Bit Different, A Little Bit the Same: … ]]>",
-          "publishedAt": "Wed, 09 Jun 2021 22:33:04 +1000",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987068",
-          "url": "https://www.ozbargain.com.au/node/987068",
-          "title": "Customer Retention Offer: 50% off Apple Music Subscription Fees for Next 2 Months @ Apple Music",
-          "summary": "Bit of an odd one, I got an email from Spotify asking me to come back, 2 Months for $7.99 which itself is a better deal then the 50% off Apple Music, Never the less I went into my Apple account, … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 22:35:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987067",
-          "url": "https://www.ozbargain.com.au/node/987067",
-          "title": "Spend $50+ at Officeworks to Get a $10 OnePass Reward @ OnePass (Activation Required)",
-          "summary": "Probably targeted, check your onepass app. Spend $50 or more at Officeworks by 15 Dec 2026 to get a $10 OnePass reward to use in-store or online at Officeworks How to earn your reward Shop … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 22:30:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
