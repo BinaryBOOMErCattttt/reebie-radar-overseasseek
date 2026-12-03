@@ -1,16 +1,28 @@
 {
-  "generatedAt": "2026-12-03T21:10:19.678Z",
+  "generatedAt": "2026-12-03T23:10:19.236Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/987293",
-          "url": "https://www.ozbargain.com.au/node/987293",
-          "title": "LEGO Icons Hubble Space Telescope 11382 Building Set $137 Delivered @ Amazon AU",
-          "summary": "40% off RRP $229.95, previous deal was 20% off $175.20. 1,252-piece model building: Create a detailed telescope measuring over 32 cm (12.5 in.) high, 38 cm (15 in.) long and 38 cm (15 in.) wide … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 07:16:54 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987308",
+          "url": "https://www.ozbargain.com.au/node/987308",
+          "title": "Tesla Model Y L Air Mattress - $195 (Was $300) + $10 Delivery @ Tesla",
+          "summary": "Note: This is for Model Y L - not the standard Model Y. Start your road trip camping in \"Comfort Mode\" now! Fold down the rear seats and trunk for a comfortable afternoon nap or a good … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 08:38:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987307",
+          "url": "https://www.ozbargain.com.au/node/987307",
+          "title": "[Samsung EPP] Samsung 65\" The Frame (2025) QA65LS03FAWXXY - $999 + $49 Delivery @ Samsung EPP Store",
+          "summary": "Showing as Pre-Order - delivery from 07 Dec 2026. Includes slim wall mount. This is showing in my employer's EPP, but probably the same on most/all EPPs. 2025 model, not the latest 2026 - this … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 08:30:18 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -150,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987196",
+          "url": "https://www.ozbargain.com.au/node/987196",
+          "title": "[Switch 2] Fire Emblem: Fortune's Weave $75 Delivered @ Amazon AU / Officeworks ($0 Delivery Metro / C&C)",
+          "summary": "Just got this drop in my Amazon cart: \"Fire Emblem: Fortune's Weave - Nintendo Switch 2 | Physical Game Card has decreased from $99.00 to $75.00\" Surprisingly this is $10 cheaper than … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 17:16:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987170",
           "url": "https://www.ozbargain.com.au/node/987170",
           "title": "Samsung Galaxy S25 Ultra 256GB $1199.40 Shipped @ Samsung EPP",
@@ -215,30 +239,6 @@
           "title": "[Switch, Switch 2, PS5] Bluey’s Happy Snaps (Activity Book or Deluxe Edition) $34 + Delivery ($0 with Prime/$59 Spend) @ Amazon",
           "summary": "Bluey’s Happy Snaps: Activity Book Edition Switch - Out of Stock Switch 2 - Out of Stock PS5 - Out of Stock Activity Book Edition: Includes a playful 44-page mix of drawing pages and simple … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 12:06:38 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987128",
-          "url": "https://www.ozbargain.com.au/node/987128",
-          "title": "[Switch 2] Bluey’s Happy Snaps $29 + Delivery ($0 C&C/In-Store) @ BIG W",
-          "summary": "https://www.bigw.com.au/product/bluey-s-happy-snaps-nintendo… Big W - Blueys Happy Snaps switch 2 is $29 (Switch 1 version is at $44). Edit: switch 1 is also $29 now. Thanks … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 11:09:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987122",
-          "url": "https://www.ozbargain.com.au/node/987122",
-          "title": "IKEA up to 60% off Hundreds of Items",
-          "summary": "Notable Discounted Items • VINTERFINT Artificial Christmas tree (180 cm, green): $35.99 (was $89.99 — 60% off, valid until 11 Jan 2027 or while stocks last) • MORUM Rug, flatwoven in/outdoor … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 10:51:52 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/sony-music-essentials-sweepstakes-3-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/sony-music-essentials-sweepstakes-3-winners.html",
+          "title": "Sony Music “Essentials” Sweepstakes (3 Winners)",
+          "summary": "Don’t miss your chance at a Sony Music vinyl collection featuring six iconic titles! GOOD LUCK! 🎉🎵 The post Sony Music “Essentials” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 23:00:55 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/morphe-5-days-of-holiday-giveaways-instagram-giveaway-20-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/morphe-5-days-of-holiday-giveaways-instagram-giveaway-20-winners.html",
+          "title": "Morphe “5 Days of Holiday Giveaways” Instagram Giveaway (20 Winners)",
+          "summary": "Up for grabs: a $100 Ulta Beauty gift card for each of 20 lucky winners! GOOD LUCK! 🎉🎁 The post Morphe “5 Days of Holiday Giveaways” Instagram Giveaway (20 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 22:25:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/1st-phorm-blue-blitz-phorm-energy-pallet-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/1st-phorm-blue-blitz-phorm-energy-pallet-sweepstakes.html",
+          "title": "1st Phorm “Blue Blitz Phorm Energy Pallet” Sweepstakes",
+          "summary": "FreebieSharkers, your shot at a full pallet of Blue Blitz Phorm Energy is here, enter once for your chance to win! GOOD LUCK! 🎉⚡ The post 1st Phorm “Blue Blitz Phorm Energy Pallet” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 22:00:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/knipex-tools-advent-calendar-sweepstakes-24-winners-4.html",
           "url": "https://www.freebieshark.com/2026/12/knipex-tools-advent-calendar-sweepstakes-24-winners-4.html",
           "title": "Knipex Tools “Advent Calendar” Sweepstakes (24 Winners)",
@@ -729,42 +765,6 @@
           "title": "Shasta “Holiday Dreamin’ Sweater” Sweepstakes (12 Winners)",
           "summary": "With 12 winners scoring holiday sweaters and soda coupons, your odds are looking pretty good, enter now! GOOD LUCK! 🎉🧣 The post Shasta “Holiday Dreamin’ Sweater” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 02 Dec 2026 22:00:34 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-228.html",
-          "url": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-228.html",
-          "title": "Sharky’s Top Five Crazy Amazon Finds",
-          "summary": "Amazon is awesome! You can load up on diapers, cereal, Swiffer refills, and toothpaste. Add some new seasonal decor or […] The post Sharky’s Top Five Crazy Amazon Finds appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 21:30:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/insp-12-days-of-insp-sweepstakes-12-winners-2.html",
-          "url": "https://www.freebieshark.com/2026/12/insp-12-days-of-insp-sweepstakes-12-winners-2.html",
-          "title": "INSP “12 Days of INSP” Sweepstakes (12 Winners)",
-          "summary": "12 people will score amazing holiday prizes, and one of them could be you, enter daily! GOOD LUCK! 🎉🎁 The post INSP “12 Days of INSP” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 21:00:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/the-mediterranean-dish-12-days-of-christmas-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/the-mediterranean-dish-12-days-of-christmas-sweepstakes-12-winners.html",
-          "title": "The Mediterranean Dish “12 Days of Christmas” Sweepstakes (12 Winners)",
-          "summary": "Enter once for your shot at 12 bottles of premium extra virgin olive oil from The Mediterranean Dish! GOOD LUCK! 🎉🫒 The post The Mediterranean Dish “12 Days of Christmas” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 20:00:11 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
