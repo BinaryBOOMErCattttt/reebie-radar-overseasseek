@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-03T05:10:21.695Z",
+  "generatedAt": "2026-12-03T07:10:23.634Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987176",
+          "url": "https://www.ozbargain.com.au/node/987176",
+          "title": "[EB World Plus] Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (Instore Only)",
+          "summary": "If you have EBWorld Plus and can get into a store you can get up to 40% off board games if you purchase 4 games. There are some real bargains if you stack the 40% off on already discounted games. You … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 15:17:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987170",
           "url": "https://www.ozbargain.com.au/node/987170",
@@ -126,6 +138,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987098",
+          "url": "https://www.ozbargain.com.au/node/987098",
+          "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
+          "summary": "SHiFT code for free loot keys in the Borderlands and Wonderlands games: HX6TB-JC9HT-JTJB3-3JTTB-JWCXX Redeem in-game or at shift.gearbox.com. Expires 9/12. Good luck, and happy looting! Reminder … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 06:36:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987095",
           "url": "https://www.ozbargain.com.au/node/987095",
           "title": "Samsung HW-Q990H 11.1.4ch Soundbar with Subwoofer & Rear Speaker $949.52 + Delivery @ Samsung Government Store",
@@ -200,7 +224,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987054",
           "url": "https://www.ozbargain.com.au/node/987054",
-          "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online(NBL27 Round 11) @ Hungry Jack's App",
+          "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL Round 11) @ Hungry Jack's App",
           "summary": "Why jump through hoops (pun intended) just to get a free cheeseburger? TL;DR - just give me the damn link for my free NBL cheeseburger voucher. Here's the direct link for those who have … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 20:51:12 +1100",
           "kindHint": "deal",
@@ -212,33 +236,9 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987048",
           "url": "https://www.ozbargain.com.au/node/987048",
-          "title": "20% off Dyson eBay (Max $700 Discount): Dyson V8 Cyclone Vacuum Cleaner $212 Delivered (Sold Out) @ Dyson eBay",
+          "title": "20% off Dyson HushJet Mini $135.20, V8 Cyclone $212, V8 Advanced + Car Cleaning Kit $212 Delivered @ Dyson eBay",
           "summary": "Take 2! V8 Cyclone and V8 Advanced with Car Cleaning Kit back to $212! Not quite the same deal from two days ago during the promo code blunder but still worthwhile for anyone needing it. 20% off to … ]]>",
           "publishedAt": "Wed, 02 Dec 2026 20:09:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987041",
-          "url": "https://www.ozbargain.com.au/node/987041",
-          "title": "[PC, VR, Steam] Free - STARVAULT VR @ Steam",
-          "summary": "Starvault VR is the first true VR MOBA shooter, blending classic MOBA strategy with explosive hero-shooter action. Squad up, master unique heroes, unlock insane skins, and jump into intense 5v5 … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 19:07:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987028",
-          "url": "https://www.ozbargain.com.au/node/987028",
-          "title": "6 Days of Deals for DashPass Members (e.g. Oporto 50% off Chicken Rappa Strip Box) @ DoorDash",
-          "summary": "DashPass Holiday Haul - A new gift unlocks every day until 6 Dec and is only valid for that day at participating locations. Only for DashPass members and only for delivery. The offer may only appear … ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 18:18:32 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
