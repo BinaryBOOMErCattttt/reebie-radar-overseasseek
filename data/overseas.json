@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-03T11:10:18.958Z",
+  "generatedAt": "2026-12-03T13:10:30.416Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987247",
+          "url": "https://www.ozbargain.com.au/node/987247",
+          "title": "Arctic 5 Pack 120mm Case Fans: P12 $30 / P12 Pro PST LN $37.99 + Delivery ($0 Prime/ $59 Spend) @ Arctic HK via Amazon AU",
+          "summary": "ARCTIC P12 (Value Pack) - 120 mm Case Fan, Five Pack, Pressure-optimised, Very Quiet Motor, Computer, Fan Speed: 1800 RPM - Black ARCTIC P12 Pro PST LN, Electronic Component Fan, Compatible for … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 22:42:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987230",
+          "url": "https://www.ozbargain.com.au/node/987230",
+          "title": "Boost Mobile $300 295GB 365-Day Plan $249.99 + $30 Costco Gift Card (in-Store Only) @ Costco (Membership Required)",
+          "summary": "First time post. Copied the description from previous post. Boost Mobile 365 day 295GB Sim is on sale again at Costco and comes with a $30 Costco gift card. In store only. Bonus $30 gift card will … ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 20:41:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987221",
           "url": "https://www.ozbargain.com.au/node/987221",
@@ -35,18 +59,6 @@
           "title": "[Android, iOS] ViRaid $0 @ Apple App Store / Google Play Store",
           "summary": "No more iOS codes left Hi OzBargainers After 14 years of on-and-off development (mostly off), I've finally released my arcade game, ViRaid, on iOS and Android Life kept getting in the way, but … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 18:21:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987204",
-          "url": "https://www.ozbargain.com.au/node/987204",
-          "title": "Motorola Moto G86 Power 5G 8GB/128GB $267.30, Moto G06 4G 4GB/64GB $114.30 + 10% off All Motorola & Free Delivery @ Mobileciti",
-          "summary": "Motorola Moto G86 Power 5G 8GB RAM/128GB Storage - $267.30 with code https://www.mobileciti.com.au/motorola-moto-g86-5g-128gb Motorola Moto Smart Watch - Stainless Steel Black - $86.40 with … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 18:03:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -232,24 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987093",
-          "url": "https://www.ozbargain.com.au/node/987093",
-          "title": "[PC] Free - Overclocked: A History of Violence @ GOG",
-          "summary": "Set against the backdrop of a catastrophic thunderstorm raging over New York City, Overclocked explores an archetypical, yet actual condition of mankind: violence. This psychological thriller mixes … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 01:01:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/the-nsa-says-move-to-post-quantum-cryptography-now-update-your-sshd_conf-asap/",
+          "url": "https://lowendbox.com/blog/the-nsa-says-move-to-post-quantum-cryptography-now-update-your-sshd_conf-asap/",
+          "title": "The NSA Says Move to Post-Quantum Cryptography NOW! Update Your sshd_conf ASAP!",
+          "summary": "Has RSA-2048 been cracked? No, but on December 2, 2026, the National Security Agency issued an unusually urgent advisory calling for an accelerated transition to post-quantum cryptography (PQC). The post The NSA Says Move to Post-Quantum Cryptography NOW! Update Your sshd_conf ASAP! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:39 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/ugreen-dh2300-review-little-nas-unit-that-delivers-what-it-promises/",
           "url": "https://lowendbox.com/blog/ugreen-dh2300-review-little-nas-unit-that-delivers-what-it-promises/",
@@ -477,24 +489,36 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-rackgenius-deal-2-of-3-get-a-4gb-vps-for-4-38-month-in-michigan/",
-          "url": "https://lowendbox.com/blog/black-friday-rackgenius-deal-2-of-3-get-a-4gb-vps-for-4-38-month-in-michigan/",
-          "title": "[BLACK FRIDAY] RackGenius Deal 2 of 3: Get a 4GB VPS for $4.38/Month in Michigan!",
-          "summary": "RackGenius deal 2 of 3 is here! Get a 4GB VPS for only $4.38/month in Grand Rapids, Michigan or Detroit, Michigan. The post [BLACK FRIDAY] RackGenius Deal 2 of 3: Get a 4GB VPS for $4.38/Month in Michigan! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 15:00:11 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/new-orleans-saints-black-and-gold-getaway-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/new-orleans-saints-black-and-gold-getaway-sweepstakes.html",
+          "title": "New Orleans Saints “Black and Gold Getaway” Sweepstakes",
+          "summary": "One lucky winner scores a Saints vs. Falcons trip to Atlanta, hotel and airfare included. GOOD LUCK! 🎉🏈 The post New Orleans Saints “Black and Gold Getaway” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:24:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-smartfood-popcorn-40-count-only-10-20.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-smartfood-popcorn-40-count-only-10-20.html",
+          "title": "Amazon: Smartfood Popcorn 40-Count – Only $10.20",
+          "summary": "Smartfood Popcorn 40-Count is as low as $11.73 shipped on Amazon right now after stacking a digital coupon with Subscribe & Save! 🍿 The post Amazon: Smartfood Popcorn 40-Count – Only $10.20 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 03 Dec 2026 12:19:00 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
@@ -746,36 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/tryazon-favorite-finds-sweepstakes-5-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/tryazon-favorite-finds-sweepstakes-5-winners.html",
-          "title": "Tryazon “Favorite Finds” Sweepstakes (5 Winners)",
-          "summary": "5 winners will each score up to $100 toward anything on their holiday wishlist! GOOD LUCK! 🎉🎁 The post Tryazon “Favorite Finds” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 23:00:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/gift-ideas-for-pets-4.html",
-          "url": "https://www.freebieshark.com/2026/12/gift-ideas-for-pets-4.html",
-          "title": "Gift Ideas for Pets",
-          "summary": "If your furry friends are family – this one is for you! Santa can drop down the chimney to offer […] The post Gift Ideas for Pets appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 01 Dec 2026 22:30:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+          "title": "MAFIA HOTEL (Epic Games) Giveaway",
+          "summary": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+          "publishedAt": "2026-12-03 18:55:39",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$1.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
           "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
@@ -1355,21 +1370,6 @@
           "kindHint": "freebie",
           "categoryHint": "game",
           "imageUrl": "https://www.gamerpower.com/offers/1b/69a718ba231fc.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
-          "url": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
-          "title": "Blade and Soul NEO Anniversary Weapon Skin Key Giveaway",
-          "summary": "Claim your free Blade and Soul NEO Anniversary Weapon Skin Key to unlock a Hot Pink Illusion Weapon Chest and one Character Alteration Voucher. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
-          "publishedAt": "2026-02-25 12:08:14",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/699f2c7ebf7f6.jpg",
           "raw": {
             "source": "gamerpower",
             "worth": "N/A",
