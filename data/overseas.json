@@ -1,7 +1,252 @@
 {
-  "generatedAt": "2026-12-04T12:31:11.011Z",
+  "generatedAt": "2026-12-04T13:10:18.529Z",
   "sourceId": "rss-overseas",
   "batches": [
+    {
+      "sourceId": "rss-overseas",
+      "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987432",
+          "url": "https://www.ozbargain.com.au/node/987432",
+          "title": "Ribbenas French Door Fridge @ IKEA $749",
+          "summary": "5 year guarantee. Read about the terms in the guarantee brochure. French door design with two side-by-side doors up top and pull-out freezer drawers below makes it easy to find and reach all your … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 22:31:05 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987428",
+          "url": "https://www.ozbargain.com.au/node/987428",
+          "title": "Lenovo Legion 27\" $109 FHD 144hz 1ms IPS Monitor, 23.8\" FHD 144hz 1ms IPS Monitor $74 + Delivery ($0 C&C) @ The Good Guys",
+          "summary": "Two Lenovo Legion 1080p 144Hz 1ms IPS gaming monitors marked as on clearance. These were never super expensive to start with, but these seem to be new lows. Edit: $109 for the 27\" and $74 for … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 21:22:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987424",
+          "url": "https://www.ozbargain.com.au/node/987424",
+          "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
+          "summary": "Click the $13.08 coupon to bring it down to a reasonable price. With subscribe and save it should come to $25.69, which is an excellent price for a 24 pack. That comes to $1.07 each. Minus $0.10 for … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 20:16:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987423",
+          "url": "https://www.ozbargain.com.au/node/987423",
+          "title": "Dune Junior Traveller Camping Chair, 2 for $20 + Shipping / $0 C&C @ Anaconda",
+          "summary": "Got 2 kids? Do you need something for them to sit on for $10? Both colours available. Get $5 in-store credit with click-and-collect. Features • Kid-sized camping chair designed for comfort, … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 20:10:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987420",
+          "url": "https://www.ozbargain.com.au/node/987420",
+          "title": "dreame R10 Pure Cordless Vacuum Cleaner $119.99 Delivered @ Dreame Official AU via Amazon AU",
+          "summary": "120 AW Suction Power Eco Mode up to 60 min, Med Mode up to 27 min, Turbo Mode up to 8 min Additional $10 off using a Ubank Visa Debit card at the checkout (code: UBANK10) ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 19:45:12 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987417",
+          "url": "https://www.ozbargain.com.au/node/987417",
+          "title": "Up to 60% off Estee Lauder, 50% off Jo Malone & Clinique + $10 Del ($0/$150 Order) @ The Company Store",
+          "summary": "Received an email earlier about a flash sale at the Estee Lauder corporate store. Up to 60% off these brands: * Estee Lauder * Clinique * Tom Ford Beauty * La Mer * Aramis * Killian * LAB Series * … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 19:31:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987415",
+          "url": "https://www.ozbargain.com.au/node/987415",
+          "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
+          "summary": "Just seen this deal on amazon, no idea when it ends was in my watch list ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 19:06:20 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987412",
+          "url": "https://www.ozbargain.com.au/node/987412",
+          "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1699) Delivered @ Anker Solix AU",
+          "summary": "Hi OzBargainers, The EverFrost Cooler 30 sold out quickly, but we’ve seen there’s still strong interest from users who missed out. So to help meet that demand, we’re releasing an additional … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 18:51:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987405",
+          "url": "https://www.ozbargain.com.au/node/987405",
+          "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
+          "summary": "Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 17:40:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987378",
+          "url": "https://www.ozbargain.com.au/node/987378",
+          "title": "Kogan Mobile 365 Days Prepaid SIMs: 350GB $169, 900GB $199 @ Kogan Mobile",
+          "summary": "Discounted 365 day plans. $169 350GB. $199 900GB. These can be used as recharge vouchers. Use code APPLOVE on the app as a new account on Kogan to get an extra $5 off! The unique Kogan Mobile … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 15:39:47 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987375",
+          "url": "https://www.ozbargain.com.au/node/987375",
+          "title": "[SUBS] The Dog Stars - Movie Streaming @ Disney+",
+          "summary": "In a post-pandemic world, a man lives in a Colorado hangar with his dog and a companion. But, a mysterious radio transmission during a flight soon prompts him to search for its source. ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 15:24:11 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/849938",
+          "url": "https://www.ozbargain.com.au/node/849938",
+          "title": "Free Priority Pass Membership for Westpac Altitude Black Mastercard Cardholders @ Priority Pass",
+          "summary": "Same deal as https://www.ozbargain.com.au/node/453820 that was marked as expired. Confirmed that the deal still works as I've just signed up today. Congratulations, Westpac Altitude Black … ]]>",
+          "publishedAt": "Fri, 07 Jun 2024 10:36:52 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987336",
+          "url": "https://www.ozbargain.com.au/node/987336",
+          "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
+          "summary": "New 6 Month deal: Download/Upload Speed Promo Price nbn Technology 100/20 $59/month for 6 months FTTN, FTTB, FTTC 500/50 $59/month for 6 months FTTP, HFC and homes … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 11:05:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987322",
+          "url": "https://www.ozbargain.com.au/node/987322",
+          "title": "Haldiram's Indian Snacks 200g from $2 & Gulab Jamun 1kg $8.50 (Up to 50% Off) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "A selection of 200g Haldiram's savoury snacks—including Bhujia, Plain/Masala Boondi, All in One Namkeen, Navrattan Mixture, Aloo Bhujia, and Khatta Meetha—are listed at $2.00 each (down from … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 09:42:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987317",
+          "url": "https://www.ozbargain.com.au/node/987317",
+          "title": "Free Whole Lamb When You Buy a 1/2 Cow $3960 - Save $790 - Free Delivery - Fat Black Cattle Co on Farmer to Fridge",
+          "summary": "PLEASE READ BEFORE ORDERING! This farm has ONE cow left for their December run, which will be delivered on the 12th. Once that cow is sold, additional orders will be filled in the last weekend of … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 09:25:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987308",
+          "url": "https://www.ozbargain.com.au/node/987308",
+          "title": "Tesla Model Y L Air Mattress - $195 (Was $300) + $10 Delivery @ Tesla",
+          "summary": "Note: This is for Model Y L - not the standard Model Y. Start your road trip camping in \"Comfort Mode\" now! Fold down the rear seats and trunk for a comfortable afternoon nap or a good … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 08:38:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987307",
+          "url": "https://www.ozbargain.com.au/node/987307",
+          "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY $999 + $49 Delivery @ Samsung EPP Store",
+          "summary": "Showing as Pre-Order - delivery from 07 Dec 2026. Includes slim wall mount. This is showing in my employer's EPP, but probably the same on most/all EPPs. 2025 model, not the latest 2026 - this … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 08:30:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987289",
+          "url": "https://www.ozbargain.com.au/node/987289",
+          "title": "$15 off $200 Click & Collect Spend (Online & App Only) @ Coles",
+          "summary": "$15 off Click & Collect is valid only when you shop via coles.com.au or the Coles App, spend $200 or more in one transaction and select Click & Collect as your delivery method. Valid after … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 06:49:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987283",
+          "url": "https://www.ozbargain.com.au/node/987283",
+          "title": "[Prime, PC, Epic] Free - Warhammer 40,000: Space Marine MCE, Bloodshed, Unrailed!, Construction Simulator 3 + More @ Amazon Luna",
+          "summary": "Game Store and Available Date Bloodshed (December 4, Epic Games Store) Warhammer 40,000: Space Marine – Master Crafted Edition (December 4, Epic Games Store) ABRISS - Build … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 05:02:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987280",
+          "url": "https://www.ozbargain.com.au/node/987280",
+          "title": "[Android, Epic] Free - Hidden Around the World @ Epic Games",
+          "summary": "Weekly free games from Epic Games, available from 2:00 AM AEST (Brisbane). Hidden around the World - Android - iOS Travel the world in this cozy hidden-object adventure with decoration and discover … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 03:01:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        }
+      ]
+    },
     {
       "sourceId": "rss-overseas",
       "items": [
@@ -251,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/best-buy-gamers-ultimate-playstation-set-up-sweepstakes-100-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/best-buy-gamers-ultimate-playstation-set-up-sweepstakes-100-winners.html",
+          "title": "Best Buy Gamers “Ultimate PlayStation Set Up” Sweepstakes (100 Winners)",
+          "summary": "A full PlayStation 5 setup, including a monitor, headset, and speakers, could be yours this holiday season! GOOD LUCK! 🎉🎮 The post Best Buy Gamers “Ultimate PlayStation Set Up” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 13:00:24 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/smoothie-king-healthy-habits-holidays-instant-win-game-350001-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/smoothie-king-healthy-habits-holidays-instant-win-game-350001-winners.html",
+          "title": "Smoothie King “Healthy Habits Holidays” Instant Win Game (350,001 Winners)",
+          "summary": "OVER 350,000 winners will score smoothie rewards and cash in this instant-win holiday game. GOOD LUCK! 🎉🍌 The post Smoothie King “Healthy Habits Holidays” Instant Win Game (350,001 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 12:35:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-today-only.html",
+          "url": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-today-only.html",
+          "title": "Great American Cookies: FREE Cookie (Today Only)",
+          "summary": "Great American Cookies is giving away a FREE Chocolate Chip or Sugar Cookie today, December 4, just for downloading their app and joining the loyalty program! The post Great American Cookies: FREE Cookie (Today Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 12:34:06 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/free-pepperidge-farm-holiday-cookie-courier-december-4.html",
           "url": "https://www.freebieshark.com/2026/12/free-pepperidge-farm-holiday-cookie-courier-december-4.html",
           "title": "FREE Pepperidge Farm Holiday Cookie Courier (December 4)",
@@ -484,42 +765,6 @@
           "title": "New Orleans Saints “Black and Gold Getaway” Sweepstakes",
           "summary": "One lucky winner scores a Saints vs. Falcons trip to Atlanta, hotel and airfare included. GOOD LUCK! 🎉🏈 The post New Orleans Saints “Black and Gold Getaway” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 03 Dec 2026 12:24:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-smartfood-popcorn-40-count-only-10-20.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-smartfood-popcorn-40-count-only-10-20.html",
-          "title": "Amazon: Smartfood Popcorn 40-Count – Only $10.20",
-          "summary": "Smartfood Popcorn 40-Count is as low as $11.73 shipped on Amazon right now after stacking a digital coupon with Subscribe & Save! 🍿 The post Amazon: Smartfood Popcorn 40-Count – Only $10.20 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 12:19:00 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/atp-tour-perfect-year-of-tennis-sweepstakes.html",
-          "title": "ATP Tour “Perfect Year of Tennis” Sweepstakes",
-          "summary": "Your shot at a 3-night ATP Tournament trip starts now, enter before December 4! GOOD LUCK! 🎉 The post ATP Tour “Perfect Year of Tennis” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 02:15:28 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/seagrams-escapes-holiday-escape-instagram-giveaway-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/seagrams-escapes-holiday-escape-instagram-giveaway-10-winners.html",
-          "title": "Seagram’s Escapes “Holiday Escape” Instagram Giveaway (10 Winners)",
-          "summary": "10 winners will each score a $500 Visa Gift Card this holiday season! GOOD LUCK! 🎉🎁 The post Seagram’s Escapes “Holiday Escape” Instagram Giveaway (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 00:00:28 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
