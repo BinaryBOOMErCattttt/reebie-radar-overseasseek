@@ -1,255 +1,22 @@
 {
-  "generatedAt": "2026-12-04T11:10:19.398Z",
+  "generatedAt": "2026-12-04T12:31:11.011Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/987428",
-          "url": "https://www.ozbargain.com.au/node/987428",
-          "title": "Lenovo Legion 27\" $129 FHD 144hz 1ms IPS Monitor, 23.8\" FHD 144hz 1ms IPS Monitor $94 + Delivery ($0 C&C) @ The Good Guys",
-          "summary": "Two Lenovo Legion 1080p 144Hz 1ms IPS gaming monitors marked as on clearance. These were never super expensive to start with, but these seem to be new lows. Lenovo Legion R24S 23.8\" FHD IPS … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 21:22:09 +1100",
+          "externalId": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
+          "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
+          "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too!",
+          "summary": "Welcome, HostCry! They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain-related services. Today they're bringing a special offer for our readers: $7.99/month for a 4GB VPS with 2 cores and 5TB of bandwidth! The post HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 12:00:54 +0000",
           "kindHint": "deal",
-          "categoryHint": "goods",
+          "categoryHint": "vps",
           "raw": {
-            "source": "ozbargain"
+            "source": "lowendbox"
           }
         },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987423",
-          "url": "https://www.ozbargain.com.au/node/987423",
-          "title": "Dune Junior Traveller Camping Chair, 2 for $20 + Shipping / $0 C&C @ Anaconda",
-          "summary": "Got 2 kids? Do you need something for them to sit on for $10? Both colours available. Get $5 in-store credit with click-and-collect. Features • Kid-sized camping chair designed for comfort, … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 20:10:50 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987420",
-          "url": "https://www.ozbargain.com.au/node/987420",
-          "title": "dreame R10 Pure Cordless Vacuum Cleaner $119.99 Delivered @ Dreame Official AU via Amazon AU",
-          "summary": "120 AW Suction Power Eco Mode up to 60 min, Med Mode up to 27 min, Turbo Mode up to 8 min Additional $10 off using a Ubank Visa Debit card at the checkout (code: UBANK10) ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:45:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987417",
-          "url": "https://www.ozbargain.com.au/node/987417",
-          "title": "Up to 60% off Estee Lauder, 50% off Jo Malone & Clinique + $10 Del ($0/$150 Order) @ The Company Store",
-          "summary": "Received an email earlier about a flash sale at the Estee Lauder corporate store. Up to 60% off these brands: * Estee Lauder * Clinique * Tom Ford Beauty * La Mer * Aramis * Killian * LAB Series * … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:31:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987415",
-          "url": "https://www.ozbargain.com.au/node/987415",
-          "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
-          "summary": "Just seen this deal on amazon, no idea when it ends was in my watch list ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:06:20 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987412",
-          "url": "https://www.ozbargain.com.au/node/987412",
-          "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1699) Delivered @ Anker Solix AU",
-          "summary": "Hi OzBargainers, The EverFrost Cooler 30 sold out quickly, but we’ve seen there’s still strong interest from users who missed out. So to help meet that demand, we’re releasing an additional … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 18:51:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987411",
-          "url": "https://www.ozbargain.com.au/node/987411",
-          "title": "Asmoke Oak Wood BBQ Pellets 18kg Bulk Value Pack 8x 2.2kg Individual Bags for $23.85 + Delivery @ BIG W",
-          "summary": "ASMOKE Apple Wood BBQ Pellets 18kg Bulk Value Pack 8 x 2.2kg Individual Bags is also available https://www.bigw.com.au/product/asmoke-apple-wood-bbq-pellet… ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 18:35:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987405",
-          "url": "https://www.ozbargain.com.au/node/987405",
-          "title": "[PC, VR, Steam] Half-Life: Alyx $21.24 @ Steam",
-          "summary": "Half-Life: Alyx is Valve’s VR return to the Half-Life series. It’s the story of an impossible fight against a vicious alien race known as the Combine, set between the events of Half-Life and … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 17:40:54 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987398",
-          "url": "https://www.ozbargain.com.au/node/987398",
-          "title": "Levede TV Stand Cabinet Entertainment Unit Stand 140cm 5-Drawers Storage Shelves $35.95 + Delivery @ Sello Products BIG W",
-          "summary": "Nice discount on 140cm TV trollery with free delivery to select areas from BigW (I bought it and it shows free delivery for me). Use Code YAY50 to get $50 discount. Discount code expires 6 December. ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 17:02:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987378",
-          "url": "https://www.ozbargain.com.au/node/987378",
-          "title": "Kogan Mobile 365 Days Prepaid SIMs: 350GB $169, 900GB $199 @ Kogan Mobile",
-          "summary": "Discounted 365 day plans. $169 350GB. $199 900GB. These can be used as recharge vouchers. Use code APPLOVE on the app as a new account on Kogan to get an extra $5 off! The unique Kogan Mobile … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 15:39:47 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987375",
-          "url": "https://www.ozbargain.com.au/node/987375",
-          "title": "[SUBS] The Dog Stars - Movie Streaming @ Disney+",
-          "summary": "In a post-pandemic world, a man lives in a Colorado hangar with his dog and a companion. But, a mysterious radio transmission during a flight soon prompts him to search for its source. ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 15:24:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/849938",
-          "url": "https://www.ozbargain.com.au/node/849938",
-          "title": "Free Priority Pass Membership for Westpac Altitude Black Mastercard Cardholders @ Priority Pass",
-          "summary": "Same deal as https://www.ozbargain.com.au/node/453820 that was marked as expired. Confirmed that the deal still works as I've just signed up today. Congratulations, Westpac Altitude Black … ]]>",
-          "publishedAt": "Fri, 07 Jun 2024 10:36:52 +1000",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987336",
-          "url": "https://www.ozbargain.com.au/node/987336",
-          "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
-          "summary": "New 6 Month deal: Download/Upload Speed Promo Price nbn Technology 100/20 $59/month for 6 months FTTN, FTTB, FTTC 500/50 $59/month for 6 months FTTP, HFC and homes … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 11:05:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987322",
-          "url": "https://www.ozbargain.com.au/node/987322",
-          "title": "Haldiram's Indian Snacks 200g from $2 & Gulab Jamun 1kg $8.50 (Up to 50% Off) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "A selection of 200g Haldiram's savoury snacks—including Bhujia, Plain/Masala Boondi, All in One Namkeen, Navrattan Mixture, Aloo Bhujia, and Khatta Meetha—are listed at $2.00 each (down from … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 09:42:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987317",
-          "url": "https://www.ozbargain.com.au/node/987317",
-          "title": "Free Whole Lamb When You Buy a 1/2 Cow $3960 - Save $790 - Free Delivery - Fat Black Cattle Co on Farmer to Fridge",
-          "summary": "PLEASE READ BEFORE ORDERING! This farm has ONE cow left for their December run, which will be delivered on the 12th. Once that cow is sold, additional orders will be filled in the last weekend of … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 09:25:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987308",
-          "url": "https://www.ozbargain.com.au/node/987308",
-          "title": "Tesla Model Y L Air Mattress - $195 (Was $300) + $10 Delivery @ Tesla",
-          "summary": "Note: This is for Model Y L - not the standard Model Y. Start your road trip camping in \"Comfort Mode\" now! Fold down the rear seats and trunk for a comfortable afternoon nap or a good … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 08:38:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987307",
-          "url": "https://www.ozbargain.com.au/node/987307",
-          "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY $999 + $49 Delivery @ Samsung EPP Store",
-          "summary": "Showing as Pre-Order - delivery from 07 Dec 2026. Includes slim wall mount. This is showing in my employer's EPP, but probably the same on most/all EPPs. 2025 model, not the latest 2026 - this … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 08:30:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987289",
-          "url": "https://www.ozbargain.com.au/node/987289",
-          "title": "$15 off $200 Click & Collect Spend (Online & App Only) @ Coles",
-          "summary": "$15 off Click & Collect is valid only when you shop via coles.com.au or the Coles App, spend $200 or more in one transaction and select Click & Collect as your delivery method. Valid after … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 06:49:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987283",
-          "url": "https://www.ozbargain.com.au/node/987283",
-          "title": "[Prime, PC, Epic] Free - Warhammer 40,000: Space Marine MCE, Bloodshed, Unrailed!, Construction Simulator 3 + More @ Amazon Luna",
-          "summary": "Game Store and Available Date Bloodshed (December 4, Epic Games Store) Warhammer 40,000: Space Marine – Master Crafted Edition (December 4, Epic Games Store) ABRISS - Build … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 05:02:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987280",
-          "url": "https://www.ozbargain.com.au/node/987280",
-          "title": "[Android, Epic] Free - Hidden Around the World @ Epic Games",
-          "summary": "Weekly free games from Epic Games, available from 2:00 AM AEST (Brisbane). Hidden around the World - Android - iOS Travel the world in this cozy hidden-object adventure with decoration and discover … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 03:01:09 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        }
-      ]
-    },
-    {
-      "sourceId": "rss-overseas",
-      "items": [
         {
           "externalId": "https://lowendbox.com/blog/the-nsa-says-move-to-post-quantum-cryptography-now-update-your-sshd_conf-asap/",
           "url": "https://lowendbox.com/blog/the-nsa-says-move-to-post-quantum-cryptography-now-update-your-sshd_conf-asap/",
@@ -472,18 +239,6 @@
           "title": "[BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk!",
           "summary": "This Black Friday, the owner of LowEndTalk, ServerVerify, and LowEndBox, Jon Biloh, is giving away $500 to our community members! Now through November 30. The post [BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk! appeared first on LowEndBox . ]]>",
           "publishedAt": "Sat, 28 Nov 2026 17:00:10 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-zenlayer-has-cheap-dedicated-servers-in-miami-ho-chi-minh-city-los-angeles-frankfurt-singapore-and-london/",
-          "url": "https://lowendbox.com/blog/black-friday-zenlayer-has-cheap-dedicated-servers-in-miami-ho-chi-minh-city-los-angeles-frankfurt-singapore-and-london/",
-          "title": "[BLACK FRIDAY] Zenlayer has Cheap Dedicated Servers in Miami, Ho Chi Minh City, Los Angeles, Frankfurt, Singapore, and London!",
-          "summary": "What's better than a Black Friday dedicated server? When it's in less-common geography that might just be in your back door. Near you and deeply discounted - awesome! That's what Zenlayer is bringing to the table. They have servers in a couple places where we rarely see offers: Ho Chi Minh, Vietnam and Miami, Florida. Of course, if you want service in some place more typical like Frankfurt, Singapore, London, or LA, they have those, too! The post [BLACK FRIDAY] Zenlayer has Cheap Dedicated Servers in Miami, Ho Chi Minh City, Los Angeles, Frankfurt, Singapore, and London! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 16:00:28 +0000",
           "kindHint": "deal",
           "categoryHint": "vps",
           "raw": {
