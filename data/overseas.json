@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:10:18.563Z",
+  "generatedAt": "2026-12-04T21:46:49.516Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -80,7 +80,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987424",
           "url": "https://www.ozbargain.com.au/node/987424",
-          "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
+          "title": "Bundaberg Ginger Beer 375ml 24pk $30 ($25.69 S&S - EXPIRED) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
           "summary": "Click the $13.08 coupon to bring it down to a reasonable price. With subscribe and save it should come to $25.69, which is an excellent price for a 24 pack. That comes to $1.07 each. Minus $0.10 for … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 20:16:23 +1100",
           "kindHint": "deal",
@@ -95,6 +95,18 @@
           "title": "Dune Junior Traveller Camping Chair, 2 for $20 + Shipping / $0 C&C @ Anaconda",
           "summary": "Got 2 kids? Do you need something for them to sit on for $10? Both colours available. Get $5 in-store credit with click-and-collect. Features • Kid-sized camping chair designed for comfort, … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 20:10:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987420",
+          "url": "https://www.ozbargain.com.au/node/987420",
+          "title": "dreame R10 Pure Cordless Vacuum Cleaner $119.99 (Was $159) Delivered @ Dreame Official AU via Amazon AU",
+          "summary": "120 AW Suction Power Eco Mode up to 60 min, Med Mode up to 27 min, Turbo Mode up to 8 min Additional $10 off using a Ubank Visa Debit card at the checkout (code: UBANK10) ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 19:45:12 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
           "summary": "New 6 Month deal: Download/Upload Speed Promo Price nbn Technology 100/20 $59/month for 6 months FTTN, FTTB, FTTC 500/50 $59/month for 6 months FTTP, HFC and homes … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 11:05:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987325",
-          "url": "https://www.ozbargain.com.au/node/987325",
-          "title": "$10 Cashback on $100 Spend at Woolworths, Coles, Kmart, JB Hi-Fi, Ampol & More @ Zip Pay",
-          "summary": "Received this offer via email from Zip this morning. Spend $100 or more using Zip Pay at any one of the 10 participating retailers and receive $10 cashback. Participating … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 10:09:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
