@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:10:19.758Z",
+  "generatedAt": "2026-12-04T19:10:22.184Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -162,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987362",
+          "url": "https://www.ozbargain.com.au/node/987362",
+          "title": "Spend $200 Get $30 off for My Dan's Members + Delivery ($0 C&C) @ Dan Murphy's",
+          "summary": "Spend $200 Get $30 - GET30 Offer available to My Dan’s members from 04/12/2026 to 06/12/2026 using code GET30 at online checkout. Excludes Champagne. Dan Murphy’s online and app orders only. … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 13:34:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/849938",
           "url": "https://www.ozbargain.com.au/node/849938",
           "title": "Free Priority Pass Membership for Westpac Altitude Black Mastercard Cardholders @ Priority Pass",
@@ -227,18 +239,6 @@
           "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY $999 + $49 Delivery @ Samsung EPP Store",
           "summary": "Showing as Pre-Order - delivery from 07 Dec 2026. Includes slim wall mount. This is showing in my employer's EPP, but probably the same on most/all EPPs. 2025 model, not the latest 2026 - this … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 08:30:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987289",
-          "url": "https://www.ozbargain.com.au/node/987289",
-          "title": "$15 off $200 Click & Collect Spend (Online & App Only) @ Coles",
-          "summary": "$15 off Click & Collect is valid only when you shop via coles.com.au or the Coles App, spend $200 or more in one transaction and select Click & Collect as your delivery method. Valid after … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 06:49:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/green-bay-packers-holiday-shopping-spree-sweepstakes-6-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/green-bay-packers-holiday-shopping-spree-sweepstakes-6-winners.html",
+          "title": "Green Bay Packers “Holiday Shopping Spree” Sweepstakes (6 Winners)",
+          "summary": "Imagine winning a $750 Packers Pro Shop gift card just in time for holiday shopping, enter now for your shot! GOOD LUCK! 🎉 The post Green Bay Packers “Holiday Shopping Spree” Sweepstakes (6 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 18:00:54 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/free-barilla-pesto-sauce-sample.html",
+          "url": "https://www.freebieshark.com/2026/12/free-barilla-pesto-sauce-sample.html",
+          "title": "FREE Barilla Pesto Sauce Sample",
+          "summary": "🍝 Score a free Barilla Pesto Sauce sample through Send Me a Sample while it lasts! The post FREE Barilla Pesto Sauce Sample appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 17:08:02 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/james-avery-jewelry-12-days-of-christmas-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/james-avery-jewelry-12-days-of-christmas-sweepstakes.html",
+          "title": "James Avery Jewelry “12 Days of Christmas” Sweepstakes",
+          "summary": "Calling all FreebieSharkers, your shot at daily James Avery Jewelry prizes is here! GOOD LUCK! 🎉✨ The post James Avery Jewelry “12 Days of Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 17:00:54 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/dos-equis-holiday-sweater-sweepstakes-30-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/dos-equis-holiday-sweater-sweepstakes-30-winners.html",
+          "title": "Dos Equis “Holiday Sweater” Sweepstakes (30 Winners)",
+          "summary": "30 winners will score an exclusive Dos Equis holiday sweater this season. GOOD LUCK! 🎉🎅 The post Dos Equis “Holiday Sweater” Sweepstakes (30 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 16:00:38 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/lenox-hershey-holiday-village-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/lenox-hershey-holiday-village-instagram-giveaway.html",
           "title": "Lenox & Hershey “Holiday Village” Instagram Giveaway",
@@ -717,54 +765,6 @@
           "title": "Georgia 811 “December Gift Card” Sweepstakes (5 Winners)",
           "summary": "Five winners will each score a $100 gift card this December. GOOD LUCK! 🎉🎁 The post Georgia 811 “December Gift Card” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 03 Dec 2026 20:00:41 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/poppi-shirley-vibes-instant-win-game-135-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/poppi-shirley-vibes-instant-win-game-135-winners.html",
-          "title": "poppi “Shirley Vibes” Instant Win Game (135 Winners)",
-          "summary": "Imagine winning up to $1,000 in digital gift cards just by sipping your poppi daily for your shot! GOOD LUCK! 🎉💰 The post poppi “Shirley Vibes” Instant Win Game (135 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 19:35:09 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/ryan-seacrest-italys-treasures-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/ryan-seacrest-italys-treasures-sweepstakes.html",
-          "title": "Ryan Seacrest “Italy’s Treasures” Sweepstakes",
-          "summary": "One lucky winner scores a 12-day trip to Italy for two this holiday season. GOOD LUCK! 🎉✈️ The post Ryan Seacrest “Italy’s Treasures” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 19:00:59 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/kinder-bueno-yes-bueno-instant-win-game-3509-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/kinder-bueno-yes-bueno-instant-win-game-3509-winners.html",
-          "title": "Kinder Bueno “Yes Bueno” Instant Win Game (3,509 Winners)",
-          "summary": "A $50,000 certified check could be yours, plus over 3,500 instant win prizes are up for grabs daily! GOOD LUCK! 🎉🍫 The post Kinder Bueno “Yes Bueno” Instant Win Game (3,509 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 18:00:15 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/extended-stay-12-days-of-holiday-cheer-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/extended-stay-12-days-of-holiday-cheer-sweepstakes-12-winners.html",
-          "title": "Extended Stay “12 Days of Holiday Cheer” Sweepstakes (12 Winners)",
-          "summary": "12 lucky winners will score a $300 Amazon gift card just in time for the holidays! GOOD LUCK! 🎉🎁 The post Extended Stay “12 Days of Holiday Cheer” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 17:25:14 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
