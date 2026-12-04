@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-04T05:10:18.546Z",
+  "generatedAt": "2026-12-04T07:10:18.158Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987399",
+          "url": "https://www.ozbargain.com.au/node/987399",
+          "title": "OutdoorMaster Ski Goggles with Cover Snowboard Snow Goggles, OTG Anti-Fog, 100% UV Protection for $7.85 with Free Delivery @BigW",
+          "summary": "Use Code YAY25 to get $25 discount. Discount code expires 6 December. OutdoorMaster Ski Goggles PRO Frameless Interchangeable Lens 100% UV400 Protection for OM-2 is also available for … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 17:07:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987397",
+          "url": "https://www.ozbargain.com.au/node/987397",
+          "title": "Panasonic Lumix S5II w/20-60 & 50mm Kit $2499 @ CameraHouse (Free Delivery or C&C)",
+          "summary": "First ever post, go easy ;) I've been keeping an eye on this camera and I think this is the best deal I've come across. During Black Friday sales this was $2499 at JB (without the 50mm … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 17:01:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987385",
+          "url": "https://www.ozbargain.com.au/node/987385",
+          "title": "LEGO Jurassic World Dinosaur Fossils: Triceratops Skull 76969 $38.50 (Click & Collect Only) @ Myer",
+          "summary": "Currently on clearance at myer and another 30% off all clearance items brought it to $38.50. Young paleontologists aged 9 and up can enjoy imaginative Jurassic World play by collecting dinosaur … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 16:19:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987378",
+          "url": "https://www.ozbargain.com.au/node/987378",
+          "title": "Kogan Mobile 365 Days Prepaid SIMs: 350GB $169, 900GB $199 @ Kogan Mobile",
+          "summary": "Discounted 365 day plans. $169 350GB. $199 900GB. These can be used as recharge vouchers. Use code APPLOVE on the app as a new account on Kogan to get an extra $5 off! The unique Kogan Mobile … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 15:39:47 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987375",
           "url": "https://www.ozbargain.com.au/node/987375",
@@ -35,6 +83,18 @@
           "title": "NBN 100/20 or 500/50 $59/Month, 1000/100 $75/Month for 6 Months (New and Existing Customers) @ Belong",
           "summary": "New 6 Month deal: Download/Upload Speed Promo Price nbn Technology 100/20 $59/month for 6 months FTTN, FTTB, FTTC 500/50 $59/month for 6 months FTTP, HFC 1000/100 … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 11:05:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987327",
+          "url": "https://www.ozbargain.com.au/node/987327",
+          "title": "San Remo Pasta 500g (Fettuccine, Linguine, Tubular Spaghetti) $2.30 & Lasagna 375g $3 +Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "Select 500g packs of San Remo pasta—including Fettuccine, No. 1 Linguine, and No. 6 Tubular Spaghetti—are listed at $2.30 each (down from $2.95, 22% off, or $0.46 per 100g), alongside No. 100 … ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 10:30:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -179,66 +239,6 @@
           "title": "Kenwood Titanium Chef Baker Stand Mixer (KVC65.001SI) $469 ($459 with Mastercard) Delivered @ Amazon AU",
           "summary": "Been monitoring all the deals for stand mixers and finally pulled the plug! unsure if it is ATL but seems the lowest on amazon. Hope it's a good deal. I like the idea of integrated scale … ]]>",
           "publishedAt": "Thu, 03 Dec 2026 20:04:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987221",
-          "url": "https://www.ozbargain.com.au/node/987221",
-          "title": "Tesla Accessories: MENNEKES 22kW Charging Cable 7.5m $248 + $10 Delivery @ Tesla",
-          "summary": "Tesla Supercharged Week Accessories Sale: https://shop.tesla.com/en_au/category/special-collections Tesla Australia has added a bunch of accessories and apparel to the Supercharged Week sale section … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 19:41:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987218",
-          "url": "https://www.ozbargain.com.au/node/987218",
-          "title": "Apple 14-Inch MacBook Pro: M6 12C CPU/12C GPU 16GB/1TB Space Black $2,999.99 Delivered @ Costco (Membership Required)",
-          "summary": "If you can price beat with officeworks, for $2850 this is the cheapest Macbook Pro you can buy today and it's the m6 so not the worst price in the world. Space black only. ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 19:25:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987210",
-          "url": "https://www.ozbargain.com.au/node/987210",
-          "title": "Enquire to Buy Franck Muller Watches at up to 35% off & Zenith Watches at up to 25% off @ House of Kennedy",
-          "summary": "Before anybody starts…I bought 10. Experience the wonderful world of Franck Muller where every timepiece and collection is both conceptualised and carefully crafted in-house with a true … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 18:58:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987208",
-          "url": "https://www.ozbargain.com.au/node/987208",
-          "title": "Kettle Ridge Cut Potato Chips 165g $3 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "Kettle Ridge Cut Potato Chips 165g (European Sour Cream & Chives, Himalayan Salt, Salt & Vinegar, Japanese Fried Chicken) $3.00 (~50%–53.8% Off) Select 165g bags of Kettle Ridge Cut potato … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 18:38:06 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987207",
-          "url": "https://www.ozbargain.com.au/node/987207",
-          "title": "Motorola G86 Power 128GB - $299 Delivered (or C&C) @ JB Hi Fi",
-          "summary": "Motorola g86 power is at special price $299 at JB hi Fi. And price beat at office work to get 5% additional off . OW link: … ]]>",
-          "publishedAt": "Thu, 03 Dec 2026 18:22:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
