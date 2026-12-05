@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-04T23:10:18.696Z",
+  "generatedAt": "2026-12-05T01:10:26.063Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987496",
+          "url": "https://www.ozbargain.com.au/node/987496",
+          "title": "Free OzBargain Orange Case with Each YubiKey: Security Key C NFC $48, YubiKey 5C NFC $96.50 + $9.95 Delivery @ IronSights",
+          "summary": "Hi all, Ryan from IronSights here (store rep). First up, thank you. The Black Friday post went further than we ever expected and you cleaned us out of a few keys. Plenty of you also took the time to … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 10:35:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987485",
+          "url": "https://www.ozbargain.com.au/node/987485",
+          "title": "IKEA Tegelön 4-Seat Outdoor Conversation Set (Dark Grey/Black) $479 (Was $1,169.10) + Delivery / Click & Collect @ IKEA",
+          "summary": "59% off (save $690.10) on the TEGELÖN 4-seat outdoor conversation set in dark grey/black (Article no. 405.811.48). Price is valid until 11 Jan 2027 or while stock lasts. What's included: • … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 09:24:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987452",
           "url": "https://www.ozbargain.com.au/node/987452",
@@ -174,18 +198,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987398",
-          "url": "https://www.ozbargain.com.au/node/987398",
-          "title": "Levede TV Stand Cabinet Entertainment Unit Stand 140cm 5-Drawers Storage Shelves $35.95 + Delivery @ Sello Products BIG W",
-          "summary": "Nice discount on 140cm TV trollery with free delivery to select areas from BigW (I bought it and it shows free delivery for me). Use Code YAY50 to get $50 discount. Discount code expires 6 December. ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 17:02:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987397",
           "url": "https://www.ozbargain.com.au/node/987397",
           "title": "Panasonic Lumix S5II w/20-60 & 50mm Kit $2,499 Delivered / C&C @ Camera House",
@@ -227,18 +239,6 @@
           "title": "[SUBS] The Dog Stars - Movie Streaming @ Disney+",
           "summary": "In a post-pandemic world, a man lives in a Colorado hangar with his dog and a companion. But, a mysterious radio transmission during a flight soon prompts him to search for its source. ]]>",
           "publishedAt": "Fri, 04 Dec 2026 15:24:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987362",
-          "url": "https://www.ozbargain.com.au/node/987362",
-          "title": "Spend $200 Get $30 off for My Dan's Members + Delivery ($0 C&C) @ Dan Murphy's",
-          "summary": "Spend $200 Get $30 - GET30 Offer available to My Dan’s members from 04/12/2026 to 06/12/2026 using code GET30 at online checkout. Excludes Champagne. Dan Murphy’s online and app orders only. … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 13:34:32 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/yamaha-home-audio-holiday-sweepstakes-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/yamaha-home-audio-holiday-sweepstakes-5-winners.html",
+          "title": "Yamaha Home Audio “Holiday” Sweepstakes (5 Winners)",
+          "summary": "Calling all FreebieSharkers, your shot at a Yamaha Hi-Fi Stereo Receiver is here this holiday season, five winners will score one! GOOD LUCK! 🎉🎵 The post Yamaha Home Audio “Holiday” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 00:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/cash-app-streaks-sweepstakes-9506-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/cash-app-streaks-sweepstakes-9506-winners.html",
+          "title": "Cash App “Streaks” Sweepstakes (9,506 Winners)",
+          "summary": "Cold hard cash totaling thousands of dollars could be yours through this sweepstakes with 9,506 winners. GOOD LUCK! 🎉💰 The post Cash App “Streaks” Sweepstakes (9,506 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 04 Dec 2026 23:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/cutwater-pga-tour-championship-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/cutwater-pga-tour-championship-sweepstakes.html",
           "title": "Cutwater “PGA Tour Championship” Sweepstakes",
@@ -676,10 +700,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
-          "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
-          "summary": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
+          "url": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
+          "title": "FREE $5 EVgo Electric Vehicle Charging Credit",
+          "summary": "EV drivers, grab a free $5 charging credit from EVgo by entering promo code HOLIDAYADVENTURES5 in the app! The post FREE $5 EVgo Electric Vehicle Charging Credit appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 13:22:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -688,10 +712,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
-          "url": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
-          "title": "FREE $5 EVgo Electric Vehicle Charging Credit",
-          "summary": "EV drivers, grab a free $5 charging credit from EVgo by entering promo code HOLIDAYADVENTURES5 in the app! The post FREE $5 EVgo Electric Vehicle Charging Credit appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
+          "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
+          "summary": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 13:22:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -741,30 +765,6 @@
           "title": "FREE Pepperidge Farm Holiday Cookie Courier (December 4)",
           "summary": "🍪 On December 4, Pepperidge Farm is giving away FREE Holiday Cookie Couriers filled with holiday cookies and a personalized note, with three drop times: 9 a.m., 12 p.m., and 2 p.m. EST. The post FREE Pepperidge Farm Holiday Cookie Courier (December 4) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 10:00:01 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/colliers-cheese-powerful-robust-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/colliers-cheese-powerful-robust-instagram-giveaway.html",
-          "title": "Colliers Cheese “Powerful & Robust” Instagram Giveaway",
-          "summary": "The holidays just got cheesier with a chance to win 24 blocks of Colliers Cheese. GOOD LUCK! 🎉🧀 The post Colliers Cheese “Powerful & Robust” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 02:38:53 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/filterbuy-burnies-winner-wonderland-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/filterbuy-burnies-winner-wonderland-sweepstakes.html",
-          "title": "Filterbuy “Burnie’s Winner Wonderland” Sweepstakes",
-          "summary": "Win $27,000 in cash this holiday season for a chance to ring in the new year rich! GOOD LUCK! 🎉💰 The post Filterbuy “Burnie’s Winner Wonderland” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 00:00:25 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
