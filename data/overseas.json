@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-05T12:51:40.189Z",
+  "generatedAt": "2026-12-05T13:10:31.085Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987569",
+          "url": "https://www.ozbargain.com.au/node/987569",
+          "title": "[NT] $1 Bus Fares at Alice Springs, Darwin, Palmerston and Connecting Rural Areas @ Northern Territory Government",
+          "summary": "The fare will be a $1 for 3 hours of travel from the time your journey starts. You can transfer between buses as many times as you need within the 3 hour travel period. A new $1 fare will only … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 21:37:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987568",
           "url": "https://www.ozbargain.com.au/node/987568",
@@ -47,18 +59,6 @@
           "title": "Samsung Galaxy Z Flip6 512GB Yellow $999.99 Delivered @ Costco (Membership Required)",
           "summary": "Description Samsung Galaxy Z Flip6 512GB Yellow SM-F741BZYEATS A pocket sized powerhouse that flips open to full size, Galaxy Z Flip6 has arrived. Pick from a range of fresh new … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 18:55:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987544",
-          "url": "https://www.ozbargain.com.au/node/987544",
-          "title": "Aberlour 12yo Scotch Whisky 700ml $95 + Delivery ($0 C&C) @ BWS",
-          "summary": "Great price for this single malt. Comes down to $76 after TCB cashback. Also available on amazon with $10 coupon ( $95 - $10 = $85) ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 18:39:01 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -138,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987524",
-          "url": "https://www.ozbargain.com.au/node/987524",
-          "title": "Extra $2,000 Cashback on Top of Existing $4,000 Cashback for BYD Sealion 7 from $48,990 + on-Road Costs @ BYD",
-          "summary": "Similar to the deal in November. Extra $2,000 Cashback on Top of Existing $4,000 Cashback for BYD Sealion 7 from $48,990 + On-Road Costs @ BYD BYD is holding its \"one-day-only\" repeat of … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 15:43:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987517",
           "url": "https://www.ozbargain.com.au/node/987517",
           "title": "Polaroid Instant Camera Go Generation 3 - Pokémon Pikachu Edition $117 (RRP $159.95) Delivered @ Amazon AU",
@@ -215,6 +203,18 @@
           "title": "12 Days of Deals - Day 4: up to 60% off, TCL 65\" QLED TV $699.99 @ Costco (Membership Req)",
           "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 4, with savings of up to 60%. Product Was Now Save Discount Bestway Hydro Force Adventure Elite X4 Raft Set $249.99 … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 10:14:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987490",
+          "url": "https://www.ozbargain.com.au/node/987490",
+          "title": "Single-vineyard Sauvignon Blanc 2025 12-Bottles $110 (RRP $336) Delivered / SA C&C @ Bec Hardy Wines",
+          "summary": "🏆 95 Points - Tony Love, Wine Pilot \"One of the more fascinating Sauvignon Blanc wines to enter our hemisphere in recent times, and a grand addition to the esteemed lexicon of South … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 09:57:53 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
