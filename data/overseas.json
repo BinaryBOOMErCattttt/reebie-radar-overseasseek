@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-05T21:10:19.493Z",
+  "generatedAt": "2026-12-05T21:40:51.713Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987584",
+          "url": "https://www.ozbargain.com.au/node/987584",
+          "title": "Primal Hatch Jurassic World Interactive Toy Dinosaur & Egg $51.80 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+          "summary": "Seems cool. Good price. Other colourway on sale for $85 and rrp is $110 or currently $99 at other stores, kmart etc. ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 03:58:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987577",
           "url": "https://www.ozbargain.com.au/node/987577",
@@ -35,18 +47,6 @@
           "title": "[Prime] Dreame Hair Gleam Hair Dryer Gray $54.32 Delivered @ Amazon AU",
           "summary": "Terms : Promotion terms Prime: 20% off Beauty – Terms and Conditions These terms and conditions apply to the offer where select Prime members who purchase at least one eligible Beauty product … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 21:16:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987554",
-          "url": "https://www.ozbargain.com.au/node/987554",
-          "title": "3% Cashback on $100 ShopBack Super Swap Gift Cards (Limited Stock) @ ShopBack",
-          "summary": "(Sephora AU is temporarily unavailable) The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 20:52:37 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -119,6 +119,18 @@
           "title": "Super Mario Bros. (1993) - Free to Stream with Ads @ SBS on Demand",
           "summary": "Brooklyn plumbers Mario and Luigi try to rescue Princess Daisy from King Koopa and the Goombas in a dinosaur world. ]]>",
           "publishedAt": "Sat, 05 Dec 2026 17:58:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987537",
+          "url": "https://www.ozbargain.com.au/node/987537",
+          "title": "Amazon Fire TV Stick 4K Plus $49 (RRP $139) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "as below and go Scotty for saving the effort filling the spaces. but yea limited time deal per amazon Features: ADVANCED 4K STREAMING - Elevate your entertainment with the next generation … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 17:57:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Free OzBargain Orange Case with Each YubiKey: Security Key C NFC $48, YubiKey 5C NFC $96.50 + $9.95 Delivery @ IronSights",
           "summary": "Hi all, Ryan from IronSights here (store rep). First up, thank you. The Black Friday post went further than we ever expected and you cleaned us out of a few keys. Plenty of you also took the time to … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 10:35:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987495",
-          "url": "https://www.ozbargain.com.au/node/987495",
-          "title": "12 Days of Deals - Day 4: up to 60% off, TCL 65\" QLED TV $699.99 @ Costco (Membership Req)",
-          "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 4, with savings of up to 60%. Product Was Now Save Discount Bestway Hydro Force Adventure Elite X4 Raft Set $249.99 … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 10:14:43 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
