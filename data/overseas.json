@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-05T05:10:21.368Z",
+  "generatedAt": "2026-12-05T07:10:19.836Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987531",
+          "url": "https://www.ozbargain.com.au/node/987531",
+          "title": "XTM Vbdl LED Driving Lights 220mm $65.00 (Was $179.99) + Shipping / $0 C&C @ BCF",
+          "summary": "First time long time! Spotted these while looking for Chrissy bargains. Pretty good reviews. Features * 16,000 Lumens per pair (8,000 lumens per light) * 1 LUX at 1.050m/Pair * 220mm diameter * 32 … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 17:12:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987528",
+          "url": "https://www.ozbargain.com.au/node/987528",
+          "title": "Shark FlexBreeze Hydrogo Misting Portable Fan (Dark Grey and Dove) $99.99 ($89.99 with ubank, RRP $199.99) Delivered @ Amazon AU",
+          "summary": "Near ATL for this popular fan. It's the mini-version but comes with a built in water tank which is pretty neat, however, the delivery is a long ways away for some reason. Original Coupon Deal ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 16:33:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987527",
+          "url": "https://www.ozbargain.com.au/node/987527",
+          "title": "Up to 70% off Mens Clearance Clothing Plus Extra 25-50% off Selected Range. @Myer",
+          "summary": "Myer have some good deals on their Men's clearance items and they also have extra 25-50% Off a selcted range. ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 16:31:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987526",
+          "url": "https://www.ozbargain.com.au/node/987526",
+          "title": "LEGO Smart Play Sets up to 42% off (E.g. Luke's Landspeeder 75420 $35, Yoda's Hut 75422 $59, Cantina 75425 $77) Delivered @ MYER",
+          "summary": "Myer has marked down the LEGO Star Wars and Pokémon SMART Play ranges by 20% to 42% off RRP, including 41%–42% off select Star Wars sets. Important: All-In-One vs. Compatible Sets All-In-One … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 16:07:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987524",
           "url": "https://www.ozbargain.com.au/node/987524",
@@ -32,7 +80,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987517",
           "url": "https://www.ozbargain.com.au/node/987517",
-          "title": "Polaroid - Pokémon Pikachu Go Camera - $117 (RRP $159.95) Delivered @ Amazon AU",
+          "title": "Polaroid Instant Camera Go Generation 3 - Pokémon Pikachu Edition $117 (RRP $159.95) Delivered @ Amazon AU",
           "summary": "What? The world’s smallest instant analog camera is evolving! In an iconic Pikachu design with a lightning bolt lanyard charm, this special edition Go Gen 3 camera is made to Go anywhere and … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 14:30:03 +1100",
           "kindHint": "deal",
@@ -191,54 +239,6 @@
           "title": "Dune Junior Traveller Camping Chair, 2 for $20 + Shipping / $0 C&C @ Anaconda",
           "summary": "Got 2 kids? Do you need something for them to sit on for $10? Both colours available. Get $5 in-store credit with click-and-collect. Features • Kid-sized camping chair designed for comfort, … ]]>",
           "publishedAt": "Fri, 04 Dec 2026 20:10:50 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987420",
-          "url": "https://www.ozbargain.com.au/node/987420",
-          "title": "dreame R10 Pure Cordless Vacuum Cleaner $119.99 (Was $159) Delivered @ Dreame Official AU via Amazon AU",
-          "summary": "120 AW Suction Power Eco Mode up to 60 min, Med Mode up to 27 min, Turbo Mode up to 8 min Additional $10 off using a Ubank Visa Debit card at the checkout (code: UBANK10) ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:45:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987417",
-          "url": "https://www.ozbargain.com.au/node/987417",
-          "title": "Up to 60% off Estee Lauder, 50% off Jo Malone & Clinique + $10 Del ($0/$150 Order) @ The Company Store",
-          "summary": "Received an email earlier about a flash sale at the Estee Lauder corporate store. Up to 60% off these brands: * Estee Lauder * Clinique * Tom Ford Beauty * La Mer * Aramis * Killian * LAB Series * … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:31:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987415",
-          "url": "https://www.ozbargain.com.au/node/987415",
-          "title": "[eBook] Hyperion (Book 1) by Dan Simmons $4.99 @ Amazon AU",
-          "summary": "Just seen this deal on amazon, no idea when it ends was in my watch list ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 19:06:20 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987412",
-          "url": "https://www.ozbargain.com.au/node/987412",
-          "title": "Anker EverFrost Powered Cooler 40 (Battery Included) $499 (RRP $1,699) Delivered @ Anker Solix AU",
-          "summary": "Hi OzBargainers, The EverFrost Cooler 30 sold out quickly, but we’ve seen there’s still strong interest from users who missed out. So to help meet that demand, we’re releasing an additional … ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 18:51:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
