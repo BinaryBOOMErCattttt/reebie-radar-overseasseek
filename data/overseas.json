@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:10:19.777Z",
+  "generatedAt": "2026-12-05T12:51:40.189Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -11,6 +11,18 @@
           "title": "Dreame Hair Gleam Hair Dryer Gray $54.32 Delivered @Amazon AU",
           "summary": "Terms : Promotion terms Prime: 20% off Beauty – Terms and Conditions These terms and conditions apply to the offer where select Prime members who purchase at least one eligible Beauty product … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 21:16:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987554",
+          "url": "https://www.ozbargain.com.au/node/987554",
+          "title": "3% Cashback on $100 ShopBack Super Swap Gift Cards (Limited Stock) @ ShopBack",
+          "summary": "(Sephora AU is temporarily unavailable) The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 20:52:37 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -59,6 +71,18 @@
           "title": "[Switch] Moving Out $3.75 @ Nintendo eShop",
           "summary": "Equal ATL, same as this time last year. There is a demo if you want to try it before purchasing. Moving Out is a ridiculous physics-based moving simulator that brings new meaning to \"couch … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 18:07:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987539",
+          "url": "https://www.ozbargain.com.au/node/987539",
+          "title": "Free 12 Months of Uber One for Those with Uber for Business",
+          "summary": "My Uber One had just expired recently and I opened the app and was offered 12 months of Uber One for free. I have a Uber for business profile linked through my workplace, which is a requirement of … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 18:01:30 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,18 +222,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987490",
-          "url": "https://www.ozbargain.com.au/node/987490",
-          "title": "Single-vineyard Sauvignon Blanc 2025 12-Bottles $110 (RRP $336) Delivered / SA C&C @ Bec Hardy Wines",
-          "summary": "🏆 95 Points - Tony Love, Wine Pilot \"One of the more fascinating Sauvignon Blanc wines to enter our hemisphere in recent times, and a grand addition to the esteemed lexicon of South … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 09:57:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987485",
           "url": "https://www.ozbargain.com.au/node/987485",
           "title": "IKEA Tegelön 4-Seat Outdoor Conversation Set (Dark Grey/Black) $479 (Was $1,169.10) + Delivery / Click & Collect @ IKEA",
@@ -232,24 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987441",
-          "url": "https://www.ozbargain.com.au/node/987441",
-          "title": "eGift Cards: 10% off Uber (Expired), 15% off The Gift of Fun, $10 Promo Credit on $100 Apple eGift Card Spend @ Amazon AU",
-          "summary": "Uber Unavailable, may return. The Gift of Fun Apple How to use Uber gift cards to pay for past Uber and Uber Eats purchases In order to qualify for the $10 promotional credit (which can be used … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 00:11:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/the-resilience-ladder-backups-snapshots-dr-shared-storage-ha-and-when-each-is-worth-the-cost/",
+          "url": "https://lowendbox.com/blog/the-resilience-ladder-backups-snapshots-dr-shared-storage-ha-and-when-each-is-worth-the-cost/",
+          "title": "The Resilience Ladder: Backups, Snapshots, DR, Shared Storage, HA – and When Each is Worth the Cost",
+          "summary": "Today we're featuring a guest post from Solus, the industry-leading virtualization management platform. This is a great insight into the tiered nature of putting together modern infrastructure. It's not as straight-forward as you might think and this is informative thinking from a leader in this space. The post The Resilience Ladder: Backups, Snapshots, DR, Shared Storage, HA – and When Each is Worth the Cost appeared first on LowEndBox . ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 12:00:24 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
           "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-win-100-from-jon-biloh-on-lowendtalk/",
-          "url": "https://lowendbox.com/blog/black-friday-win-100-from-jon-biloh-on-lowendtalk/",
-          "title": "[BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk!",
-          "summary": "This Black Friday, the owner of LowEndTalk, ServerVerify, and LowEndBox, Jon Biloh, is giving away $500 to our community members! Now through November 30. The post [BLACK FRIDAY] Win $100 from Jon Biloh on LowEndTalk! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 17:00:10 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/enwild-darn-tough-socks-for-life-sweepstakes-2-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/enwild-darn-tough-socks-for-life-sweepstakes-2-winners.html",
+          "title": "Enwild “Darn Tough Socks for Life” Sweepstakes (2 Winners)",
+          "summary": "Win a full week of Darn Tough socks, 7 pairs each, for 2 lucky winners! GOOD LUCK! 🎉🧦 The post Enwild “Darn Tough Socks for Life” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 12:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/dole-x-minecraft-t-shirt-facebook-sweepstakes-15-winners.html",
           "url": "https://www.freebieshark.com/2026/12/dole-x-minecraft-t-shirt-facebook-sweepstakes-15-winners.html",
@@ -712,10 +724,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
-          "url": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
-          "title": "FREE $5 EVgo Electric Vehicle Charging Credit",
-          "summary": "EV drivers, grab a free $5 charging credit from EVgo by entering promo code HOLIDAYADVENTURES5 in the app! The post FREE $5 EVgo Electric Vehicle Charging Credit appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
+          "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
+          "summary": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 13:22:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -724,10 +736,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
-          "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
-          "summary": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
+          "url": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
+          "title": "FREE $5 EVgo Electric Vehicle Charging Credit",
+          "summary": "EV drivers, grab a free $5 charging credit from EVgo by entering promo code HOLIDAYADVENTURES5 in the app! The post FREE $5 EVgo Electric Vehicle Charging Credit appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 13:22:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -753,18 +765,6 @@
           "title": "Smoothie King “Healthy Habits Holidays” Instant Win Game (350,001 Winners)",
           "summary": "OVER 350,000 winners will score smoothie rewards and cash in this instant-win holiday game. GOOD LUCK! 🎉🍌 The post Smoothie King “Healthy Habits Holidays” Instant Win Game (350,001 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 04 Dec 2026 12:35:09 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-today-only.html",
-          "url": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-today-only.html",
-          "title": "Great American Cookies: FREE Cookie (Today Only)",
-          "summary": "Great American Cookies is giving away a FREE Chocolate Chip or Sugar Cookie today, December 4, just for downloading their app and joining the loyalty program! The post Great American Cookies: FREE Cookie (Today Only) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 12:34:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
