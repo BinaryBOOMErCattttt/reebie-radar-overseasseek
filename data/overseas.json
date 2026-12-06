@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-06T12:49:53.772Z",
+  "generatedAt": "2026-12-06T13:10:20.260Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987687",
+          "url": "https://www.ozbargain.com.au/node/987687",
+          "title": "[iOS] SpeakDo Pro Lifetime Free (Was A$39.99) @ App Store",
+          "summary": "Hi all, I'm the developer of SpeakDo, a small indie iPhone app that turns what you say into an organised to-do list. Just talk, and it writes up your tasks, picks out dates and sorts them for … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 23:18:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987680",
           "url": "https://www.ozbargain.com.au/node/987680",
@@ -119,18 +131,6 @@
           "title": "Theragun Sense 2.0 Massage Gun $299 Delivered @ Myer",
           "summary": "Screen Type: LED/LCD Dimensions: 24.4 x 21.5 x 8.4 cm Features: Relaxing Massage with Built-In Guided Routines Warranty Type: Replacement Warranty Duration: 1-year limited warranty Set Includes: … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 16:47:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987643",
-          "url": "https://www.ozbargain.com.au/node/987643",
-          "title": "ECOVACS DEEBOT T90 Omni Robot Vacuum and Mop $799 (RRP $2,199) Delivered @ ECOVACS via Amazon AU",
-          "summary": "Seems to be a decent price, non-pro version but the main difference is voice activation and auto detergent dispenser. Features: 【Australian Version – Official Local Stock：This … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 14:35:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
