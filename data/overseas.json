@@ -1,16 +1,28 @@
 {
-  "generatedAt": "2026-12-06T05:10:19.502Z",
+  "generatedAt": "2026-12-06T07:10:21.368Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/987646",
-          "url": "https://www.ozbargain.com.au/node/987646",
-          "title": "[WA] Burberry Brit Sheer For Her EDT 100mL $6.99 + Delivery (Free Click & Collect) @ Priceline",
-          "summary": "Cheap present for your mistress, quality not worth gifting to your wife but worth keeping your mistress around. Perth area: Priceline Pharmacy Perth Airport Priceline Booragoon Priceline Pharmacy … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 15:50:39 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987650",
+          "url": "https://www.ozbargain.com.au/node/987650",
+          "title": "Theragun Sense 2.0 Massage Gun $299 Delivered @ Myer",
+          "summary": "Screen Type: LED/LCD Dimensions: 24.4 x 21.5 x 8.4 cm Features: Relaxing Massage with Built-In Guided Routines Warranty Type: Replacement Warranty Duration: 1-year limited warranty Set Includes: … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 16:47:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987649",
+          "url": "https://www.ozbargain.com.au/node/987649",
+          "title": "Who Is Elijah 50ml EDP's $7.99 - $8.99 (94%~ off) + Delivery ($0 C&C) @ Priceline",
+          "summary": "Seems like they're not carrying this brand anymore, but have heard really great things about this brand. Limited C&C available but worth a shot trying. Just ordered 3 Eau for C&C and … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 16:37:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -20,7 +32,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987644",
           "url": "https://www.ozbargain.com.au/node/987644",
-          "title": "[Refurb] (B-Grade) Apple MacBook Pro 14\" M2 Pro (2023) 32GB RAM 512GB SSD Delivered $1349.00 @ Aus Computer Traders",
+          "title": "[Refurb] (B-Grade) Apple MacBook Pro 14\" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders",
           "summary": "[Refurb] Apple MacBook Pro 14\" M2 Pro (2023) 32GB RAM 512GB SSD Grade B Delivered $1349.00 @ Aus Computer Traders M2 Pro 32GB Grade B also available on eBay ACT store M1 Pro 32GB/512GB B … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 15:16:54 +1100",
           "kindHint": "deal",
@@ -56,8 +68,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987627",
           "url": "https://www.ozbargain.com.au/node/987627",
-          "title": "[Box Damaged] Sony 100-400mm F4.5 GM $4193.10 / Sony FE 28-70mm F2 GM $3103.20 Delivered @ Sony eBay (Excl WA, TAS, NT)",
-          "summary": "Good lens for taking instagram reels 28-70 https://www.ebay.com.au/itm/287698742550 50-150 also $3508.20 (8 left) https://www.ebay.com.au/itm/287615697337 ]]>",
+          "title": "[Box Damaged] Sony 100-400mm F4.5 GM $4193.10, Sony FE 28-70mm F2 GM $3103.20 Delivered @ Sony eBay (Excl. WA, TAS, NT)",
+          "summary": "Good lens for taking instagram reels 28-70 https://www.ebay.com.au/itm/287698742550 50-150 also $3508.20 (8 left) https://www.ebay.com.au/itm/287615697337 Excludes Northern Territory, Perth Metro, … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 11:23:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -116,8 +128,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987584",
           "url": "https://www.ozbargain.com.au/node/987584",
-          "title": "Primal Hatch Jurassic World Interactive Toy Dinosaur & Egg $51.80 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-          "summary": "Seems cool. Good price. Other colourway on sale for $85 and rrp is $110 or currently $99 at other stores, kmart etc. ]]>",
+          "title": "Primal Hatch Jurassic World Interactive Toy Dinosaur & Egg $51.80 + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)",
+          "summary": "Seems cool. Good price. Other colourway on sale for $85 and rrp is $110 or currently $99 at other stores, kmart etc. NOTE: these items cannot be shipped to some areas, including NT. ]]>",
           "publishedAt": "Sun, 06 Dec 2026 03:58:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -150,11 +162,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987580",
+          "url": "https://www.ozbargain.com.au/node/987580",
+          "title": "Amazon: 9.5% Cashback on Amazon Devices, 4% on Cameras & Accessories, Baby Products, Musical Instrument, + More @ TopCashback AU",
+          "summary": "Category Cashback Amazon Devices (Kindles, Echo, Fire TV & Tablet, Ring Smart Security, Eero Mesh Wi-Fi) 9.5% Baby Products (excludes nappies, food, toys); Cameras & … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 00:46:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987577",
           "url": "https://www.ozbargain.com.au/node/987577",
           "title": "The Dark Knight Trilogy (4K UHD + Blu-ray) $60.89 (RRP $84.74) Delivered @ Amazon UK via AU",
           "summary": "The Batman trilogy in 4k. Should be here before Christmas as a stocking stuffer. The camels think this is the cheapest it’s been for a while: https://au.camelcamelcamel.com/product/B076B587K6 Deal … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 23:51:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987576",
+          "url": "https://www.ozbargain.com.au/node/987576",
+          "title": "[NSW] $25 off $125+ Spend on Full Priced Items (Exclusions Apply) @ Heinemann Tax & Duty Free (Sydney Airport T1)",
+          "summary": "Valid from 13.11.2026 to 13.01.2027. AUD $25 off is valid for transactions AUD $125 and above on full priced items only. A screenshot of this page must be presented to enjoy the offer. Start your … ]]>",
+          "publishedAt": "Sat, 05 Dec 2026 23:22:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "3% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
           "summary": "(Sephora AU is temporarily unavailable) The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, … ]]>",
           "publishedAt": "Sat, 05 Dec 2026 20:52:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987548",
-          "url": "https://www.ozbargain.com.au/node/987548",
-          "title": "JURA C8 Piano Black (Inta) $979 (Via Pay Less Bubble) @ The Good Guys",
-          "summary": "The C8 Piano Black (Inta) brews espresso, cappuccino, and latte macchiato with a 15 bar pump and integrated grinder. Compact in size, this JURA automatic coffee machine fits comfortably in … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 19:08:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987547",
-          "url": "https://www.ozbargain.com.au/node/987547",
-          "title": "Oral-B iO2 Electric Toothbrush Black & Lynx Body Wash Africa $34.50 @ Coles Online",
-          "summary": "Coles Online/click and collect Currently on discount at 69, add another eligible item, stack with the code, bring the price down to 34.5. I added 1 pc Lynx Body Wash Africa, Coles App- Health and … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 19:03:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987546",
-          "url": "https://www.ozbargain.com.au/node/987546",
-          "title": "Samsung Galaxy Z Flip6 512GB Yellow $999.99 Delivered @ Costco (Membership Required)",
-          "summary": "Description Samsung Galaxy Z Flip6 512GB Yellow SM-F741BZYEATS A pocket sized powerhouse that flips open to full size, Galaxy Z Flip6 has arrived. Pick from a range of fresh new … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 18:55:59 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
