@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-06T09:10:19.906Z",
+  "generatedAt": "2026-12-06T11:10:18.792Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987675",
+          "url": "https://www.ozbargain.com.au/node/987675",
+          "title": "Oral-B Io Advanced Clean Brush Heads 8-Pack $57.60 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+          "summary": "Picked this up after the iO2 toothbrush deal yesterday. $57.60 with Subscribe & Save, $7.20 a head. Same 8-pack is $64 at Shaver Shop, so Subscribe & Save price is the saving here and you … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 21:05:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987668",
+          "url": "https://www.ozbargain.com.au/node/987668",
+          "title": "3x Pharmacy Action Mometasone Nasal Allergy Spray + Bundle With [SHORT DATED] Antihistamine $37.99 Delivered @ PharmacySavings",
+          "summary": "Hi Ozbargainers, We ran a Pharmacy Action Mometasone deal back in May and while the votes were fairly low our click to sales conversion rate was huge, this generally tells me there are loyal fans of … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 20:01:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987659",
           "url": "https://www.ozbargain.com.au/node/987659",
@@ -71,30 +95,6 @@
           "title": "Theragun Sense 2.0 Massage Gun $299 Delivered @ Myer",
           "summary": "Screen Type: LED/LCD Dimensions: 24.4 x 21.5 x 8.4 cm Features: Relaxing Massage with Built-In Guided Routines Warranty Type: Replacement Warranty Duration: 1-year limited warranty Set Includes: … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 16:47:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987649",
-          "url": "https://www.ozbargain.com.au/node/987649",
-          "title": "Who Is Elijah 50ml EDP's $7.99 - $8.99 (94%~ off) + Delivery ($0 C&C) @ Priceline",
-          "summary": "Seems like they're not carrying this brand anymore, but have heard really great things about this brand. Limited C&C available but worth a shot trying. Just ordered 3 Eau for C&C and … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 16:37:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987644",
-          "url": "https://www.ozbargain.com.au/node/987644",
-          "title": "[Refurb] (B-Grade) Apple MacBook Pro 14\" M2 Pro (2023), 32GB RAM, 512GB SSD $1349 Delivered @ Australian Computer Traders",
-          "summary": "[Refurb] Apple MacBook Pro 14\" M2 Pro (2023) 32GB RAM 512GB SSD Grade B Delivered $1349.00 @ Aus Computer Traders M2 Pro 32GB Grade B also available on eBay ACT store M1 Pro 32GB/512GB B … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 15:16:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987619",
+          "url": "https://www.ozbargain.com.au/node/987619",
+          "title": "Nike G.T. Cut 4 Men's Basketball Shoes $119.95 (RRP $260) + Delivery @ Foot Locker",
+          "summary": "Foot Locker has the Nike G.T. Cut 4 in this colourway down from $260 to $119.95, about 54% off. Delivery came to $10 to Melbourne. There are other colourways at $129.95. These shoes were released … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 09:55:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987614",
           "url": "https://www.ozbargain.com.au/node/987614",
           "title": "[iOS, Android] CardWarden (Loyalty & Gift Card Wallet) Tiered Lifetime Plans starting from Price of 1-Year Sub ($9.99~$39.99)",
@@ -198,6 +210,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987582",
+          "url": "https://www.ozbargain.com.au/node/987582",
+          "title": "Burberry Brit EDP 100ml $69.99 (Was $230), Clinique Aromatics 45ml $39.99, JPG Le Male 125ml $79.99 @ Chemist Warehouse",
+          "summary": "The British gave the world queuing, apologising to furniture, talking about the weather, and a perfume that smells like Christmas 🎄 in a bottle you can actually afford. Burberry Brit is $69.99 at … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 02:44:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987581",
           "url": "https://www.ozbargain.com.au/node/987581",
           "title": "Corsair Vengeance RGB DDR5 RAM 32GB (2x16GB) up to 6000MHz CL30 $669.27 (RRP $982) Delivered @ Amazon UK via AU",
@@ -215,30 +239,6 @@
           "title": "Amazon: 9.5% Cashback on Amazon Devices, 4% on Cameras & Accessories, Baby Products, Musical Instrument, + More @ TopCashback AU",
           "summary": "Category Cashback Amazon Devices (Kindles, Echo, Fire TV & Tablet, Ring Smart Security, Eero Mesh Wi-Fi) 9.5% Baby Products (excludes nappies, food, toys); Cameras & … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 00:46:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987577",
-          "url": "https://www.ozbargain.com.au/node/987577",
-          "title": "The Dark Knight Trilogy (4K UHD + Blu-ray) $60.89 (RRP $84.74) Delivered @ Amazon UK via AU",
-          "summary": "The Batman trilogy in 4k. Should be here before Christmas as a stocking stuffer. The camels think this is the cheapest it’s been for a while: https://au.camelcamelcamel.com/product/B076B587K6 Deal … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 23:51:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987571",
-          "url": "https://www.ozbargain.com.au/node/987571",
-          "title": "Latitude 28° Mastercard Cashbacks: 10% off (up to $10) Spend at Special Gift Cards",
-          "summary": "I didn't receive any e-mail, but logged in to check statement and checked rewards section to see it's available. Might be targeted offer so check your account. 10% off Special Gift Cards, … ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 22:21:30 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -777,21 +777,6 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-          "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
-          "title": "DUNK Playtest Steam Key Giveaway",
-          "summary": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
-          "publishedAt": "2026-12-03 15:27:47",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Steam"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/die-young",
           "url": "https://www.gamerpower.com/open/die-young",
           "title": "Die Young (IndieGala) Giveaway",
@@ -894,21 +879,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Playstation 4, Xbox One"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-          "title": "Lonely in the Winter (itch.io) Giveaway",
-          "summary": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-          "publishedAt": "2026-11-27 18:24:43",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$2.99",
-            "platforms": "PC, Itch.io, DRM-Free"
           }
         },
         {
@@ -1374,6 +1344,36 @@
             "source": "gamerpower",
             "worth": "$9.99",
             "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
+          "title": "Star Trek Online: Corruption Gift Pack Key Giveaway",
+          "summary": "Claim your free Star Trek Online: Corruption Gift Pack Key and unlock free in-game items, including 1 Terran Empire Odyssey Outfit, 1 Elite Services Pack, and 1 Small XP Boost. Please note that 5 ARP (Arena Reward Points) are required to claim this key.",
+          "publishedAt": "2026-03-03 12:22:02",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69a718ba231fc.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
+          "url": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
+          "title": "Blade and Soul NEO Anniversary Weapon Skin Key Giveaway",
+          "summary": "Claim your free Blade and Soul NEO Anniversary Weapon Skin Key to unlock a Hot Pink Illusion Weapon Chest and one Character Alteration Voucher. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-02-25 12:08:14",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/699f2c7ebf7f6.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
           }
         }
       ]
