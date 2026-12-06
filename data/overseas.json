@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:10:18.531Z",
+  "generatedAt": "2026-12-06T21:36:31.571Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -35,6 +35,18 @@
           "title": "Free Coles Beechwood Smoked Leg Ham with $175 Minimum (First Online Order) @ Coles Online",
           "summary": "Ham ready for Christmas for new first time Coles customers over $175. I’ve linked to the ad on FB. https://www.facebook.com/share/v/1Fk7L6Z1Md/?mibextid=wwXIfr You can get a freeee Leg Ham … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 00:57:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987692",
+          "url": "https://www.ozbargain.com.au/node/987692",
+          "title": "240W USB-C to USB-C 2m Braided Cables - 6 for $29.97 Delivered ($5/Cable) - Mix & Match Any 3 Deal Items @ Phone Armor",
+          "summary": "Phone Armor is an Australian-owned accessories brand shipping from Melbourne. 240W USB-C to USB-C braided cables, 2 m, at $5 a cable: 3 x 2 Pack = 6 cables for $29.97 delivered. That is half the … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 00:26:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987643",
+          "url": "https://www.ozbargain.com.au/node/987643",
+          "title": "ECOVACS DEEBOT T90 Omni Robot Vacuum and Mop $799 (RRP $2,199) Delivered @ ECOVACS via Amazon AU",
+          "summary": "Seems to be a decent price, non-pro version but the main difference is voice activation and auto detergent dispenser. Features: 【Australian Version – Official Local Stock：This … ]]>",
+          "publishedAt": "Sun, 06 Dec 2026 14:35:11 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987637",
           "url": "https://www.ozbargain.com.au/node/987637",
           "title": "[Android] Free: Mind Games Pro (Was $4.09), Minesweeper Pro (Was $2.09) @ Google Play",
@@ -215,30 +239,6 @@
           "title": "Zamberlan 968 Target GTX RR Comfort Fit Men's Hunting Boots – Dark Brown/Orange $199 Delivered @ SEC",
           "summary": "Zamberlan 968 Target GTX RR Comfort Fit Hiking Boots - Mens - DK Brown/Orange Highlights The Zamberlan 968 Target GTX men's hiking boots feature durable Perwanger leather, a lightweight EVA … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 10:58:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987622",
-          "url": "https://www.ozbargain.com.au/node/987622",
-          "title": "Smith's, Thins & Sunbites Grain Waves Chips from $2.50 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "A range of Smith's, Thins, and Sunbites snacks are on sale, highlighted by half-price 170g–175g share packs at $2.50 each (down from $5.00, 50% off)—including Grain Waves (Caramelised Onion … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 10:14:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987621",
-          "url": "https://www.ozbargain.com.au/node/987621",
-          "title": "Singapore Airlines: Cambodia Return PER $516, DRW $649, MEL $683, SYD $697, ADL $701, BNE $726, CNS $754 @ IWantThatFlight",
-          "summary": "Singapore Airlines has just dropped prices to Cambodia. Not sure why, but these flights are cheaper than flying to Singapore itself. Flying: Singapore Airlines to Phnom Penh (Techo International … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 10:06:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
