@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-07T17:10:18.400Z",
+  "generatedAt": "2026-12-07T19:10:42.960Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987860",
+          "url": "https://www.ozbargain.com.au/node/987860",
+          "title": "[PC, Epic] Free: Julai & Zi @ Epic Games",
+          "summary": "Another free game from Epic Games. Note - these games are not part of the weekly freebies. Zi - https://store.epicgames.com/p/next-game-c139be Zi - … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 02:51:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987827",
           "url": "https://www.ozbargain.com.au/node/987827",
@@ -119,18 +131,6 @@
           "title": "$20 off $100 Spend @ Coles via Uber Eats",
           "summary": "Coles Save $20 when you order $100 or more at Coles Details $100 minimum order (excluding promotions) This promotion does not apply to taxes, fees and customisations. Service Fee (where applicable) … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 14:46:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987766",
-          "url": "https://www.ozbargain.com.au/node/987766",
-          "title": "Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $117 (Member's Price) + Del ($0 C&C/ to Metro with $199 Order) @ Dan Murphy's",
-          "summary": "Not as cheap as the $108 from October but this price is still considered pretty good and if you're running low on happy juice for the holidays worth the difference than holding out. Remember to … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:14:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/discover-puerto-rico-parranda-mode-on-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/discover-puerto-rico-parranda-mode-on-sweepstakes.html",
+          "title": "Discover Puerto Rico “Parranda Mode: ON” Sweepstakes",
+          "summary": "Up for grabs: a Puerto Rico trip for two, flights included, this holiday season, enter now! GOOD LUCK! 🎉✨ The post Discover Puerto Rico “Parranda Mode: ON” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 18:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/no-gravity-games-free-daily-nintendo-switch-games.html",
+          "url": "https://www.freebieshark.com/2026/12/no-gravity-games-free-daily-nintendo-switch-games.html",
+          "title": "No Gravity Games: FREE Daily Nintendo Switch Games",
+          "summary": "🎮 No Gravity Games is giving away a FREE Nintendo Switch game every day starting December 7, and you can get in on it by subscribing to their newsletter for a free game! The post No Gravity Games: FREE Daily Nintendo Switch Games appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 17:32:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/peace-coffee-sweepstakes-of-the-moment-sweepstakes-20-winners.html",
           "url": "https://www.freebieshark.com/2026/12/peace-coffee-sweepstakes-of-the-moment-sweepstakes-20-winners.html",
           "title": "Peace Coffee “Sweepstakes of the Moment” Sweepstakes (20 Winners)",
@@ -741,30 +765,6 @@
           "title": "Jennifer Hudson Show “Wyndham Rewards” Sweepstakes",
           "summary": "The holidays just got cozier with a chance at a 2-night Wyndham hotel stay for two! GOOD LUCK! 🎉🏨 The post Jennifer Hudson Show “Wyndham Rewards” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sun, 06 Dec 2026 16:00:14 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/penguin-random-house-holiday-sweepstakes-2.html",
-          "url": "https://www.freebieshark.com/2026/12/penguin-random-house-holiday-sweepstakes-2.html",
-          "title": "Penguin Random House “Holiday” Sweepstakes",
-          "summary": "Up for grabs: 12 hot new books from Penguin Random House! Enter for your shot at this festive prize. GOOD LUCK! 🎉📚 The post Penguin Random House “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 15:00:22 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bones-coffee-coffee-for-a-year-sweepstakes-20.html",
-          "url": "https://www.freebieshark.com/2026/12/bones-coffee-coffee-for-a-year-sweepstakes-20.html",
-          "title": "Bones Coffee “Coffee for a Year” Sweepstakes",
-          "summary": "Imagine waking up every morning to your favorite Bones Coffee blend on someone else's dime, enter for a shot at a $432 gift card! GOOD LUCK! 🎉⎉☕ The post Bones Coffee “Coffee for a Year” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 14:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
