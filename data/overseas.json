@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-07T05:10:19.832Z",
+  "generatedAt": "2026-12-07T07:10:19.640Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987802",
+          "url": "https://www.ozbargain.com.au/node/987802",
+          "title": "Logitech MX Keys S Advanced Wireless Illuminated Keyboard (Graphite) $126.35 Delivered @ Amazon AU",
+          "summary": "$6.65 cheaper than Black Friday $133. It's $229 at Officeworks if you want to price beat to get it for $120.03. Discounted Amazon Gift Cards 10% off $50+ Spend in 1 Transaction on … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 17:32:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987791",
+          "url": "https://www.ozbargain.com.au/node/987791",
+          "title": "Dozen Original Glazed Doughnuts for $12 @ Krispy Kreme (Excludes SA)",
+          "summary": "Been a while since we have had a dozen original glazed Krispy Kreme doughnuts for $12. Available for one day only on Thursday 10/12/2026. ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 16:22:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987782",
           "url": "https://www.ozbargain.com.au/node/987782",
@@ -81,7 +105,7 @@
           "externalId": "https://www.ozbargain.com.au/node/987752",
           "url": "https://www.ozbargain.com.au/node/987752",
           "title": "Up to $50 Each for Referrer and Referee (Double Bonus) @ up Bank",
-          "summary": "Up is doubling the Hook Up a Mate bonus for now. You get your normal bonus when your mate joins, then the same amount again if they make 3 settled purchases over $5 each within 14 days of … ]]>",
+          "summary": "How this works: $50 is the maximum (cap) reward that one can attain from this offer. The longer you have remained as a banking customer, the higher your base referral bonus is, each subsequent year … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 12:46:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -176,7 +200,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987687",
           "url": "https://www.ozbargain.com.au/node/987687",
-          "title": "[iOS] SpeakDo Pro Lifetime Free (Was $39.99) @ App Store",
+          "title": "[iOS] SpeakDo Pro Lifetime Free (Was $39.99) @ Apple App Store",
           "summary": "Hi all, I'm the developer of SpeakDo, a small indie iPhone app that turns what you say into an organised to-do list. Just talk, and it writes up your tasks, picks out dates and sorts them for … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 23:18:14 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "Singapore Airlines ex Western Sydney (WSI): Thailand $750, Singapore $770, Vietnam $779, Korea $801 & More - Jan-Nov 2027 @ BTF",
           "summary": "Singapore Airlines has a fresh batch of return fares out of Western Sydney International, and 2027 travel is looking cheaper than the launch fares. The best is $750 return to Phuket, with Singapore … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 20:33:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987659",
-          "url": "https://www.ozbargain.com.au/node/987659",
-          "title": "Gerber Armbar Slim Cut Orange Multi-Tool $30 (C&C/In-Store Only) @ BCF",
-          "summary": "Decent EDC minimalist multi-tool on clearance at BCF. Typically $50-60 here and elsewhere. 2-1/2” plain edge blade Scissors Bottle opener 59.5g weight You won't find rounded smooth … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 18:33:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987658",
-          "url": "https://www.ozbargain.com.au/node/987658",
-          "title": "[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target",
-          "summary": "For anyone that missed out on the Hori Electric Ocarina of Time from EB Games, The Gamesmen or JB Hi-Fi. Target also cheaper than RRP of $79. Bring the sounds of Hyrule to life: experience … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 18:30:18 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
