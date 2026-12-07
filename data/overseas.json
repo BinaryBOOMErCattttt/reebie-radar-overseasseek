@@ -1,16 +1,64 @@
 {
-  "generatedAt": "2026-12-07T07:10:19.640Z",
+  "generatedAt": "2026-12-07T09:10:19.870Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/987820",
+          "url": "https://www.ozbargain.com.au/node/987820",
+          "title": "Olight 50% off Arkfeld Ultra $89.97 (RRP: $179.95), Prowess $108.47 (RRP: $216.95) Delivered @ Olight AU",
+          "summary": "These two lights are heavily discounted with this coupon code right now. It looks like they're trying to clear stock (I'm not complaining). Arkfeld Ultra TLDR: A small, … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 19:07:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987813",
+          "url": "https://www.ozbargain.com.au/node/987813",
+          "title": "AliExpress: 25% Cashback on Affiliated Products, 1% Cashback on Unaffiliated Products ($50 Cap Per Transaction) @ TopCashback AU",
+          "summary": "Upsized cashback to go alongside the latest AliExpress sale. Important: Your cart must be empty when you click through TopCashback. Add your products only after clicking through. This stacks with … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 18:40:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987811",
+          "url": "https://www.ozbargain.com.au/node/987811",
+          "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com",
+          "summary": "Free shipping excludes WA, NT & remote areas. Prezzee card promotion (by Seagate) requirement for purchase is 2nd January, submission by 9th January: … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 18:29:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987802",
           "url": "https://www.ozbargain.com.au/node/987802",
           "title": "Logitech MX Keys S Advanced Wireless Illuminated Keyboard (Graphite) $126.35 Delivered @ Amazon AU",
-          "summary": "$6.65 cheaper than Black Friday $133. It's $229 at Officeworks if you want to price beat to get it for $120.03. Discounted Amazon Gift Cards 10% off $50+ Spend in 1 Transaction on … ]]>",
+          "summary": "$6.65 cheaper than Black Friday $133. It's $229 at Officeworks if you want to price beat to get it for $120.03. Also available: Logitech G305 Lightspeed Wireless Gaming Mouse, Black $39 - … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 17:32:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987798",
+          "url": "https://www.ozbargain.com.au/node/987798",
+          "title": "Red Island Extra Virgin Olive Oil 1L $15 (Was $25) @ Woolworths",
+          "summary": "Also the same price at ALDI. We make our Extra Virgin Olive Oil the only way we know how, with honest hard work. No shortcuts or fancy ingredients - just 100% natural goodness from the freshest … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 17:06:13 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -47,18 +95,6 @@
           "title": "$20 off $100 Spend @ Coles via Uber Eats",
           "summary": "Coles Save $20 when you order $100 or more at Coles Details $100 minimum order (excluding promotions) This promotion does not apply to taxes, fees and customisations. Service Fee (where applicable) … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 14:46:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987773",
-          "url": "https://www.ozbargain.com.au/node/987773",
-          "title": "Samsung Galaxy S26 256GB $774 ($21.50/Mth over 36m or $32.25/Mth over 24m) + Eligible SIM Plan (from $40/Mth) @ Optus",
-          "summary": "Optus is offering 50% off the Samsung Galaxy S26 (256GB and 512GB) when you pay over 24 or 36 months and stay connected on an eligible Optus Choice Plus SIM plan. Available in Black, Sky Blue, and … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:31:47 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -128,8 +164,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987739",
           "url": "https://www.ozbargain.com.au/node/987739",
-          "title": "Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $551.99 Delivered @ Fanxiang-Official-Store via eBay",
-          "summary": "Around $138 per TB. Up to 5000 MB/s Read, 4500 MB/s Write. 2.5\" SATA SSD 4TB also for $396.79 Delivered: https://www.ebay.com.au/itm/364350512585 ]]>",
+          "title": "Fanxiang 4TB M.2 NVMe PCIe 4.0 SSD $567.99 Delivered @ Fanxiang-Official-Store via eBay",
+          "summary": "Edit: Price has gone up by $16 Around $138 $142 per TB. Up to 5000 MB/s Read, 4500 MB/s Write. 2.5\" SATA SSD 4TB also for $396.79 $412.79 Delivered: https://www.ebay.com.au/itm/364350512585 ]]>",
           "publishedAt": "Mon, 07 Dec 2026 11:08:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -203,42 +239,6 @@
           "title": "[iOS] SpeakDo Pro Lifetime Free (Was $39.99) @ Apple App Store",
           "summary": "Hi all, I'm the developer of SpeakDo, a small indie iPhone app that turns what you say into an organised to-do list. Just talk, and it writes up your tasks, picks out dates and sorts them for … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 23:18:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987680",
-          "url": "https://www.ozbargain.com.au/node/987680",
-          "title": "Free Apple Stickers with Purchase of Apple Device @ Apple Store",
-          "summary": "Apple discontinued including complimentary stickers in product boxes in May 2024. However, Apple Stores still provide stickers upon request to customers purchasing new Apple products. I was able to … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 21:51:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987675",
-          "url": "https://www.ozbargain.com.au/node/987675",
-          "title": "Oral-B iO Advanced Clean Brush Heads 8-Pack $64 ($54 with UBank) Delivered @ Amazon AU",
-          "summary": "Picked this up after the iO2 toothbrush deal yesterday. $57.60 with Subscribe & Save, $7.20 a head. Same 8-pack is $64 at Shaver Shop, so Subscribe & Save price is the saving here and you … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 21:05:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987673",
-          "url": "https://www.ozbargain.com.au/node/987673",
-          "title": "Singapore Airlines ex Western Sydney (WSI): Thailand $750, Singapore $770, Vietnam $779, Korea $801 & More - Jan-Nov 2027 @ BTF",
-          "summary": "Singapore Airlines has a fresh batch of return fares out of Western Sydney International, and 2027 travel is looking cheaper than the launch fares. The best is $750 return to Phuket, with Singapore … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 20:33:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
