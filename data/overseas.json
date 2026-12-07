@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-07T11:10:30.656Z",
+  "generatedAt": "2026-12-07T13:10:21.512Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987842",
+          "url": "https://www.ozbargain.com.au/node/987842",
+          "title": "Sigma 28-70mm F2.8 DG DN for Sony E Black $677.15 (RRP $1,299) Delivered @ Amazon AU",
+          "summary": "Seems like an all time low for a great lens. Surprised I got the CamelCamelCamel notification considering its issues in Australia. ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 21:52:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987827",
           "url": "https://www.ozbargain.com.au/node/987827",
@@ -47,6 +59,18 @@
           "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 ($125 Prezzee Gift Card via Redemption) Delivered/C&C/in-Store @ Centre Com",
           "summary": "Free shipping excludes WA, NT & remote areas. Prezzee card promotion (by Seagate) requirement for purchase is 2nd January, submission by 9th January: … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 18:29:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987806",
+          "url": "https://www.ozbargain.com.au/node/987806",
+          "title": "Pay with Afterpay for US$10 off US$80, US$21 off US$140 Spend @ AliExpress",
+          "summary": "AliExpress are back with another instant discount at checkout and this time it's with Afterpay instead of PayPal. Just in time for the next sale kicking off today Each discount level can be … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 17:55:52 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -220,36 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987695",
-          "url": "https://www.ozbargain.com.au/node/987695",
-          "title": "Waterdrop X8 Tankless Reverse Osmosis Water Filter System (800GPD, AU Version, New Other) $399.20 Delivered @ Waterdrop eBay AU",
-          "summary": "The Australian version (WD-X8-AU) of the Waterdrop X8 800GPD tankless RO system is $399.20 delivered (down from $499.00) using code CBTDEC20 at checkout. It's from Waterdrop's official eBay … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 01:34:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987694",
-          "url": "https://www.ozbargain.com.au/node/987694",
-          "title": "[PC, Steam] Free - Agent of Strange: Arrival @ Steam",
-          "summary": "This is the first chapter of Agent of Strange — an upcoming story-driven RPG from the creators of the award-winning 'The Life and Suffering of Sir Brante', set in a mysterious early … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 01:13:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
+          "url": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
+          "title": "[BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR!",
+          "summary": "Happy Holidays! RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS systems! The post [BONUS CODE] Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and TONS MORE From RackNerd! Get a 1GB VPS for Only $21.99/YEAR! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 12:00:35 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/notion-free-tier-crybabies-are-losing-their-minds/",
           "url": "https://lowendbox.com/blog/notion-free-tier-crybabies-are-losing-their-minds/",
@@ -477,24 +489,36 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-namecrane-launches-crates-cheap-storage-that-speaks-sftp-rsync-borg-restic-webdav-and-more/",
-          "url": "https://lowendbox.com/blog/black-friday-namecrane-launches-crates-cheap-storage-that-speaks-sftp-rsync-borg-restic-webdav-and-more/",
-          "title": "[BLACK FRIDAY] NameCrane Launches Crates! Cheap Storage That Speaks SFTP/Rsync/Borg/Restic/WebDAV/and More!",
-          "summary": "NameCrane just dropped an announcement on LowEndTalk today that they're launching Crates, a fantastic new storage service: \"Meet Crates: remote storage that speaks SFTP, Rsync, Borg, Restic, FTPS and WebDAV. Back up your servers with Borg or Restic, sync your laptop with rsync, mount it as a drive in Finder or Explorer, or point that crusty old NAS at it over FTPS/SFTP.\" The post [BLACK FRIDAY] NameCrane Launches Crates! Cheap Storage That Speaks SFTP/Rsync/Borg/Restic/WebDAV/and More! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 20:25:52 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
+          "title": "Blick “12 Days of Blick” Sweepstakes (12 Winners)",
+          "summary": "Win a share of $3,600+ in art supplies from brands like Prismacolor, Tombow, and Sennelier this holiday season! GOOD LUCK! 🎉🎨 The post Blick “12 Days of Blick” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 13:00:57 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-eos-vanilla-cashmere-shea-better-hand-cream-only-3-37.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-eos-vanilla-cashmere-shea-better-hand-cream-only-3-37.html",
+          "title": "Amazon: eos Vanilla Cashmere Shea Better Hand Cream – Only $3.37",
+          "summary": "Grab eos Vanilla Cashmere Shea Better Hand Cream on Amazon for as low as $2.97 shipped when you stack the digital coupon with Subscribe & Save! 🙌 The post Amazon: eos Vanilla Cashmere Shea Better Hand Cream – Only $3.37 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 12:37:15 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/ardene-trip-to-whistler-sweepstakes-2-winners.html",
           "url": "https://www.freebieshark.com/2026/12/ardene-trip-to-whistler-sweepstakes-2-winners.html",
@@ -741,30 +765,6 @@
           "title": "ZYMOX “12 Days of ZYMO(Xmas)” Sweepstakes",
           "summary": "A massive ZYMOX pet care bundle plus a year of DOGTV Premium could be yours this holiday season. GOOD LUCK! 🎉🐾 The post ZYMOX “12 Days of ZYMO(Xmas)” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 05 Dec 2026 20:00:20 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/rock-bottom-golf-snake-eyes-apparel-sweepstakes-3-winners-10.html",
-          "url": "https://www.freebieshark.com/2026/12/rock-bottom-golf-snake-eyes-apparel-sweepstakes-3-winners-10.html",
-          "title": "Rock Bottom Golf “Snake Eyes Apparel” Sweepstakes (3 Winners!)",
-          "summary": "You could win 1 of 3 golf prizes from this new Rock Bottom Golf “Snake Eyes Apparel” Sweepstakes! You can […] The post Rock Bottom Golf “Snake Eyes Apparel” Sweepstakes (3 Winners!) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 19:00:28 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/gift-ideas-for-people-you-do-not-like-5.html",
-          "url": "https://www.freebieshark.com/2026/12/gift-ideas-for-people-you-do-not-like-5.html",
-          "title": "Gift Ideas for People You DO NOT Like",
-          "summary": "It happens. You’re trapped in a gift exchange with your rival co-worker… or you have to be Secret Santa to […] The post Gift Ideas for People You DO NOT Like appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 18:10:25 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
