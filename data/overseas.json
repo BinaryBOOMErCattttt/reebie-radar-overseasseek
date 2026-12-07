@@ -1,22 +1,10 @@
 {
-  "generatedAt": "2026-12-07T13:10:21.512Z",
+  "generatedAt": "2026-12-07T14:33:46.442Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987842",
-          "url": "https://www.ozbargain.com.au/node/987842",
-          "title": "Sigma 28-70mm F2.8 DG DN for Sony E Black $677.15 (RRP $1,299) Delivered @ Amazon AU",
-          "summary": "Seems like an all time low for a great lens. Surprised I got the CamelCamelCamel notification considering its issues in Australia. ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 21:52:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987827",
           "url": "https://www.ozbargain.com.au/node/987827",
@@ -131,6 +119,18 @@
           "title": "$20 off $100 Spend @ Coles via Uber Eats",
           "summary": "Coles Save $20 when you order $100 or more at Coles Details $100 minimum order (excluding promotions) This promotion does not apply to taxes, fees and customisations. Service Fee (where applicable) … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 14:46:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987766",
+          "url": "https://www.ozbargain.com.au/node/987766",
+          "title": "Aberlour A'Bunadh Single Malt Scotch Whisky 700ml $117 (Member's Price) + Del ($0 C&C/ to Metro with $199 Order) @ Dan Murphy's",
+          "summary": "Not as cheap as the $108 from October but this price is still considered pretty good and if you're running low on happy juice for the holidays worth the difference than holding out. Remember to … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 14:14:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,18 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/holland-america-line-the-great-haliday-sweepstakes-13-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/holland-america-line-the-great-haliday-sweepstakes-13-winners.html",
+          "title": "Holland America Line “The Great HALiday” Sweepstakes (13 Winners)",
+          "summary": "A 10-day Holland America cruise could be waiting for you, and 13 winners total will score prizes. GOOD LUCK! 🎉🚢 The post Holland America Line “The Great HALiday” Sweepstakes (13 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 14:00:57 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
           "url": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
           "title": "Blick “12 Days of Blick” Sweepstakes (12 Winners)",
@@ -758,18 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/zymox-12-days-of-zymoxmas-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/zymox-12-days-of-zymoxmas-sweepstakes.html",
-          "title": "ZYMOX “12 Days of ZYMO(Xmas)” Sweepstakes",
-          "summary": "A massive ZYMOX pet care bundle plus a year of DOGTV Premium could be yours this holiday season. GOOD LUCK! 🎉🐾 The post ZYMOX “12 Days of ZYMO(Xmas)” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 20:00:20 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -818,21 +818,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "$17.99",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-          "title": "MAFIA HOTEL (Epic Games) Giveaway",
-          "summary": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
-          "publishedAt": "2026-12-03 08:42:48",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$1.99",
             "platforms": "PC, Epic Games Store"
           }
         },
@@ -1122,21 +1107,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway",
-          "url": "https://www.gamerpower.com/open/reverse-1999-bonus-pack-key-giveaway",
-          "title": "Reverse: 1999 Bonus Pack Key Giveaway",
-          "summary": "Claim your free Reverse: 1999 Bonus Pack Key and unlock in-game items for Reverse: 1999 including Picrasma Candy, Dust and Sharpodonty.",
-          "publishedAt": "2026-08-03 09:35:39",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6a70992bcc6d9.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Android, iOS"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway",
           "url": "https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway",
           "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
@@ -1272,21 +1242,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/genshin-impact-new-primogems-codes",
-          "url": "https://www.gamerpower.com/open/genshin-impact-new-primogems-codes",
-          "title": "Genshin Impact: New Primogems Codes",
-          "summary": "Grab these NEW Genshin Impact: Primogems Codes before they expire and unlock several in-game items for Genshin Impact including Primogems, ora, Hero's Wit and much more!",
-          "publishedAt": "2026-04-26 13:53:01",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6324b499e18df.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Playstation 4"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
           "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
           "title": "Arknights: Endfield Gift Pack Key Giveaway",
@@ -1374,6 +1329,51 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/deadswitch-combat-weapons-skins-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/deadswitch-combat-weapons-skins-steam-key-giveaway",
+          "title": "Deadswitch Combat: Weapons Skins Steam Key Giveaway",
+          "summary": "Claim your free Deadswitch Combat: Weapon Skins Bundle Steam DLC key and unlock 200+ weapon skins! Please note this DLC giveaway requires the base game and 10 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
+          "publishedAt": "2026-02-10 15:17:23",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/698b912713a1b.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$9.99",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/kards-special-bundle-key-giveaway",
+          "url": "https://www.gamerpower.com/open/kards-special-bundle-key-giveaway",
+          "title": "KARDS Special Bundle Key Giveaway",
+          "summary": "Score your free KARDS Special Bundle Key! Please note this DLC giveaway requires the base game and 10 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
+          "publishedAt": "2026-02-10 15:16:57",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/698b92396a0fc.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/chop-shop-playtest-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/chop-shop-playtest-steam-key-giveaway",
+          "title": "Chop Shop Playtest (Steam) Key Giveaway",
+          "summary": "Claim your free Chop Shop Playtest Steam Key and join the playtest!",
+          "publishedAt": "2026-02-06 12:32:46",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/698625be7e6bf.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
           }
         }
       ]
