@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:58:05.504Z",
+  "generatedAt": "2026-12-07T03:10:19.129Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -9,8 +9,20 @@
           "externalId": "https://www.ozbargain.com.au/node/987759",
           "url": "https://www.ozbargain.com.au/node/987759",
           "title": "Philips 1000 Air Fryer 4.2L $49 + Delivery ($0 C&C), Samsung Galaxy Buds4 Pro $179, Watch8 40mm $229 Delivered + More @ Kmart",
-          "summary": "Very cheap clearance black Friday items. All time low on the Philips 1000 Series air fryer. 69% off RRP$159. Samsung Galaxy Buds 4 Pro - Mod Note: This product is an international model. Samsung … ]]>",
+          "summary": "Very cheap clearance black Friday items. All time low on the Philips 1000 Series air fryer. 69% off RRP$159. Free delivery with $65+ order. Samsung Galaxy Buds 4 Pro - Mod Note: This product is an … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 13:33:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987758",
+          "url": "https://www.ozbargain.com.au/node/987758",
+          "title": "Garmin Index S2 Smart Scale $119 Delivered @ Kmart (Online Only)",
+          "summary": "Nice alternative to withing scale which now pay walls linking data to Google health or Apple health for new users. Get a more holistic view of your health using the Index S2 smart scale. Track your … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 13:31:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Kogan Mobile 365 Days Prepaid SIM: 400GB Large Plan $159 ($154 with App Code) @ Kogan Mobile",
           "summary": "Discounted 365 day plans. $159 400GB. These can be used as recharge vouchers. Use code APPLOVE on the app as a new account on Kogan to get an extra $5 off! The unique Kogan Mobile voucher included … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 17:43:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987650",
-          "url": "https://www.ozbargain.com.au/node/987650",
-          "title": "Therabody Theragun Sense 2.0 Massage Gun $299 Delivered @ MYER",
-          "summary": "Screen Type: LED/LCD Dimensions: 24.4 x 21.5 x 8.4 cm Features: Relaxing Massage with Built-In Guided Routines Warranty Type: Replacement Warranty Duration: 1-year limited warranty Set Includes: … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 16:47:32 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/ardene-trip-to-whistler-sweepstakes-2-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/ardene-trip-to-whistler-sweepstakes-2-winners.html",
+          "title": "Ardene “Trip to Whistler” Sweepstakes (2 Winners)",
+          "summary": "2 winners will score big, with a Whistler getaway or a $1,000 CAD Ardene gift card up for grabs! GOOD LUCK! 🎉❄️ The post Ardene “Trip to Whistler” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 02:50:43 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/kinder-joy-find-the-golden-toy-sweepstakes-416-winners.html",
           "url": "https://www.freebieshark.com/2026/12/kinder-joy-find-the-golden-toy-sweepstakes-416-winners.html",
@@ -753,18 +765,6 @@
           "title": "Gift Ideas for People You DO NOT Like",
           "summary": "It happens. You’re trapped in a gift exchange with your rival co-worker… or you have to be Secret Santa to […] The post Gift Ideas for People You DO NOT Like appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 05 Dec 2026 18:10:25 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/c-a-l-ranch-carhartt-sweepstakes-4.html",
-          "url": "https://www.freebieshark.com/2026/12/c-a-l-ranch-carhartt-sweepstakes-4.html",
-          "title": "C-A-L Ranch “Carhartt” Sweepstakes",
-          "summary": "Up for grabs: $250 in Carhartt apparel credit just in time for winter! GOOD LUCK! 🎉🧥 The post C-A-L Ranch “Carhartt” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 05 Dec 2026 18:00:24 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
