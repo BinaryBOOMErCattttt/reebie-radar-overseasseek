@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-07T09:10:19.870Z",
+  "generatedAt": "2026-12-07T11:10:30.656Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987827",
+          "url": "https://www.ozbargain.com.au/node/987827",
+          "title": "[VIC] $99 Dental Check-up & Clean + Bitewing X-Ray Exam & Photos @ Sunbury Dental Group",
+          "summary": "🦷 No Gap Dental Check-Up & Clean for Eligible Health Insurance Patients. 📢 Book Direct & Save at Sunbury Dental Group! No Gap with Insurance patient Our $99 Check-Up & Clean … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 19:37:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987820",
           "url": "https://www.ozbargain.com.au/node/987820",
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Free - Agent of Strange: Arrival @ Steam",
           "summary": "This is the first chapter of Agent of Strange — an upcoming story-driven RPG from the creators of the award-winning 'The Life and Suffering of Sir Brante', set in a mysterious early … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 01:13:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987687",
-          "url": "https://www.ozbargain.com.au/node/987687",
-          "title": "[iOS] SpeakDo Pro Lifetime Free (Was $39.99) @ Apple App Store",
-          "summary": "Hi all, I'm the developer of SpeakDo, a small indie iPhone app that turns what you say into an organised to-do list. Just talk, and it writes up your tasks, picks out dates and sorts them for … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 23:18:14 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
