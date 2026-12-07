@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-07T03:10:19.129Z",
+  "generatedAt": "2026-12-07T05:10:19.832Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/987782",
+          "url": "https://www.ozbargain.com.au/node/987782",
+          "title": "[PC, Steam] World of Warships — Starter Pack: Ishizuchi DLC $0 (Was $36.54) @ Steam",
+          "summary": "About This Content Is this your first foray into the perilous waters of World of Warships? Start strong with a Premium battleship, a set of progression-boosting economic bonuses, and containers that … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 15:44:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987776",
+          "url": "https://www.ozbargain.com.au/node/987776",
+          "title": "$20 off $100 Spend @ Coles via Uber Eats",
+          "summary": "Coles Save $20 when you order $100 or more at Coles Details $100 minimum order (excluding promotions) This promotion does not apply to taxes, fees and customisations. Service Fee (where applicable) … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 14:46:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987773",
+          "url": "https://www.ozbargain.com.au/node/987773",
+          "title": "Samsung Galaxy S26 256GB $774 ($21.50/Mth over 36m or $32.25/Mth over 24m) + Eligible SIM Plan (from $40/Mth) @ Optus",
+          "summary": "Optus is offering 50% off the Samsung Galaxy S26 (256GB and 512GB) when you pay over 24 or 36 months and stay connected on an eligible Optus Choice Plus SIM plan. Available in Black, Sky Blue, and … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 14:31:47 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987759",
           "url": "https://www.ozbargain.com.au/node/987759",
-          "title": "Philips 1000 Air Fryer 4.2L $49 + Delivery ($0 C&C), Samsung Galaxy Buds4 Pro $179, Watch8 40mm $229 Delivered + More @ Kmart",
+          "title": "Philips 1000 Air Fryer 4.2L $49 + Delivery ($0 C&C), Samsung Buds4 Pro $179, Watch8 LTE 40mm $229 Delivered + More @ Kmart",
           "summary": "Very cheap clearance black Friday items. All time low on the Philips 1000 Series air fryer. 69% off RRP$159. Free delivery with $65+ order. Samsung Galaxy Buds 4 Pro - Mod Note: This product is an … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 13:33:26 +1100",
           "kindHint": "deal",
@@ -47,18 +83,6 @@
           "title": "Up to $50 Each for Referrer and Referee (Double Bonus) @ up Bank",
           "summary": "Up is doubling the Hook Up a Mate bonus for now. You get your normal bonus when your mate joins, then the same amount again if they make 3 settled purchases over $5 each within 14 days of … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 12:46:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987747",
-          "url": "https://www.ozbargain.com.au/node/987747",
-          "title": "LEGO Star Wars Smart Play: Throne Room Duel & A-Wing 75427 $129 (RRP $249.99) Delivered @ Amazon AU",
-          "summary": "Cracking price in time for Christmas. ATL price according to Camels. RRP $249 Features: INTERACTIVE SET – Relive Star Wars: Return of the Jedi action with this Throne Room Duel & … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 11:33:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "[Switch 2] HORI Electric Ocarina of Time $69 ($59 after $10 Newsletter Sign-up Voucher) Delivered/C&C @ Target",
           "summary": "For anyone that missed out on the Hori Electric Ocarina of Time from EB Games, The Gamesmen or JB Hi-Fi. Target also cheaper than RRP of $79. Bring the sounds of Hyrule to life: experience … ]]>",
           "publishedAt": "Sun, 06 Dec 2026 18:30:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987654",
-          "url": "https://www.ozbargain.com.au/node/987654",
-          "title": "40% off: Tegel Take Outs Nashville or Louisiana Chicken Tenders 500g $8.40 @ Woolworths",
-          "summary": "40% off Louisiana & Nashville (Tenders 500g (64% chicken). Made with 100% New Zealand chicken breast ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 17:53:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987653",
-          "url": "https://www.ozbargain.com.au/node/987653",
-          "title": "Kogan Mobile 365 Days Prepaid SIM: 400GB Large Plan $159 ($154 with App Code) @ Kogan Mobile",
-          "summary": "Discounted 365 day plans. $159 400GB. These can be used as recharge vouchers. Use code APPLOVE on the app as a new account on Kogan to get an extra $5 off! The unique Kogan Mobile voucher included … ]]>",
-          "publishedAt": "Sun, 06 Dec 2026 17:43:44 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
