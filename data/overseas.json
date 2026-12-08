@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-08T01:10:20.374Z",
+  "generatedAt": "2026-12-08T03:10:26.526Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987891",
+          "url": "https://www.ozbargain.com.au/node/987891",
+          "title": "$10 Bonus Store Credit via Email for Club Members @ BCF",
+          "summary": "Check your emails, may be targeted and/or a staggered rollout. No minimum spend. My email subject line was \"Chrissy credit on us!\" \"Chrissy club credit\" scratchie. Enjoy $10 … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:12:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987884",
           "url": "https://www.ozbargain.com.au/node/987884",
@@ -20,7 +32,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987883",
           "url": "https://www.ozbargain.com.au/node/987883",
-          "title": "[NSW] 90 Free Hot Dogs from 10:30am Wednesday (9/12) @ Harrys Cafe De Wheels (Woolloomooloo)",
+          "title": "[NSW] 90 Free Hot Dogs from 10:30am Wednesday (9/12) @ Harry's Cafe De Wheels (Woolloomooloo)",
           "summary": "90th birthday. 90 FREE hot dogs! 🎂🌭 📅 Wednesday 9 December ⏰ From 10:30am, while stocks last 📍 Harry's Café de Wheels, Woolloomooloo ]]>",
           "publishedAt": "Tue, 08 Dec 2026 10:35:35 +1100",
           "kindHint": "deal",
@@ -44,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987878",
           "url": "https://www.ozbargain.com.au/node/987878",
-          "title": "Free Shipping on orders @ YETI",
+          "title": "Free Shipping on Orders @ YETI",
           "summary": "Never see any Yeti items discounted but free shipping for a couple of days suits me as I only need a cup which is below the usual free shipping threshold of $75 ]]>",
           "publishedAt": "Tue, 08 Dec 2026 10:07:31 +1100",
           "kindHint": "deal",
@@ -54,11 +66,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987873",
-          "url": "https://www.ozbargain.com.au/node/987873",
-          "title": "12 Days of Deals - Day 7: up to 43% off, Hisense M2 Pro $1399.99 (Was $2199.99) @ Costco (Memb Req)",
-          "summary": "Costco's 12 Days of Deals continues with Day 7, with savings of up to 43%. Product Was Now Save Discount Expiry Reolink Argus Eco Ultra + Solar Panel 2 Pack … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 09:42:34 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987877",
+          "url": "https://www.ozbargain.com.au/node/987877",
+          "title": "[iOS] Three Routes: Running, Walking & Cycling Route Planner – Free Lifetime Pro ($0) @ Apple App Store",
+          "summary": "I’m the developer of Three Routes. The app was shared here in November and I received some really useful feedback from the OzBargain community. I’ve since released versions 3.00, 3.01 and, … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 10:06:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987869",
+          "url": "https://www.ozbargain.com.au/node/987869",
+          "title": "Samsung Galaxy S25 Ultra 256GB Titanium Jetblack for $1,249 Delivered @ Samsung Australia",
+          "summary": "Samsung Galaxy S25 Ultra 256Gb Titanium Jetblack is $750 off at Samsung online for $1,249 delivered. I asked for a discount code on the chat and they gave me a once off 10% code bring the total price … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 09:07:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -80,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987864",
           "url": "https://www.ozbargain.com.au/node/987864",
-          "title": "SINGAPORE AIRLINES: Milan, Italy return PER $1236, DRW $1266, CNS $1269, ADL $1338, SYD $1340, BNE $1340, MEL $1385 @IWTF",
+          "title": "Singapore Airlines: Milan, Italy Return PER $1236, DRW $1266, CNS $1269, ADL $1338, SYD $1340, BNE $1340, MEL $1385 @IWTF",
           "summary": "Singapore Airlines has dropped prices on flights to Milan in Italy. These fares are around $300 cheaper than the next cheapest SIA flights to Europe, and the cheapest SIA has been to Europe all … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 07:49:14 +1100",
           "kindHint": "deal",
@@ -107,6 +131,18 @@
           "title": "Xiaomi 17T (AU) 5G Smartphone 256GB Leica 5x Telephoto $697 (RRP $906.37) Delivered @ Amazon AU",
           "summary": "Features: 【Leica 5x Telephoto】Up to 120x AI Ultra Zoom, All-scenario telephoto experience, You can capture subjects near or far with ease with 5x optical zoom and 10x lossless … ]]>",
           "publishedAt": "Mon, 07 Dec 2026 23:34:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987837",
+          "url": "https://www.ozbargain.com.au/node/987837",
+          "title": "Vention 22.5W 10000mAh CCC Certified Power Bank US$16.59 (~A$25.32) Delivered @ VEnTIOn Official Store AliExpress",
+          "summary": "This previously popular deal is back and while it may appear to cost more, if you access it via the Coins section of the AliExpress app you can get it for as low as US$13.27 (~A$20.25). This can be … ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 21:19:59 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "Dozen Original Glazed Doughnuts for $12 @ Krispy Kreme (Excludes SA)",
           "summary": "Been a while since we have had a dozen original glazed Krispy Kreme doughnuts for $12. Available for one day only on Thursday 10/12/2026. ]]>",
           "publishedAt": "Mon, 07 Dec 2026 16:22:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987782",
-          "url": "https://www.ozbargain.com.au/node/987782",
-          "title": "[PC, Steam] World of Warships — Starter Pack: Ishizuchi DLC $0 (Was $36.54) @ Steam",
-          "summary": "About This Content Is this your first foray into the perilous waters of World of Warships? Start strong with a Premium battleship, a set of progression-boosting economic bonuses, and containers that … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 15:44:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987776",
-          "url": "https://www.ozbargain.com.au/node/987776",
-          "title": "$20 off $100 Spend @ Coles via Uber Eats",
-          "summary": "Coles Save $20 when you order $100 or more at Coles Details $100 minimum order (excluding promotions) This promotion does not apply to taxes, fees and customisations. Service Fee (where applicable) … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:46:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987764",
-          "url": "https://www.ozbargain.com.au/node/987764",
-          "title": "AIRJO Coffee Bag 1kg $39 & Free Express Shipping @ Airjo Coffee Roasters",
-          "summary": "Hi guys and gals, we saved our best deal 'til last AIRJO CHRISTMAS DEAL. Any 1kg AIRJO coffee bag for $39 delivered. No Bundles No minimums Free Express Shipping Discount is applied … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:05:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
+          "url": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
+          "title": "Kwik Fill “Celebrate the Season” Sweepstakes (Select States)",
+          "summary": "With 24 winners, the odds are looking good, score holiday prize packages and Kwik Fill gift cards just in time for Christmas! GOOD LUCK! 🎉🎁 The post Kwik Fill “Celebrate the Season” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 02:11:40 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/peets-coffee-x-southwest-airlines-sweepstakes-3-winners.html",
           "url": "https://www.freebieshark.com/2026/12/peets-coffee-x-southwest-airlines-sweepstakes-3-winners.html",
@@ -753,18 +765,6 @@
           "title": "Holland America Line “The Great HALiday” Sweepstakes (13 Winners)",
           "summary": "A 10-day Holland America cruise could be waiting for you, and 13 winners total will score prizes. GOOD LUCK! 🎉🚢 The post Holland America Line “The Great HALiday” Sweepstakes (13 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 07 Dec 2026 14:00:57 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
-          "title": "Blick “12 Days of Blick” Sweepstakes (12 Winners)",
-          "summary": "Win a share of $3,600+ in art supplies from brands like Prismacolor, Tombow, and Sennelier this holiday season! GOOD LUCK! 🎉🎨 The post Blick “12 Days of Blick” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 13:00:57 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
