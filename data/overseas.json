@@ -1,10 +1,70 @@
 {
-  "generatedAt": "2026-12-08T09:10:19.379Z",
+  "generatedAt": "2026-12-08T11:10:20.858Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987995",
+          "url": "https://www.ozbargain.com.au/node/987995",
+          "title": "Receive 5,000 Reward points (worth €100 / ~$A165) with your next hotel booking @ Accor",
+          "summary": "Possibly targeted? Your next stay just got more rewarding. Book now and receive a bonus of 5,000 Reward points (€100) ready to spend on your next getaway, dining, experiences and more. Reserved … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 21:16:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987991",
+          "url": "https://www.ozbargain.com.au/node/987991",
+          "title": "[Perks] LG 65\" OLED EVO AI C6 4K Smart TV [2026] $2466.90 + Delivery @ JB Hi-Fi",
+          "summary": "Part of JB Hi-Fi's wicked Wednesday deal. Use the 10% off coupon which you may have received in an email. ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 21:09:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987990",
+          "url": "https://www.ozbargain.com.au/node/987990",
+          "title": "[Perks] Roborock Qrevo 2 Breeze Robotic Vacuum $475.20 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+          "summary": "Amazing deal in my opinion for the Breeze Roborock unit. Even better if you get 5% off gift cards or have previously saved 10% gift cards that work with JB. Auto Mop Removal 23,000 Pa HyperForce … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 21:08:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987981",
+          "url": "https://www.ozbargain.com.au/node/987981",
+          "title": "Flashforge AD5X Multi-Colour 3D Printer A$382.99 with Afterpay AU Stock Delivered @ FLASHFORGE 3D Printer Store AliExpress",
+          "summary": "An all time low price on OzBargain for this 3D printer if you pay with Afterpay and if you stack with 25% cashback at TopCashback you can get an extra A$50 back! There's plenty of discussion in … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 20:14:12 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/987971",
+          "url": "https://www.ozbargain.com.au/node/987971",
+          "title": "M-VAVE SK15 FM-1 Portable Synthesizer - Purple US$49.37 (~A$74.85) Delivered @ HaiDun Music Store AliExpress",
+          "summary": "For those who missed out on the Black Friday deal, this popular synth is back on sale with purple being the cheapest colour this time. It stacks with 25% cashback at TopCashback and can be further … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 19:34:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987968",
           "url": "https://www.ozbargain.com.au/node/987968",
@@ -66,18 +126,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987950",
-          "url": "https://www.ozbargain.com.au/node/987950",
-          "title": "Tapo DL110 Smart Door Lock, USB-C $179 (RRP $299) Delivered @ Amazon AU",
-          "summary": "Note Typo in Amazon's title suggesting its the DL100, but the item description matches the DL110 version. Looks to be an ATL and was popular in previous deals with positive feedback Amazon … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 17:35:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987946",
           "url": "https://www.ozbargain.com.au/node/987946",
           "title": "Xiaomi High Speed Hair Dryer $47.50, Water Flosser 2 $29.75, Photo Printer 1S $64.75 + Delivery @ Xiaomi AU",
@@ -92,7 +140,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987943",
           "url": "https://www.ozbargain.com.au/node/987943",
-          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G+5G 310GB (280GB + 30GB bonus) $179 Delivered (Was $310) @ Coles Mobile",
+          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G+5G 310GB (280GB + 30GB bonus) $179 (Was $310) Delivered @ Coles Mobile",
           "summary": "Promo Terms And Conditions Ongoing is $280 for 280GB/365 days. Black Friday price offer ends 08/12/26, Bonus data offer ends 02/02/27. Promotional price applies for first year only. Activate by … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 15:44:29 +1100",
           "kindHint": "deal",
@@ -150,30 +198,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987884",
-          "url": "https://www.ozbargain.com.au/node/987884",
-          "title": "Eonon UX6 7\" 2DIN Headunit with Carplay Android Auto 6GB RAM + 64GB ROM $251.99 + Delivery ($0 to Select Areas) @ Eonon eBay",
-          "summary": "Previously popular Eonon UX6S2 combines Android 13, Qualcomm 6nm performance, a compact 7\" QLED touchscreen, Wireless Apple CarPlay & Android Auto, built-in 4G LTE and ROHM 48-band DSP in a … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 10:50:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987883",
-          "url": "https://www.ozbargain.com.au/node/987883",
-          "title": "[NSW] 90 Free Hot Dogs from 10:30am Wednesday (9/12) @ Harry's Cafe De Wheels (Woolloomooloo)",
-          "summary": "90th birthday. 90 FREE hot dogs! 🎂🌭 📅 Wednesday 9 December ⏰ From 10:30am, while stocks last 📍 Harry's Café de Wheels, Woolloomooloo ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 10:35:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987882",
           "url": "https://www.ozbargain.com.au/node/987882",
           "title": "$10 off Haul (Min Spend $20) + Delivery ($0 with 3+ Items) @ Amazon Haul",
@@ -198,18 +222,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987868",
-          "url": "https://www.ozbargain.com.au/node/987868",
-          "title": "[VIC] Vetta Pasta 500g Varieties & Coles Brown Rice 5 pouches $0.30 @ Coles Burwood East",
-          "summary": "These are on clearance and might clear out by mid morning Brown rice pouches are 5x125g microwave brown rice 5x125g microwave brown rice & red quinoa Best before Pasta 07/07/2028 Rice … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 08:42:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987864",
           "url": "https://www.ozbargain.com.au/node/987864",
           "title": "Singapore Airlines: Milan, Italy Return PER $1236, DRW $1266, CNS $1269, ADL $1338, SYD $1340, BNE $1340, MEL $1385 @ IWTF",
@@ -227,18 +239,6 @@
           "title": "[PC, Epic] Free: Julai & Zi @ Epic Games",
           "summary": "Another free game from Epic Games. Note - these games are not part of the weekly freebies. Zi - https://store.epicgames.com/p/next-game-c139be Zi - … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 02:51:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987850",
-          "url": "https://www.ozbargain.com.au/node/987850",
-          "title": "Xiaomi 17T (AU) 5G Smartphone 256GB Leica 5x Telephoto $697 (RRP $906.37) Delivered @ Amazon AU",
-          "summary": "Features: 【Leica 5x Telephoto】Up to 120x AI Ultra Zoom, All-scenario telephoto experience, You can capture subjects near or far with ease with 5x optical zoom and 10x lossless … ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 23:34:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -508,18 +508,6 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/peets-coffee-x-southwest-airlines-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/peets-coffee-x-southwest-airlines-sweepstakes-3-winners.html",
-          "title": "Peet’s Coffee x Southwest Airlines Sweepstakes (3 Winners)",
-          "summary": "Up for grabs: a $500 Southwest Airlines gift card for each of 3 lucky winners! GOOD LUCK! 🎉✈️ The post Peet’s Coffee x Southwest Airlines Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 00:00:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
           "externalId": "https://www.freebieshark.com/2026/12/true-citrus-200-gift-card-sweepstakes-12-winners.html",
           "url": "https://www.freebieshark.com/2026/12/true-citrus-200-gift-card-sweepstakes-12-winners.html",
           "title": "True Citrus “$200 Gift Card” Sweepstakes (12 Winners)",
@@ -765,6 +753,18 @@
           "title": "Holland America Line “The Great HALiday” Sweepstakes (13 Winners)",
           "summary": "A 10-day Holland America cruise could be waiting for you, and 13 winners total will score prizes. GOOD LUCK! 🎉🚢 The post Holland America Line “The Great HALiday” Sweepstakes (13 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 07 Dec 2026 14:00:57 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
+          "title": "Blick “12 Days of Blick” Sweepstakes (12 Winners)",
+          "summary": "Win a share of $3,600+ in art supplies from brands like Prismacolor, Tombow, and Sennelier this holiday season! GOOD LUCK! 🎉🎨 The post Blick “12 Days of Blick” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 07 Dec 2026 13:00:57 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
