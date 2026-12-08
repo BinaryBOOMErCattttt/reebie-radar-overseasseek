@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-08T21:10:19.497Z",
+  "generatedAt": "2026-12-08T23:10:17.615Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988040",
+          "url": "https://www.ozbargain.com.au/node/988040",
+          "title": "15% off Storewide with 90 Day StoreCash Sign Up and Activation (Exclusions Apply) @ The Good Guys",
+          "summary": "Discount Codes sent via SMS and/or email. Expired at 11.59pm tonight. ^Ends 11.59pm AEDT 09/12/2026. Excludes coffee machines from Breville, Ninja, Delonghi, Jura and Philips, excludes Toshiba … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 08:28:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988038",
+          "url": "https://www.ozbargain.com.au/node/988038",
+          "title": "[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi",
+          "summary": "Down to $19 same as Black Friday + an extra 10% off with perks code. JB Perks - 10% off# A range of products! Delivery from $2.99 (untracked) or $0 C&C. The PS5 version is also part of the … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 08:12:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988035",
           "url": "https://www.ozbargain.com.au/node/988035",
@@ -69,7 +93,7 @@
           "externalId": "https://www.ozbargain.com.au/node/987995",
           "url": "https://www.ozbargain.com.au/node/987995",
           "title": "Receive 5,000 Reward Points (worth €100 / ~A$165) with your Next Hotel Booking @ Accor",
-          "summary": "Possibly targeted? Your next stay just got more rewarding. Book now and receive a bonus of 5,000 Reward points (€100) ready to spend on your next getaway, dining, experiences and more. Reserved … ]]>",
+          "summary": "Your next stay just got more rewarding. Book now and receive a bonus of 5,000 Reward points (€100) ready to spend on your next getaway, dining, experiences and more. Reserved for selected members … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 21:16:13 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -102,11 +126,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987971",
-          "url": "https://www.ozbargain.com.au/node/987971",
-          "title": "M-VAVE SK15 FM-1 Portable Synthesizer - Purple US$49.37 (~A$74.85) Delivered @ HaiDun Music Store AliExpress",
-          "summary": "For those who missed out on the Black Friday deal, this popular synth is back on sale with purple being the cheapest colour this time. It stacks with 25% cashback at TopCashback and can be further … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 19:34:36 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987981",
+          "url": "https://www.ozbargain.com.au/node/987981",
+          "title": "Flashforge AD5X Multi-Colour 3D Printer A$382.99 with Afterpay AU Stock Delivered @ FLASHFORGE 3D Printer Store AliExpress",
+          "summary": "An all time low price on OzBargain for this 3D printer if you pay with Afterpay and if you stack with 25% cashback at TopCashback you can get an extra A$50 back! There's plenty of discussion in … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 20:14:12 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "$10 Bonus Store Credit via Email for Club Members (Activation Required) @ BCF",
           "summary": "Check your emails, may be targeted and/or a staggered rollout. No minimum spend. Activate between 8-10 December. My email subject line was \"Chrissy credit on us!\" \"Chrissy club … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 12:12:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987882",
-          "url": "https://www.ozbargain.com.au/node/987882",
-          "title": "$10 off Haul (Min Spend $20) + Delivery ($0 with 3+ Items) @ Amazon Haul",
-          "summary": "Amazon Haul current promotion. $10 off with $20 min spend. One-time code. Not sure when it will end Sleigh your Christmas shopping $10 off your Haul Min spend $20. Use one-time code HAUL10 ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 10:26:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987878",
-          "url": "https://www.ozbargain.com.au/node/987878",
-          "title": "Free Shipping on Orders @ YETI",
-          "summary": "Never see any Yeti items discounted but free shipping for a couple of days suits me as I only need a cup which is below the usual free shipping threshold of $75 ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 10:07:31 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/tootsie-roll-mr-owls-holly-jolly-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/tootsie-roll-mr-owls-holly-jolly-sweepstakes-10-winners.html",
+          "title": "Tootsie Roll “Mr. Owl’s Holly Jolly” Sweepstakes (10 Winners)",
+          "summary": "A sweet holiday bundle of Tootsie treats, puzzles, and a coin bank could be yours across 10 winners! GOOD LUCK! 🎉🍬 The post Tootsie Roll “Mr. Owl’s Holly Jolly” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 22:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-209.html",
+          "url": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-209.html",
+          "title": "TikTok Made Me Buy It – Viral TikTok Products",
+          "summary": "TikTok definitely influences us in a lot of ways. You may find yourself humming a popular song, trying a trend, […] The post TikTok Made Me Buy It – Viral TikTok Products appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 21:30:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/gusto-12-days-of-kitchen-essentials-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/gusto-12-days-of-kitchen-essentials-sweepstakes-12-winners.html",
+          "title": "Gusto “12 Days of Kitchen Essentials” Sweepstakes (12 Winners)",
+          "summary": "Imagine winning a premium kitchen prize pack just in time for the holidays! Enter daily for your shot at one of 12 wins. GOOD LUCK! 🎉🍳 The post Gusto “12 Days of Kitchen Essentials” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 21:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/twinings-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/twinings-holiday-sweepstakes.html",
+          "title": "Twinings “Holiday” Sweepstakes",
+          "summary": "Picture curling up by the fire with a Twinings advent calendar, a gorgeous tea chest, and seasonal blends waiting to be sipped, enter once for your shot at winning it all! GOOD LUCK! 🎉❤️ The post Twinings “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 20:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/crate-and-barrel-12-days-of-giveaways-instagram-giveaway-12-winners.html",
           "url": "https://www.freebieshark.com/2026/12/crate-and-barrel-12-days-of-giveaways-instagram-giveaway-12-winners.html",
           "title": "Crate and Barrel “12 Days of Giveaways” Instagram Giveaway (12 Winners)",
@@ -717,54 +765,6 @@
           "title": "Amazon: Gold Bond Cashmere Cream Body Lotion – Only $4.72",
           "summary": "Gold Bond Softening Cashmere Cream Body Lotion is as low as $4.22 on Amazon right now with Subscribe & Save! 🙌 The post Amazon: Gold Bond Cashmere Cream Body Lotion – Only $4.72 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 07 Dec 2026 22:56:15 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/last-minute-stocking-stuffers-6.html",
-          "url": "https://www.freebieshark.com/2026/12/last-minute-stocking-stuffers-6.html",
-          "title": "Last Minute Stocking Stuffers",
-          "summary": "Still need some fun stuffers for those stockings? Here are some great ideas for last minute stocking stuffers for any […] The post Last Minute Stocking Stuffers appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 22:30:36 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/hiplok-12-days-of-christmas-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/hiplok-12-days-of-christmas-sweepstakes-12-winners.html",
-          "title": "Hiplok “12 Days of Christmas” Sweepstakes (12 Winners)",
-          "summary": "12 winners will score epic cycling and motorcycle gear bundles, including a Vielo R+1 road bike! GOOD LUCK! 🎉🚲 The post Hiplok “12 Days of Christmas” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 22:20:08 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/ghirardelli-peppermint-party-pack-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/ghirardelli-peppermint-party-pack-sweepstakes-10-winners.html",
-          "title": "Ghirardelli “Peppermint Party Pack” Sweepstakes (10 Winners)",
-          "summary": "One lucky winner will score a Ghirardelli Peppermint Prize Pack this holiday season, and there are 10 up for grabs! GOOD LUCK! 🎉🍫 The post Ghirardelli “Peppermint Party Pack” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 22:00:59 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-gurunanda-cinnamon-dental-floss-only-95%c2%a2.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-gurunanda-cinnamon-dental-floss-only-95%c2%a2.html",
-          "title": "Amazon: GuruNanda Cinnamon Dental Floss – Only 95¢",
-          "summary": "Pick up GuruNanda Expandable Waxed Dental Floss in Cinnamon for just 95¢ shipped on Amazon with Subscribe & Save! 🦷 The post Amazon: GuruNanda Cinnamon Dental Floss – Only 95¢ appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 21:56:44 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
