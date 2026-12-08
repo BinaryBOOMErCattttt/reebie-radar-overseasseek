@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-08T11:10:20.858Z",
+  "generatedAt": "2026-12-08T13:10:22.999Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988018",
+          "url": "https://www.ozbargain.com.au/node/988018",
+          "title": "LG B6 48\" OLED 4k AI Smart TV $1,030.40 (w/ 20% off Coupon) + Delivery ($0 C&C) @ JB Hi-Fi",
+          "summary": "Included in tonights 20% off Wicked Wednesday deals. Brings it right down to $1030. Really tempted to pick one up at this price! Coupon was sent to my email and also on my jbhifi account. may be … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 23:15:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988003",
+          "url": "https://www.ozbargain.com.au/node/988003",
+          "title": "[Perks] Sony Alpha A7 IV Full Frame Camera $2158.20 (and $400 Sony Cashback via Redemption) + $6.99 Shipping ($0 C&C) @ JB Hi-Fi",
+          "summary": "(Was not keen to spend time searching/posting more photography bargains but some OB'ers encouraged me to continue :-) ) All time low for this Sony A7 IV. Net $1758.20 after Sony cash … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 22:07:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/987995",
           "url": "https://www.ozbargain.com.au/node/987995",
@@ -138,18 +162,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987943",
-          "url": "https://www.ozbargain.com.au/node/987943",
-          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G+5G 310GB (280GB + 30GB bonus) $179 (Was $310) Delivered @ Coles Mobile",
-          "summary": "Promo Terms And Conditions Ongoing is $280 for 280GB/365 days. Black Friday price offer ends 08/12/26, Bonus data offer ends 02/02/27. Promotional price applies for first year only. Activate by … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 15:44:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/987938",
           "url": "https://www.ozbargain.com.au/node/987938",
           "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
@@ -167,18 +179,6 @@
           "title": "$30 off Your Next Afterpay \"Pay in 4\" Purchase (Minimum $60 Spend) @ Afterpay",
           "summary": "Pretty sure its targeted. Works on gift cards as well Get $30 off your next Pay in 4 Afterpay purchase of $60 or more. You can only claim this offer in the Afterpay app, so open this email on your … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 14:34:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987920",
-          "url": "https://www.ozbargain.com.au/node/987920",
-          "title": "Cleanskin Vodka 700ml $32.80 & More + Delivery ($0 C&C/ $199 Standard Del Order / $99 Express Del Order) @ Liquorland",
-          "summary": "Seems pretty good considering the government tax for this bottle is $31.51. Other cheap spirits: Cleanskin Gin 700ml for $32.80 John Samson Scotch Whisky 700ml for $35.20 St Helena Brandy 700ml … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 14:11:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -250,6 +250,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/youch-over-half-of-wordpress-sites-run-on-a-php-version-thats-eol-in-three-weeks/",
+          "url": "https://lowendbox.com/blog/youch-over-half-of-wordpress-sites-run-on-a-php-version-thats-eol-in-three-weeks/",
+          "title": "YOUCH: Over Half of WordPress Sites Run on a PHP Version That’s EOL in Three Weeks",
+          "summary": "Over half of WordPress sites on the web are running on PHP 8.2 or earlier. And that version goes EOL on December 31, 2026. The post YOUCH: Over Half of WordPress Sites Run on a PHP Version That’s EOL in Three Weeks appeared first on LowEndBox . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:00:02 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
           "url": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
@@ -477,24 +489,60 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-pomelohost-has-great-deals-on-vps-systems-in-boca-raton-florida/",
-          "url": "https://lowendbox.com/blog/black-friday-pomelohost-has-great-deals-on-vps-systems-in-boca-raton-florida/",
-          "title": "[BLACK FRIDAY] PomeloHost has Great Deals on VPS Systems in Boca Raton, Florida! 8 GB for $5/Month, 16 GB for $8/Month!",
-          "summary": "We don't see many offers in Florida, much less during Black Friday. But Pomelo Host is here with some great deals that are worth looking at. The post [BLACK FRIDAY] PomeloHost has Great Deals on VPS Systems in Boca Raton, Florida! 8 GB for $5/Month, 16 GB for $8/Month! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 21:00:30 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/snap-into-the-holidays-snap-into-the-holidays-sweepstakes-6-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/snap-into-the-holidays-snap-into-the-holidays-sweepstakes-6-winners.html",
+          "title": "Snap “Snap into the Holidays” Sweepstakes (6 Winners)",
+          "summary": "6 winners will score a $500 Giftogram gift card just in time for the holidays! GOOD LUCK! 🎉🎁 The post Snap “Snap into the Holidays” Sweepstakes (6 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 13:00:00 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-little-caesars-offers-more-today-only-4.html",
+          "url": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-little-caesars-offers-more-today-only-4.html",
+          "title": "T-Mobile Tuesdays: Little Caesars Offers + More (Today Only)",
+          "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: Little Caesars Offers + More (Today Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:29:40 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
+          "title": "Amazon: 5 Subscribe & Save Deals to Grab Right Now",
+          "summary": "5 Amazon deals worth grabbing right now, from Snapple Tea 12-packs to Tylenol, all stacking coupons and Subscribe & Save for serious savings! 🛒 The post Amazon: 5 Subscribe & Save Deals to Grab Right Now appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:26:17 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/starbucks-for-life-instant-win-game-3521156-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/starbucks-for-life-instant-win-game-3521156-winners.html",
+          "title": "Starbucks “for Life” Instant Win Game (3,521,156 Winners)",
+          "summary": "The holidays are even merrier with over 3.5 million prizes up for grabs, including free Starbucks for 30 years! GOOD LUCK! 🎉☕ The post Starbucks “for Life” Instant Win Game (3,521,156 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:15:20 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
           "url": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
@@ -717,54 +765,6 @@
           "title": "Raising Cane’s “Caniac Elf” Instant Win Game (2,210 Winners)",
           "summary": "With 2,210+ prizes up for grabs, your odds are looking good for free food and holiday goodies from Raising Cane's! GOOD LUCK! 🎉🌟 The post Raising Cane’s “Caniac Elf” Instant Win Game (2,210 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 07 Dec 2026 16:00:34 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/enfamil-a-year-of-firsts-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/enfamil-a-year-of-firsts-sweepstakes-3-winners.html",
-          "title": "Enfamil “A Year of Firsts” Sweepstakes (3 Winners)",
-          "summary": "Be one of 3 winners of a baby prize package packed with Enfamil formula and a KiwiCo Panda Crate! GOOD LUCK! 🎉🍼 The post Enfamil “A Year of Firsts” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 15:00:57 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-scott-comfortplus-toilet-paper-36-count-only-11-44.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-scott-comfortplus-toilet-paper-36-count-only-11-44.html",
-          "title": "Amazon: Scott ComfortPlus Toilet Paper 36-Count – Only $11.44",
-          "summary": "Scott ComfortPlus Toilet Paper 36-Count Triple Rolls is as low as $10.01 shipped on Amazon right now after a digital coupon and Subscribe & Save! 🧻 The post Amazon: Scott ComfortPlus Toilet Paper 36-Count – Only $11.44 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:37:15 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/holland-america-line-the-great-haliday-sweepstakes-13-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/holland-america-line-the-great-haliday-sweepstakes-13-winners.html",
-          "title": "Holland America Line “The Great HALiday” Sweepstakes (13 Winners)",
-          "summary": "A 10-day Holland America cruise could be waiting for you, and 13 winners total will score prizes. GOOD LUCK! 🎉🚢 The post Holland America Line “The Great HALiday” Sweepstakes (13 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 14:00:57 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/blick-12-days-of-blick-sweepstakes-12-winners.html",
-          "title": "Blick “12 Days of Blick” Sweepstakes (12 Winners)",
-          "summary": "Win a share of $3,600+ in art supplies from brands like Prismacolor, Tombow, and Sennelier this holiday season! GOOD LUCK! 🎉🎨 The post Blick “12 Days of Blick” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 07 Dec 2026 13:00:57 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
