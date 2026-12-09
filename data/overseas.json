@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-09T01:10:18.519Z",
+  "generatedAt": "2026-12-09T03:08:46.477Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988083",
+          "url": "https://www.ozbargain.com.au/node/988083",
+          "title": "GWM Haval H6 Lux HEV $35,990 Driveaway, Lux PHEV $38,990 Driveaway @ GWM",
+          "summary": "GWM has reduced the price of the H6 hybrid and plug in hybrid by an extra $2000, the cheapest they have ever been. Much larger than other mid size SUVs. HEV: 5.2L/100km fuel economy combined. 91 … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 12:45:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988056",
           "url": "https://www.ozbargain.com.au/node/988056",
@@ -92,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988018",
           "url": "https://www.ozbargain.com.au/node/988018",
-          "title": "LG B6 48\" OLED 4k AI Smart TV $1,030.40 (w/ 20% off Coupon) + Delivery ($0 C&C) @ JB Hi-Fi",
+          "title": "[Perks] LG B6 48\" OLED 4K AI Smart TV $1030.40 + Delivery ($0 C&C) @ JB Hi-Fi",
           "summary": "Included in tonights 20% off Wicked Wednesday deals. Brings it right down to $1030. Really tempted to pick one up at this price! Coupon was sent to my email and also on my jbhifi account. may be … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 23:15:04 +1100",
           "kindHint": "deal",
@@ -150,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/987981",
+          "url": "https://www.ozbargain.com.au/node/987981",
+          "title": "Flashforge AD5X Multi-Colour 3D Printer A$382.99 with Afterpay AU Stock Delivered @ FLASHFORGE 3D Printer Store AliExpress",
+          "summary": "An all time low price on OzBargain for this 3D printer if you pay with Afterpay and if you stack with 25% cashback at TopCashback you can get an extra A$50 back! There's plenty of discussion in … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 20:14:12 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/987968",
           "url": "https://www.ozbargain.com.au/node/987968",
           "title": "NOVOO 140W GaN III USB-C Charger (3x USB-C, 1x USB-A) $58.99 + Delivery ($0 with Prime/ $59 Spend) @ Mbest-AU via Amazon AU",
@@ -200,7 +224,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/987954",
           "url": "https://www.ozbargain.com.au/node/987954",
-          "title": "[PS4 | Xbox One] Tomb Raider: Definitive Survivor Trilogy $6.99 @ PlayStation Store | Microsoft Xbox Store",
+          "title": "[PS4, XB1] Tomb Raider: Definitive Survivor Trilogy $6.99 @ PlayStation Store, Microsoft Xbox Store",
           "summary": "Last time it was a deal @ 13.99 Playable on PS5. Also on Xbox One. (Playable on Xbox Series) https://www.xbox.com/en-AU/games/store/tomb-raider-definitiv… thanks @annearj ]]>",
           "publishedAt": "Tue, 08 Dec 2026 17:44:09 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "Xiaomi High Speed Hair Dryer $47.50, Water Flosser 2 $29.75, Photo Printer 1S $64.75 + Delivery @ Xiaomi AU",
           "summary": "Buy now and get it before Christmas Xiaomi High-speed Ionic Hair Dryer 110,000 RPM high-speed motor Up to 62m/s airflow Negative ion technology to reduce frizz 8 airflow modes (2 speeds × 4 … ]]>",
           "publishedAt": "Tue, 08 Dec 2026 16:30:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987938",
-          "url": "https://www.ozbargain.com.au/node/987938",
-          "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
-          "summary": "8 Wicked Boneless for $8.95 is on for Wicked Wednesday at KFC. Valid for app/online pickup orders until 10pm. ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 15:00:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987925",
-          "url": "https://www.ozbargain.com.au/node/987925",
-          "title": "$30 off Your Next Afterpay \"Pay in 4\" Purchase (Minimum $60 Spend) @ Afterpay",
-          "summary": "Pretty sure its targeted. Works on gift cards as well Get $30 off your next Pay in 4 Afterpay purchase of $60 or more. You can only claim this offer in the Afterpay app, so open this email on your … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 14:34:30 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
