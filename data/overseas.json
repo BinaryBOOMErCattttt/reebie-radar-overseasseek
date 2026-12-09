@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:10:18.100Z",
+  "generatedAt": "2026-12-09T07:10:18.333Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -8,7 +8,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988119",
           "url": "https://www.ozbargain.com.au/node/988119",
-          "title": "[VIC] Yearly Myki Pass (Zones 1-15) $1111.50 (+ $6 Card Fee) @ Transport Victoria",
+          "title": "[VIC] Yearly Myki Pass (Zones 1-29) $1111.50 (+ $6 Card Fee) @ Transport Victoria",
           "summary": "The Victorian Government has announced that it will not be extending the half price fare offer beyond 31 December 2026, so yearly full fare Mykis will increase from $1111.50 to $2223 (plus any … ]]>",
           "publishedAt": "Wed, 09 Dec 2026 15:40:16 +1100",
           "kindHint": "deal",
@@ -18,11 +18,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988113",
-          "url": "https://www.ozbargain.com.au/node/988113",
-          "title": "Sony WH-1000XM6 Premium Noise Cancelling Over-Ear Headphones $376.10 + Delivery ($0 C&C) @ Harvey Norman",
-          "summary": "ATL without being targeted. Enjoy! Experience Sony’s most advanced noise cancellation yet. The WH-1000XM6 uses upgraded HD Noise Cancelling Processor QN3 in combination with multiple … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 15:08:07 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988118",
+          "url": "https://www.ozbargain.com.au/node/988118",
+          "title": "IKEA Family Member: Spend $25 on Qualifying Food at IKEA Restaurant Get $15 In-Store Voucher (No Min. Spend) @ IKEA",
+          "summary": "This offer is back but now available every day, stackable with the $5 Meals on Wed-Fri offer OZB thread and available in all 10 IKEA stores. Terms and Conditions Must show IKEA card at restaurant to … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 15:39:20 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,11 +30,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988109",
-          "url": "https://www.ozbargain.com.au/node/988109",
-          "title": "[Perks, Switch 2, PS5] LEGO Batman: Legacy of The Dark Knight $53.10 + Delivery ($0 C&C/in Store) @ JB Hi-Fi",
-          "summary": "Perks 10% coupon code drops price to $53.10. Potentially ATL? Original Perks Deal ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 14:34:00 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988113",
+          "url": "https://www.ozbargain.com.au/node/988113",
+          "title": "Sony WH-1000XM6 Premium Noise Cancelling Over-Ear Headphones $376.20 + Delivery ($0 C&C) @ Harvey Norman",
+          "summary": "ATL without being targeted. Enjoy! Experience Sony’s most advanced noise cancellation yet. The WH-1000XM6 uses upgraded HD Noise Cancelling Processor QN3 in combination with multiple … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 15:08:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +162,30 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988018",
+          "url": "https://www.ozbargain.com.au/node/988018",
+          "title": "[Perks] LG B6 48\" OLED 4K AI Smart TV $1030.40 + Delivery ($0 C&C) @ JB Hi-Fi",
+          "summary": "Included in tonights 20% off Wicked Wednesday deals. Brings it right down to $1030. Really tempted to pick one up at this price! Coupon was sent to my email and also on my jbhifi account. may be … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 23:15:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988004",
+          "url": "https://www.ozbargain.com.au/node/988004",
+          "title": "ALDI Brand 1.25L Soft Drinks $0.99 (Cola, Lemonade, Lemon, Orange, Soda Water, Tonic Water) @ ALDI",
+          "summary": "Cheapest 1.25L soft drinks available. ALDI has reduced the price of all soft drink 1.25L bottles to less than $1, cheaper than Woolworths & Coles. $0.79 per litre. All drinks. ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 22:15:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988003",
           "url": "https://www.ozbargain.com.au/node/988003",
           "title": "[Perks] Sony Alpha A7 IV Full Frame Camera $2158.20 (and $400 Sony Cashback via Redemption) + $6.99 Shipping ($0 C&C) @ JB Hi-Fi",
@@ -210,35 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/987968",
-          "url": "https://www.ozbargain.com.au/node/987968",
-          "title": "NOVOO 140W GaN III USB-C Charger (3x USB-C, 1x USB-A) $58.99 + Delivery ($0 with Prime/ $59 Spend) @ Mbest-AU via Amazon AU",
-          "summary": "This previously popular NOVOO charger is back on sale. Redeem the $4 off coupon under the price. What I like about this charger is that it can deliver 140W from a single USB-C port, 65W + 65W when … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 19:11:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987964",
-          "url": "https://www.ozbargain.com.au/node/987964",
-          "title": "G.Skill Flare X5 16GB (2 x 8GB) DDR5 6000MHz CL30 Desktop RAM $299 Delivered / C&C / in-Store @ Centre Com",
-          "summary": "Good price on this ram : G.Skill Flare X5 16GB (2 x 8GB) DDR5 6000MHz (PC5-48000) CL30-38-38 1.35V Dual Channel Kit — AMD EXPO Ready. Desktop memory module with low-latency CL30 timings and … ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 18:44:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/987963",
-          "url": "https://www.ozbargain.com.au/node/987963",
-          "title": "30cm Metal Ruler (Stainless Steel) $1 + Delivery ($0 with OnePass/ C&C/ in-Store) @ Target",
-          "summary": "Surprised to find a Metal (Stainless Steel) ruler of solid quality for cheap. Usually, stationery shops charge me an arm and a leg for one of these - so I'm happy to have seen this for $1. ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 18:44:43 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/987981",
+          "url": "https://www.ozbargain.com.au/node/987981",
+          "title": "Flashforge AD5X Multi-Colour 3D Printer A$382.99 with Afterpay AU Stock Delivered @ FLASHFORGE 3D Printer Store AliExpress",
+          "summary": "An all time low price on OzBargain for this 3D printer if you pay with Afterpay and if you stack with 25% cashback at TopCashback you can get an extra A$50 back! There's plenty of discussion in … ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 20:14:12 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
