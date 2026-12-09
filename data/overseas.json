@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-09T11:10:20.070Z",
+  "generatedAt": "2026-12-09T13:10:21.252Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988204",
+          "url": "https://www.ozbargain.com.au/node/988204",
+          "title": "3 Months Free Apple Music (Individual or Family, New Subscribers Only) @ Apple",
+          "summary": "Apple’s holiday offer is 3 months free on Individual or Family for new Apple Music subscribers. No new device purchase needed. Plan During the trial After 3 months Individual $0 … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 21:21:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988200",
           "url": "https://www.ozbargain.com.au/node/988200",
@@ -42,6 +54,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988193",
+          "url": "https://www.ozbargain.com.au/node/988193",
+          "title": "100,000 Free Manus Credits (72 Hour Expiry, Worth US$500) @ Manus",
+          "summary": "100,000 / $500 USD Manus Credits - 72 Hours Only. Update: Offer Started 6:30pm 9 December AEST (when I received their email). So will end 12 December 6:30pm AEST approximately. To celebrate their … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 20:04:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988185",
           "url": "https://www.ozbargain.com.au/node/988185",
           "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 12) @Hungry Jack's App",
@@ -54,11 +78,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988177",
-          "url": "https://www.ozbargain.com.au/node/988177",
-          "title": "LG 100-inch QNED86B evo AI 4K UHD Mini LED Smart TV $3181.60 + Delivery ($0 Local Delivery/ C&C) @ Harvey Norman",
-          "summary": "Extra 20% off tonight only. Brings it down to all time low for this TV at $3181.60 with free delivery and wall installation. Plus bonus gift card if you purchase an eligible soundbar. ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 19:10:57 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988168",
+          "url": "https://www.ozbargain.com.au/node/988168",
+          "title": "Indomie Mi Goreng 5pk $2.79, Red Island Olive Oil 3L $39.60, Sirena Tuna Lite 425g $5.10 + Delivery + Fees @ Coles UberEats",
+          "summary": "Or free delivery with UberOne Saw a few decent deals on Coles UberEats: Item Uber Eats Lowest Indomie Mi Goreng 5pk (Original/Satay) $2.79 $3.95 Samyang Buldak 5pk (Various … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 18:07:02 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -66,11 +90,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988168",
-          "url": "https://www.ozbargain.com.au/node/988168",
-          "title": "Indomie Mi Goreng 5pk $2.79, Red Island Olive Oil 3L $39.60, Sirena Tuna Lite 425g $5.10 + Delivery + Fees @ Coles UberEats",
-          "summary": "Or free delivery with UberOne Saw a few decent deals on Coles UberEats: Item Uber Eats Lowest Indomie Mi Goreng 5pk (Original/Satay) $2.79 $3.95 Samyang Buldak 5pk (Various … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 18:07:02 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988125",
+          "url": "https://www.ozbargain.com.au/node/988125",
+          "title": "10% off TCN Choice Gift Cards (In-Store Only) @ Coles",
+          "summary": "Full credit to GCDB Next week's upcoming Coles gift card deal! If you missed the 15% off in November and still need a last-minute Christmas gift, this one's worth a look. Gift Card … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 16:00:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -95,18 +119,6 @@
           "title": "IKEA Family Member: Spend $25 on Qualifying Food at IKEA Restaurant Get $15 In-Store Voucher (No Min. Spend) @ IKEA",
           "summary": "This offer is back but now available every day, stackable with the $5 Meals on Wed-Fri offer OZB thread and available in all 10 IKEA stores. Terms and Conditions Must show IKEA card at restaurant to … ]]>",
           "publishedAt": "Wed, 09 Dec 2026 15:39:20 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988113",
-          "url": "https://www.ozbargain.com.au/node/988113",
-          "title": "Sony WH-1000XM6 Premium Noise Cancelling Over-Ear Headphones $376.20 + Delivery ($0 C&C) @ Harvey Norman",
-          "summary": "ATL without being targeted. Enjoy! Experience Sony’s most advanced noise cancellation yet. The WH-1000XM6 uses upgraded HD Noise Cancelling Processor QN3 in combination with multiple … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 15:08:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -150,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988086",
+          "url": "https://www.ozbargain.com.au/node/988086",
+          "title": "Powerbay N-Type Bifacial Double Glass 440W Solar Panel $95.00 + Delivery ($0 C&C/in Limited Stores) @ Bunnings",
+          "summary": "Its a 440 watt photovoltaic ( P.V. ) Solar panel for $95.00 @ Bunnings Australia Was cheap at $121 earlier in 2026. Maximum solar panel Module Efficiency 23.0% ! Heres a link to the old price … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 13:04:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988083",
           "url": "https://www.ozbargain.com.au/node/988083",
           "title": "GWM Haval H6 Lux HEV $35,990 Driveaway, Lux PHEV $38,990 Driveaway @ GWM",
@@ -186,23 +210,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988040",
-          "url": "https://www.ozbargain.com.au/node/988040",
-          "title": "15% off Storewide with 90 Day StoreCash Sign Up and Activation (Exclusions Apply) @ The Good Guys",
-          "summary": "Discount Codes sent via SMS and/or email. Expired at 11.59pm tonight. ^Ends 11.59pm AEDT 09/12/2026. Excludes coffee machines from Breville, Ninja, Delonghi, Jura and Philips, excludes Toshiba … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 08:28:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988038",
-          "url": "https://www.ozbargain.com.au/node/988038",
-          "title": "[Perks, PS5, XSX] Borderlands 4 $17.10 + Delivery ($0 C&C) @ JB Hi-Fi",
-          "summary": "Down to $19 same as Black Friday + an extra 10% off with perks code. JB Perks - 10% off# A range of products! Delivery from $2.99 (untracked) or $0 C&C. The PS5 version is also part of the … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 08:12:17 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988046",
+          "url": "https://www.ozbargain.com.au/node/988046",
+          "title": "LG UltraGear GX7 27-inch 240Hz OLED QHD Gaming Monitor 27GX704A-B $399.99 Delivered @ Costco Wholesale (Membership Required)",
+          "summary": "Screen Type QHD Monitor resolution 2560 x 1440 Refresh Rate 240Hz Response Time 0.03ms Description LG UltraGear GX7 27-inch 240Hz OLED QHD Gaming … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 09:40:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -222,23 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988025",
-          "url": "https://www.ozbargain.com.au/node/988025",
-          "title": "Amazon Gift Cards: 2% Cashback, [Bank] 3% Bonus Cashback, $5 Bonus Amazon GC on $250 Amazon GC Spend (Activation Req) @ ShopBack",
-          "summary": "2% upsize on $100, $200, $250 and $500 denominations only. Bonus cashback is calculated based on the amount paid with your linked eligible Westpac, St.George, Bank of Melbourne or BankSA … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 00:31:06 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988023",
-          "url": "https://www.ozbargain.com.au/node/988023",
-          "title": "[Westpac, StG, BoM, BSA] 4% Bonus Cashback on ShopBack Super Swap Gift Cards (+1.5% Standard Cashback, $20 Cap/Order) @ ShopBack",
-          "summary": "Bonus cashback is calculated based on the amount paid with your linked eligible Bank card. The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 00:04:57 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988031",
+          "url": "https://www.ozbargain.com.au/node/988031",
+          "title": "Apple MacBook Pro 14.2-Inch PROLED XDR with M5 Pro, 24GB RAM, 1TB SSD $4,299 (RRP $4,599) Delivered @ IITSUPPORT",
+          "summary": "All time low on the \"PROLED\" Macbook Pro in Space Black. You can potentially get another 5% off via Officeworks Price Beat ($4084.05). Personally I'd rather have Mini-led with … ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 02:50:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -250,6 +250,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/from-inside-the-mad-scientists-lab-interview-with-eric-yingling-ceo-of-synteq-formerly-crunchbits/",
+          "url": "https://lowendbox.com/blog/from-inside-the-mad-scientists-lab-interview-with-eric-yingling-ceo-of-synteq-formerly-crunchbits/",
+          "title": "From Inside the Mad Scientist’s Lab: Interview with Eric Yingling, CEO of Synteq (formerly Crunchbits)",
+          "summary": "You may know the name Crunchbits, but they're Synteq now and they are going strong. From serverless infrastructure to GPU rentals to thier bread-and-butter VPS offerings, this is a company that brings a lot to the table. We had a chat with Eric Yingling, CEO of Synteq, about what the last year has been like and what the future holds. Read on! The post From Inside the Mad Scientist’s Lab: Interview with Eric Yingling, CEO of Synteq (formerly Crunchbits) appeared first on LowEndBox . ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 12:00:58 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/youch-over-half-of-wordpress-sites-run-on-a-php-version-thats-eol-in-three-weeks/",
           "url": "https://lowendbox.com/blog/youch-over-half-of-wordpress-sites-run-on-a-php-version-thats-eol-in-three-weeks/",
@@ -477,24 +489,48 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-servercrates-black-friday-sale-is-live-save-30-on-your-backups/",
-          "url": "https://lowendbox.com/blog/black-friday-servercrates-black-friday-sale-is-live-save-30-on-your-backups/",
-          "title": "[BLACK FRIDAY] ServerCrate’s Black Friday Sale is Live! Save 30% on Your Backups!",
-          "summary": "Back in September we shared pricing on ServerCrate's backup service, and then we walked through trying out the service. And now they've launched a 30% sale for Black Friday! The post [BLACK FRIDAY] ServerCrate’s Black Friday Sale is Live! Save 30% on Your Backups! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sat, 28 Nov 2026 22:00:41 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/cash-app-bitcoin-draw-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/cash-app-bitcoin-draw-sweepstakes.html",
+          "title": "Cash App “Bitcoin Draw” Sweepstakes",
+          "summary": "256 winners score Bitcoin cash prizes every week, up to $5,000 each. GOOD LUCK! 🎉💰 The post Cash App “Bitcoin Draw” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 13:00:08 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
+          "title": "D23 “Walt Disney 125” Sweepstakes (3 Winners)",
+          "summary": "3 people will score an exclusive Walt Disney bag, hat, and chili magnet, and one could be you! GOOD LUCK! 🎉🎁 The post D23 “Walt Disney 125” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 12:00:31 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-send-your-delivery-driver-a-free-5-tip-2.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-send-your-delivery-driver-a-free-5-tip-2.html",
+          "title": "Amazon: Send Your Delivery Driver a FREE $5 Tip",
+          "summary": "Amazon will send your most recent delivery driver a FREE $5 bonus, no cost to you, just click the Thank My Driver button or say \"Alexa, thank my driver.\" The post Amazon: Send Your Delivery Driver a FREE $5 Tip appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 09 Dec 2026 11:24:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/usa-today-cruise-together-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/usa-today-cruise-together-sweepstakes.html",
@@ -729,42 +765,6 @@
           "title": "T-Mobile Tuesdays: Little Caesars Offers + More (Today Only)",
           "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: Little Caesars Offers + More (Today Only) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 08 Dec 2026 12:29:40 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
-          "title": "Amazon: 5 Subscribe & Save Deals to Grab Right Now",
-          "summary": "5 Amazon deals worth grabbing right now, from Snapple Tea 12-packs to Tylenol, all stacking coupons and Subscribe & Save for serious savings! 🛒 The post Amazon: 5 Subscribe & Save Deals to Grab Right Now appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 12:26:17 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/starbucks-for-life-instant-win-game-3521156-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/starbucks-for-life-instant-win-game-3521156-winners.html",
-          "title": "Starbucks “for Life” Instant Win Game (3,521,156 Winners)",
-          "summary": "The holidays are even merrier with over 3.5 million prizes up for grabs, including free Starbucks for 30 years! GOOD LUCK! 🎉☕ The post Starbucks “for Life” Instant Win Game (3,521,156 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 12:15:20 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
-          "url": "https://www.freebieshark.com/2026/12/kwik-fill-celebrate-the-season-sweepstakes-select-states.html",
-          "title": "Kwik Fill “Celebrate the Season” Sweepstakes (Select States)",
-          "summary": "With 24 winners, the odds are looking good, score holiday prize packages and Kwik Fill gift cards just in time for Christmas! GOOD LUCK! 🎉🎁 The post Kwik Fill “Celebrate the Season” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 08 Dec 2026 02:11:40 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
