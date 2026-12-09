@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-09T13:10:21.252Z",
+  "generatedAt": "2026-12-09T15:10:24.794Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988226",
+          "url": "https://www.ozbargain.com.au/node/988226",
+          "title": "15% off $100 Netflix eGift Cards (Max 3 Per Customer) @ Amazon AU",
+          "summary": "Amazon customers who purchase a $100 [B0GRG7HVMC] Netflix eGift Cards from Amazon.com.au (“Qualifying Items”) will receive 15% off those Qualifying Items (“Offer”). This Offer is for a … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 00:01:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988204",
           "url": "https://www.ozbargain.com.au/node/988204",
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Free - Escape Initiative, Farmer Pug Dash @ Steam",
           "summary": "Escape Initiative Run, jump, and shoot lasers in this difficult and aesthetic action precision platformer. Built for fast play but not required, you will enjoy hand built levels with an immense … ]]>",
           "publishedAt": "Wed, 09 Dec 2026 07:12:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988031",
-          "url": "https://www.ozbargain.com.au/node/988031",
-          "title": "Apple MacBook Pro 14.2-Inch PROLED XDR with M5 Pro, 24GB RAM, 1TB SSD $4,299 (RRP $4,599) Delivered @ IITSUPPORT",
-          "summary": "All time low on the \"PROLED\" Macbook Pro in Space Black. You can potentially get another 5% off via Officeworks Price Beat ($4084.05). Personally I'd rather have Mini-led with … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 02:50:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,18 +495,6 @@
     {
       "sourceId": "rss-overseas",
       "items": [
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/cash-app-bitcoin-draw-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/cash-app-bitcoin-draw-sweepstakes.html",
-          "title": "Cash App “Bitcoin Draw” Sweepstakes",
-          "summary": "256 winners score Bitcoin cash prizes every week, up to $5,000 each. GOOD LUCK! 🎉💰 The post Cash App “Bitcoin Draw” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 13:00:08 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
           "url": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
@@ -765,6 +753,18 @@
           "title": "T-Mobile Tuesdays: Little Caesars Offers + More (Today Only)",
           "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: Little Caesars Offers + More (Today Only) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 08 Dec 2026 12:29:40 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-16.html",
+          "title": "Amazon: 5 Subscribe & Save Deals to Grab Right Now",
+          "summary": "5 Amazon deals worth grabbing right now, from Snapple Tea 12-packs to Tylenol, all stacking coupons and Subscribe & Save for serious savings! 🛒 The post Amazon: 5 Subscribe & Save Deals to Grab Right Now appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 08 Dec 2026 12:26:17 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
