@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-10T07:10:28.802Z",
+  "generatedAt": "2026-12-10T07:18:19.742Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988320",
+          "url": "https://www.ozbargain.com.au/node/988320",
+          "title": "Kewpie Mayonnaise Original 500g $5.70 (Was $9.50, 40% off) @ Coles",
+          "summary": "Rare special of the week. Japanese style mayo, tastes amazing but dangerously addictive. Lowest price since tracking and showing as #1 in Rare specials in the app so StockUp now if this is up your … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 17:30:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988316",
           "url": "https://www.ozbargain.com.au/node/988316",
@@ -167,18 +179,6 @@
           "title": "Motorola Moto G86 Power $297 Delivered @ Mobileciti via Amazon AU",
           "summary": "$267 if you buy it by using Amazon $10 Credit Promo if you buy $250 Gift card. See the image above for details. Just in case you are in the market for a good budget phone. With our biggest battery … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 01:43:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988227",
-          "url": "https://www.ozbargain.com.au/node/988227",
-          "title": "12-Month eSIM for Stand-Alone Apple Watch Use $89.99 (Was $156) @ BetterRoaming",
-          "summary": "For anyone who is after an eSIM for an Apple Watch for their kids who do not have an iPhone to pair it with (I'm using it for the Apple Watch SE3 stand-alone as my kid is too young to have a … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 00:18:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
