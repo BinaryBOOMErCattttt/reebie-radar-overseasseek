@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:10:25.852Z",
+  "generatedAt": "2026-12-10T13:10:23.471Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -11,6 +11,18 @@
           "title": "200x Cetirizine 10mg - Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
           "summary": "Hi Ozbargainers, Due to overwhelming popular demand I am rebooting an older expired deal - the only difference is we are now shipping a newer batch of product with a longer expiry date (expiry end … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 20:44:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988351",
+          "url": "https://www.ozbargain.com.au/node/988351",
+          "title": "Motorola G86 Power 128GB $283 Click & Collect Only @ The Good Guys",
+          "summary": "$15 off applies automatically upon checkout - you don't need to do anything for that. Available in two colours black and cosmic sky. $274.87 after cashback @ TCB Got $8.13 cashback Tracked … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 20:18:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -232,24 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988230",
-          "url": "https://www.ozbargain.com.au/node/988230",
-          "title": "Motorola Moto G86 Power $297 Delivered @ Mobileciti via Amazon AU",
-          "summary": "$267 if you buy it by using Amazon $10 Credit Promo if you buy $250 Gift card. See the image above for details. Just in case you are in the market for a good budget phone. With our biggest battery … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 01:43:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
+          "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
+          "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
+          "summary": "A few weeks ago, LowEndTalk put out a call for providers selling GPU containers and AI-friendly VPSes to make themselves known. We've received quite a few replies and we're going to be featuring them over the next couple weeks. Up first: dataforest! The post Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 12:00:13 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/from-inside-the-mad-scientists-lab-interview-with-eric-yingling-ceo-of-synteq-formerly-crunchbits/",
           "url": "https://lowendbox.com/blog/from-inside-the-mad-scientists-lab-interview-with-eric-yingling-ceo-of-synteq-formerly-crunchbits/",
@@ -477,24 +489,48 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-get-cheap-mail-hosting-from-mailafiniti/",
-          "url": "https://lowendbox.com/blog/black-friday-get-cheap-mail-hosting-from-mailafiniti/",
-          "title": "[BLACK FRIDAY] Get Cheap Mail Hosting from MailAfiniti!",
-          "summary": "MailAfiniti is managed business email hosting for your own domains. Get 50% off your first year: only $12/mailbox/year! The post [BLACK FRIDAY] Get Cheap Mail Hosting from MailAfiniti! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sun, 29 Nov 2026 14:00:12 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/nbc-nbc100-swag-bag-sweepstakes-100-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/nbc-nbc100-swag-bag-sweepstakes-100-winners.html",
+          "title": "NBC “NBC100 Swag Bag” Sweepstakes (100 Winners)",
+          "summary": "Up for grabs: 100 NBC100 swag bags stuffed with branded goodies, so enter for your shot at one! GOOD LUCK! 🎉🎁 The post NBC “NBC100 Swag Bag” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 13:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-olly-body-wash-revive-only-3-29.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-olly-body-wash-revive-only-3-29.html",
+          "title": "Amazon: OLLY Body Wash Revive – Only $3.29",
+          "summary": "OLLY Body Wash Revive is down to as low as $2.99 shipped on Amazon after stacking a digital coupon with Subscribe & Save! 🧴 The post Amazon: OLLY Body Wash Revive – Only $3.29 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 12:41:54 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/schick-jonas-brothers-concert-tickets-instagram-giveaway.html",
+          "url": "https://www.freebieshark.com/2026/12/schick-jonas-brothers-concert-tickets-instagram-giveaway.html",
+          "title": "Schick “Jonas Brothers Concert Tickets” Instagram Giveaway",
+          "summary": "Imagine winning Jonas Brothers concert tickets plus a $200 Visa gift card and Schick Hydro razors, enter on Instagram now! GOOD LUCK! 🎉🎤 The post Schick “Jonas Brothers Concert Tickets” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 12:24:06 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/pebbles-holiday-naughty-or-nice-list-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/pebbles-holiday-naughty-or-nice-list-instagram-giveaway.html",
@@ -729,42 +765,6 @@
           "title": "Cash App “Bitcoin Draw” Sweepstakes",
           "summary": "256 winners score Bitcoin cash prizes every week, up to $5,000 each. GOOD LUCK! 🎉💰 The post Cash App “Bitcoin Draw” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 09 Dec 2026 13:00:08 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/d23-walt-disney-125-sweepstakes-3-winners.html",
-          "title": "D23 “Walt Disney 125” Sweepstakes (3 Winners)",
-          "summary": "3 people will score an exclusive Walt Disney bag, hat, and chili magnet, and one could be you! GOOD LUCK! 🎉🎁 The post D23 “Walt Disney 125” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 12:00:31 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-send-your-delivery-driver-a-free-5-tip-2.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-send-your-delivery-driver-a-free-5-tip-2.html",
-          "title": "Amazon: Send Your Delivery Driver a FREE $5 Tip",
-          "summary": "Amazon will send your most recent delivery driver a FREE $5 bonus, no cost to you, just click the Thank My Driver button or say \"Alexa, thank my driver.\" The post Amazon: Send Your Delivery Driver a FREE $5 Tip appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 11:24:04 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/usa-today-cruise-together-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/usa-today-cruise-together-sweepstakes.html",
-          "title": "USA Today “Cruise Together” Sweepstakes",
-          "summary": "Imagine winning an all-inclusive Great Lakes cruise for 4, valued at $40,000! GOOD LUCK! 🎉✈️ The post USA Today “Cruise Together” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 00:00:43 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
