@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-10T05:10:19.799Z",
+  "generatedAt": "2026-12-10T07:10:28.802Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988316",
+          "url": "https://www.ozbargain.com.au/node/988316",
+          "title": "[Switch] Astroneer $3.99 @ Nintendo eShop",
+          "summary": "Explore and Reshape Distant Worlds! Astroneer is set during the 25th century Intergalactic Age of Discovery, where Astroneers explore the frontiers of outer space, risking their lives in harsh … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 16:30:45 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988310",
           "url": "https://www.ozbargain.com.au/node/988310",
           "title": "Free Whopper through Shake & Win @ Hungry Jack's App",
           "summary": "It appears that Hungry Jacks has recently changed up their Shake & Win rewards and pricing along with a new Free Whopper reward which appears to have replaced the older free rewards. The odds … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 15:47:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988306",
+          "url": "https://www.ozbargain.com.au/node/988306",
+          "title": "$10 off $20+ Spend at Selected Brands via PayPal (100,000 Rewards Available)",
+          "summary": "Emailed received with subject line, \"You’ve got $10 off to celebrate the festive season.\" How to get your $10 back 1. Click “Save Discount” and log in to your account. 2. Save your … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 15:10:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -35,18 +59,6 @@
           "title": "Decent DE1Pro Espresso Machine A$5350.75 Inc Shipping & Tax (Usually A$6481.21) @ Decent Espresso",
           "summary": "These are supposed to be the ants pants of profiling espresso machines. Been around for about 10 years. There is a lot of competition for it now. There is no extra cost - all shipping and import … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 14:04:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988276",
-          "url": "https://www.ozbargain.com.au/node/988276",
-          "title": "Philips Hue Outdoor Discover Flood Light $199 (Was $399) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "So bright you can light up the bloke making risotto on the park BBQ from your backyard. He has been doing it in the dark for years. 😂 Philips Hue Outdoor Discover Flood Light is $199 at JB Hi-Fi. … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:42:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988227",
+          "url": "https://www.ozbargain.com.au/node/988227",
+          "title": "12-Month eSIM for Stand-Alone Apple Watch Use $89.99 (Was $156) @ BetterRoaming",
+          "summary": "For anyone who is after an eSIM for an Apple Watch for their kids who do not have an iPhone to pair it with (I'm using it for the Apple Watch SE3 stand-alone as my kid is too young to have a … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 00:18:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988226",
           "url": "https://www.ozbargain.com.au/node/988226",
           "title": "15% off $100 Netflix eGift Cards (Max 3 Per Customer) @ Amazon AU",
@@ -215,30 +239,6 @@
           "title": "Free Large Pepperoni Pizza for The First 100 in-Store Customers, Large Pizza $7 (12/12) @ Pizza Hut (Participating Restaurants)",
           "summary": "This deal is back… - different stores this time again. You can add a can of drink or a GB for $2 I’m personally more of a dominos pizza type of operator though. Participating stores: NSW … ]]>",
           "publishedAt": "Wed, 09 Dec 2026 20:20:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988185",
-          "url": "https://www.ozbargain.com.au/node/988185",
-          "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL Round 12) @ Hungry Jack's App",
-          "summary": "ㅤ Why jump through hoops (pun intended) just to get a free cheeseburger? TL;DR - just give me the damn link for my free NBL cheeseburger voucher. Here's the direct link for those who have … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 19:45:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988168",
-          "url": "https://www.ozbargain.com.au/node/988168",
-          "title": "Indomie Mi Goreng 5pk $2.79, Red Island Olive Oil 3L $39.60, Sirena Tuna Lite 425g $5.10 + Delivery + Fees @ Coles UberEats",
-          "summary": "Or free delivery with UberOne Saw a few decent deals on Coles UberEats: Item Uber Eats Lowest Indomie Mi Goreng 5pk (Original/Satay) $2.79 $3.95 Samyang Buldak 5pk (Various … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 18:07:02 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
