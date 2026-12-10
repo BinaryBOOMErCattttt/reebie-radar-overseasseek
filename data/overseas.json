@@ -1,15 +1,63 @@
 {
-  "generatedAt": "2026-12-10T07:18:19.742Z",
+  "generatedAt": "2026-12-10T09:10:20.650Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988339",
+          "url": "https://www.ozbargain.com.au/node/988339",
+          "title": "[VIC, ACT, TAS] De'Longhi Black Stilosa Manual Pump Coffee Machine, Nespresso Capsule Coffee Machine White $49 Ea @ Bunnings",
+          "summary": "Bunnings have dropped the prices of these De'Longhi coffee machines from $99 and $109 respectively to $49 each following the Black Friday sale in selected states. From my testing, this appears … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 19:20:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988335",
+          "url": "https://www.ozbargain.com.au/node/988335",
+          "title": "[WA] IKEA Lagan Oven White $69 in-Store @ IKEA, Perth",
+          "summary": "By the registers at the end of the warehouse section. ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 18:50:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988331",
+          "url": "https://www.ozbargain.com.au/node/988331",
+          "title": "[WA] Up to $10,000 Granny Flat Rental Incentive @ WA Government",
+          "summary": "WA will now pay you $10k to build a granny flat. The government paying you is the ultimate OzBargain. 😂 The deal: $10,000 for a new granny flat build, paid in three stages $5,000 for an … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 18:39:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988325",
+          "url": "https://www.ozbargain.com.au/node/988325",
+          "title": "[NSW] One Free Ride up to 20 Minutes @ Lime, Sydney",
+          "summary": "Got this from a survey. Terms: Offer is valid for 1 free ride, up to 20 minutes. Valid only on rides in Sydney. Discount is valid until January 31, 2026. Promotional value, coupon code, and other … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 17:47:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988320",
           "url": "https://www.ozbargain.com.au/node/988320",
           "title": "Kewpie Mayonnaise Original 500g $5.70 (Was $9.50, 40% off) @ Coles",
-          "summary": "Rare special of the week. Japanese style mayo, tastes amazing but dangerously addictive. Lowest price since tracking and showing as #1 in Rare specials in the app so StockUp now if this is up your … ]]>",
+          "summary": "Rare special of the week. Japanese style mayo, tastes amazing but dangerously addictive. Lowest price since tracking. Trouble accessing the Coles website or app? Check out StockUp. The full … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 17:30:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -35,18 +83,6 @@
           "title": "Free Whopper through Shake & Win @ Hungry Jack's App",
           "summary": "It appears that Hungry Jacks has recently changed up their Shake & Win rewards and pricing along with a new Free Whopper reward which appears to have replaced the older free rewards. The odds … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 15:47:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988306",
-          "url": "https://www.ozbargain.com.au/node/988306",
-          "title": "$10 off $20+ Spend at Selected Brands via PayPal (100,000 Rewards Available)",
-          "summary": "Emailed received with subject line, \"You’ve got $10 off to celebrate the festive season.\" How to get your $10 back 1. Click “Save Discount” and log in to your account. 2. Save your … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 15:10:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -186,59 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988227",
+          "url": "https://www.ozbargain.com.au/node/988227",
+          "title": "12-Month eSIM for Stand-Alone Apple Watch Use $89.99 (Was $156) @ BetterRoaming",
+          "summary": "For anyone who is after an eSIM for an Apple Watch for their kids who do not have an iPhone to pair it with (I'm using it for the Apple Watch SE3 stand-alone as my kid is too young to have a … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 00:18:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988226",
           "url": "https://www.ozbargain.com.au/node/988226",
           "title": "15% off $100 Netflix eGift Cards (Max 3 Per Customer) @ Amazon AU",
           "summary": "Amazon customers who purchase a $100 [B0GRG7HVMC] Netflix eGift Cards from Amazon.com.au (“Qualifying Items”) will receive 15% off those Qualifying Items (“Offer”). This Offer is for a … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 00:01:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988204",
-          "url": "https://www.ozbargain.com.au/node/988204",
-          "title": "3 Months Free Apple Music (Individual or Family, New Subscribers Only) @ Apple",
-          "summary": "Apple’s holiday offer is 3 months free on Individual or Family for new Apple Music subscribers. No new device purchase needed. Plan During the trial After 3 months Individual $0 … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 21:21:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988200",
-          "url": "https://www.ozbargain.com.au/node/988200",
-          "title": "Vintage Logo Embossed Tee Relaxed Fit Tee $9 (RRP $59.95) + $12.95 Delivery ($0 C&C/ $99 Order) @ Superdry",
-          "summary": "Why own a home when you could own a cheap Superdry Tee, thanks Albo 🙏 It also comes in a girlie red colour for guys with low testosterone 👍 Olive out of stock ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 20:51:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988196",
-          "url": "https://www.ozbargain.com.au/node/988196",
-          "title": "[PS5, Steam, PC] Back Then $0 (Was up to $22.95) @ PlayStation Store & Steam",
-          "summary": "Full credit to MyDealz for the heads-up. One for the story-driven game fans. Back Then is now free on PS5 and PC. It’s the full game, not a demo or a PS Plus freebie. PS5 – PlayStation Store … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 20:33:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988194",
-          "url": "https://www.ozbargain.com.au/node/988194",
-          "title": "Free Large Pepperoni Pizza for The First 100 in-Store Customers, Large Pizza $7 (12/12) @ Pizza Hut (Participating Restaurants)",
-          "summary": "This deal is back… - different stores this time again. You can add a can of drink or a GB for $2 I’m personally more of a dominos pizza type of operator though. Participating stores: NSW … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 20:20:52 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
