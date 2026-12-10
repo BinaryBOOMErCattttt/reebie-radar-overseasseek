@@ -1,15 +1,51 @@
 {
-  "generatedAt": "2026-12-10T09:10:20.650Z",
+  "generatedAt": "2026-12-10T11:10:25.852Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988360",
+          "url": "https://www.ozbargain.com.au/node/988360",
+          "title": "200x Cetirizine 10mg - Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
+          "summary": "Hi Ozbargainers, Due to overwhelming popular demand I am rebooting an older expired deal - the only difference is we are now shipping a newer batch of product with a longer expiry date (expiry end … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 20:44:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988349",
+          "url": "https://www.ozbargain.com.au/node/988349",
+          "title": "$15 off Click & Collect Orders above $150 @ The Good Guys",
+          "summary": "Just in case you are thinking to buy something @ Goodguys anyways.. For example : $283 ($298-$15 = $283) for Moto G86 128/8 Gb https://www.thegoodguys.com.au/motorola-g86-128gb-cosmic-sky… $15 is … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 20:03:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988346",
+          "url": "https://www.ozbargain.com.au/node/988346",
+          "title": "Personalised Kit Kat Box 146g $5 (C&C / in store) @ Myer",
+          "summary": "Half price personalized kitkat box Set Includes: KitKat® 4 Finger Milk, KitKat® Milkybar® 4 Finger White, KitKat® Chunky Milk, KitKat® Peppermint Candy Cane 2 Finger. Extra Info: Personalised … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 19:59:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988339",
           "url": "https://www.ozbargain.com.au/node/988339",
-          "title": "[VIC, ACT, TAS] De'Longhi Black Stilosa Manual Pump Coffee Machine, Nespresso Capsule Coffee Machine White $49 Ea @ Bunnings",
-          "summary": "Bunnings have dropped the prices of these De'Longhi coffee machines from $99 and $109 respectively to $49 each following the Black Friday sale in selected states. From my testing, this appears … ]]>",
+          "title": "[VIC, SA, TAS] De'Longhi Black Stilosa Manual Pump Coffee Machine, Nespresso Capsule Coffee Machine White $49 Ea @ Bunnings",
+          "summary": "Edit: Stock is available in SA, TAS and selected VIC, NSW stores for $49 Bunnings have dropped the prices of these De'Longhi coffee machines from $99 and $109 respectively to $49 each following … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 19:20:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -83,18 +119,6 @@
           "title": "Free Whopper through Shake & Win @ Hungry Jack's App",
           "summary": "It appears that Hungry Jacks has recently changed up their Shake & Win rewards and pricing along with a new Free Whopper reward which appears to have replaced the older free rewards. The odds … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 15:47:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988304",
-          "url": "https://www.ozbargain.com.au/node/988304",
-          "title": "Oppo Find X9 Pro 5G 512GB $1799 + Delivery ($0 C&C/In-store) @ JB Hi-Fi",
-          "summary": "Silk White Yes, I am aware that this is last year's model. Given the specs and the RAM'ageddon, it's amazing value for what it provides. 512GB Storage 16GB RAM 7500mah Silicon … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 14:58:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Motorola Moto G86 Power $297 Delivered @ Mobileciti via Amazon AU",
           "summary": "$267 if you buy it by using Amazon $10 Credit Promo if you buy $250 Gift card. See the image above for details. Just in case you are in the market for a good budget phone. With our biggest battery … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 01:43:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988227",
-          "url": "https://www.ozbargain.com.au/node/988227",
-          "title": "12-Month eSIM for Stand-Alone Apple Watch Use $89.99 (Was $156) @ BetterRoaming",
-          "summary": "For anyone who is after an eSIM for an Apple Watch for their kids who do not have an iPhone to pair it with (I'm using it for the Apple Watch SE3 stand-alone as my kid is too young to have a … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 00:18:46 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988226",
-          "url": "https://www.ozbargain.com.au/node/988226",
-          "title": "15% off $100 Netflix eGift Cards (Max 3 Per Customer) @ Amazon AU",
-          "summary": "Amazon customers who purchase a $100 [B0GRG7HVMC] Netflix eGift Cards from Amazon.com.au (“Qualifying Items”) will receive 15% off those Qualifying Items (“Offer”). This Offer is for a … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 00:01:48 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
