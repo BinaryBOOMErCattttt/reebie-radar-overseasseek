@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:10:23.513Z",
+  "generatedAt": "2026-12-10T17:10:21.767Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -23,6 +23,18 @@
           "title": "200x Cetirizine 10mg Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
           "summary": "Hi Ozbargainers, Due to overwhelming popular demand I am rebooting an older expired deal - the only difference is we are now shipping a newer batch of product with a longer expiry date (expiry end … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 20:44:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988351",
+          "url": "https://www.ozbargain.com.au/node/988351",
+          "title": "Motorola G86 Power 128GB $283 Click & Collect Only @ The Good Guys",
+          "summary": "$15 off applies automatically upon checkout - you don't need to do anything for that. Available in two colours black and cosmic sky. $274.87 after cashback @ TCB Got $8.13 cashback Tracked … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 20:18:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -222,23 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988236",
-          "url": "https://www.ozbargain.com.au/node/988236",
-          "title": "[Steam, PC, MacOS, Linux] Hollow Knight $10.97 (50% off), Hollow Knight: Silksong $22.12 (25% off) @ Steam",
-          "summary": "Look's like Team Cherry's doing a sale for Silksong's upcoming Sea of Sorrow release. ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 06:01:05 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988234",
-          "url": "https://www.ozbargain.com.au/node/988234",
-          "title": "[PC, Steam] Free - Call of Juarez: Gunslinger @ Steam",
-          "summary": "From the dust of a gold mine to the dirt of a saloon, Call of Juarez® Gunslinger is a real homage to the Wild West tales. Live the epic and violent journey of a ruthless bounty hunter on the trail … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 05:00:06 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988237",
+          "url": "https://www.ozbargain.com.au/node/988237",
+          "title": "[PC] Passage Zero & Fainted Memories: The Third Line $0 @ itch.io",
+          "summary": "One for the horror fans. Two short psychological horror games are free to keep on itch.io: Game Platform Free until (AEDT) Passage Zero (was US$6.99) Windows, Linux 23 Dec, 4 … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 06:46:31 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/sur-la-table-12-days-of-coffee-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/sur-la-table-12-days-of-coffee-sweepstakes-12-winners.html",
+          "title": "Sur La Table “12 Days of Coffee” Sweepstakes (12 Winners)",
+          "summary": "I would love to see some FreebieSharkers win premium coffee gear just in time for Christmas! GOOD LUCK! 🎉☕ The post Sur La Table “12 Days of Coffee” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 17:00:05 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-onion-soup-dip-seasoning-mix-only-0-53.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-onion-soup-dip-seasoning-mix-only-0-53.html",
+          "title": "Amazon: Amazon Grocery Onion Soup & Dip Seasoning Mix – Only $0.53",
+          "summary": "Grab this Amazon Grocery Onion Soup & Dip Seasoning Mix for as little as 46¢ shipped on Amazon right now! The post Amazon: Amazon Grocery Onion Soup & Dip Seasoning Mix – Only $0.53 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 16:41:54 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/penguin-random-house-dark-union-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/penguin-random-house-dark-union-sweepstakes.html",
+          "title": "Penguin Random House “Dark Union” Sweepstakes",
+          "summary": "Your shot at a copy of Dark Union plus an EDC sling bag and gear starts now, enter once for your chance to win! GOOD LUCK! 🎉 The post Penguin Random House “Dark Union” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 16:00:31 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/uncle-matts-12-days-of-christmas-facebook-giveaway-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/uncle-matts-12-days-of-christmas-facebook-giveaway-12-winners.html",
+          "title": "Uncle Matt’s “12 Days of Christmas” Facebook Giveaway (12 Winners)",
+          "summary": "Christmas came early with 12 daily prizes up for grabs, including a Yeti cooler, Kindle, and more. GOOD LUCK! 🎉🎁 The post Uncle Matt’s “12 Days of Christmas” Facebook Giveaway (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 15:22:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/mattel-creations-holiday-vault-sweepstakes-6-winners.html",
           "url": "https://www.freebieshark.com/2026/12/mattel-creations-holiday-vault-sweepstakes-6-winners.html",
           "title": "Mattel Creations “Holiday Vault” Sweepstakes (6 Winners)",
@@ -722,60 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/buffalo-trace-gameday-untamed-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/buffalo-trace-gameday-untamed-sweepstakes.html",
-          "title": "Buffalo Trace “Gameday Untamed” Sweepstakes",
-          "summary": "A luxury Montana adventure and a private Big Game viewing party for four could be yours, enter now! GOOD LUCK! 🎉🏔️ The post Buffalo Trace “Gameday Untamed” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 16:00:19 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-saver-saltine-crackers-only-1-51.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-saver-saltine-crackers-only-1-51.html",
-          "title": "Amazon: Amazon Saver Saltine Crackers – Only $1.51",
-          "summary": "Saltine crackers for just $1.51 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🧂 The post Amazon: Amazon Saver Saltine Crackers – Only $1.51 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 15:45:13 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/1st-phorm-12-days-of-christmas-sweepstakes-78-winners-3.html",
-          "url": "https://www.freebieshark.com/2026/12/1st-phorm-12-days-of-christmas-sweepstakes-78-winners-3.html",
-          "title": "1st Phorm “12 Days of Christmas” Sweepstakes (78 Winners)",
-          "summary": "With 78 winners across 12 days, your shot at fitness prizes from a Concept Bike to gift cards is very real this Christmas season, GOOD LUCK! 🎉 🎁 The post 1st Phorm “12 Days of Christmas” Sweepstakes (78 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 15:00:19 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-frito-lay-snack-chips-40-pack-only-10-39.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-frito-lay-snack-chips-40-pack-only-10-39.html",
-          "title": "Amazon: Frito-Lay Snack Chips 40-Pack – Only $10.39",
-          "summary": "Frito-Lay Snack Chips 40-Pack for as low as $8.79 shipped on Amazon when you stack the coupon and Subscribe & Save! 🙌 The post Amazon: Frito-Lay Snack Chips 40-Pack – Only $10.39 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 14:38:13 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+          "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+          "summary": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
+          "publishedAt": "2026-12-10 11:04:49",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$39.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
           "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
@@ -894,21 +909,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-          "title": "Strange Antiquities (Epic Games) Giveaway",
-          "summary": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-          "publishedAt": "2026-12-03 11:00:16",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$17.99",
-            "platforms": "PC, Epic Games Store"
           }
         },
         {
