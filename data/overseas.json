@@ -1,15 +1,51 @@
 {
-  "generatedAt": "2026-12-10T03:10:17.365Z",
+  "generatedAt": "2026-12-10T05:10:19.799Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988310",
+          "url": "https://www.ozbargain.com.au/node/988310",
+          "title": "Free Whopper through Shake & Win @ Hungry Jack's App",
+          "summary": "It appears that Hungry Jacks has recently changed up their Shake & Win rewards and pricing along with a new Free Whopper reward which appears to have replaced the older free rewards. The odds … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 15:47:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988304",
+          "url": "https://www.ozbargain.com.au/node/988304",
+          "title": "Oppo Find X9 Pro 5G 512GB $1799 + Delivery ($0 C&C/In-store) @ JB Hi-Fi",
+          "summary": "Silk White Yes, I am aware that this is last year's model. Given the specs and the RAM'ageddon, it's amazing value for what it provides. 512GB Storage 16GB RAM 7500mah Silicon … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 14:58:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988296",
+          "url": "https://www.ozbargain.com.au/node/988296",
+          "title": "Decent DE1Pro Espresso Machine A$5350.75 Inc Shipping & Tax (Usually A$6481.21) @ Decent Espresso",
+          "summary": "These are supposed to be the ants pants of profiling espresso machines. Been around for about 10 years. There is a lot of competition for it now. There is no extra cost - all shipping and import … ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 14:04:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988276",
           "url": "https://www.ozbargain.com.au/node/988276",
           "title": "Philips Hue Outdoor Discover Flood Light $199 (Was $399) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "Your backyard is currently lit by vibes alone. Time to fix that. 😂 Philips Hue Outdoor Discover Flood Light is $199 at JB Hi-Fi. Was $399, and the cheapest I could find anywhere else in stock is … ]]>",
+          "summary": "So bright you can light up the bloke making risotto on the park BBQ from your backyard. He has been doing it in the dark for years. 😂 Philips Hue Outdoor Discover Flood Light is $199 at JB Hi-Fi. … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 12:42:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -23,18 +59,6 @@
           "title": "$20 Eatclub Promo Code for Your First Transaction @ Telstra Plus",
           "summary": "Got this in the My Telstra app. Telstra Plus members with an active Telstra service can generate a $20 EatClub promo code to use on their first EatClub transaction. Generate the code in the My … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 12:42:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988267",
-          "url": "https://www.ozbargain.com.au/node/988267",
-          "title": "Samsung Galaxy Ring $299 + Delivery Only @ JB Hi-Fi",
-          "summary": "First post here so please be kind :) Galaxy Ring with $400 off RRP. Available colours are Titanium Black, Titanium Silver and Titanium Gold. Variety of sizes in stock. Delivery Only. The Galaxy … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:05:18 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -128,21 +152,9 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988230",
           "url": "https://www.ozbargain.com.au/node/988230",
-          "title": "Motorola Moto G86 Power $277 Delivered after discount @ Mobileciti via Amazon AU",
-          "summary": "$277 is the price after checkout. I guess it's Save more discount option which applies automatically to give you $20 Amazon off. Can go even cheaper than that with cashback or gift card … ]]>",
+          "title": "Motorola Moto G86 Power $297 Delivered @ Mobileciti via Amazon AU",
+          "summary": "$267 if you buy it by using Amazon $10 Credit Promo if you buy $250 Gift card. See the image above for details. Just in case you are in the market for a good budget phone. With our biggest battery … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 01:43:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988227",
-          "url": "https://www.ozbargain.com.au/node/988227",
-          "title": "12-Month eSIM for Stand-Alone Apple Watch Use $89.99 (Was $156) @ BetterRoaming",
-          "summary": "For anyone who is after an eSIM for an Apple Watch for their kids who do not have an iPhone to pair it with (I'm using it for the Apple Watch SE3 stand-alone as my kid is too young to have a … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 00:18:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Indomie Mi Goreng 5pk $2.79, Red Island Olive Oil 3L $39.60, Sirena Tuna Lite 425g $5.10 + Delivery + Fees @ Coles UberEats",
           "summary": "Or free delivery with UberOne Saw a few decent deals on Coles UberEats: Item Uber Eats Lowest Indomie Mi Goreng 5pk (Original/Satay) $2.79 $3.95 Samyang Buldak 5pk (Various … ]]>",
           "publishedAt": "Wed, 09 Dec 2026 18:07:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988143",
-          "url": "https://www.ozbargain.com.au/node/988143",
-          "title": "10% off TCN Deluxe, TCN Active, Uber, Google Play, Event Cinemas & DoorDash Gift Cards (EDR Required, In-Store) @ Woolworths",
-          "summary": "Full credit to GCDB Next week's Woolworths gift card deal! Scan your Everyday Rewards card at the checkout for 10% off upfront from 16–22 December. A $100 card comes down to $90. All … ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 17:00:05 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
