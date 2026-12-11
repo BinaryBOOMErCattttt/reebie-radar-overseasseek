@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-11T07:10:21.868Z",
+  "generatedAt": "2026-12-11T09:10:20.373Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988503",
+          "url": "https://www.ozbargain.com.au/node/988503",
+          "title": "Buy One Get One Free Burrito at Taco Bell (Thursday to Sunday Only) @ DoorDash",
+          "summary": "Buy one select burrito, get the second one for free. Max 3 redemptions per customer, max 1 redemption per order. Burritos: Crispy chicken burrito Chipotle crunch burrito Boss burrito Shredded beef … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 17:45:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988502",
           "url": "https://www.ozbargain.com.au/node/988502",
@@ -35,18 +47,6 @@
           "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
           "summary": "looks like this bike is on clearance. previous price was $129 last black friday sale. ]]>",
           "publishedAt": "Fri, 11 Dec 2026 16:32:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988465",
-          "url": "https://www.ozbargain.com.au/node/988465",
-          "title": "Zyron PowaSnap MagSafe Power Bank 10000mAh with Built-In USB-C Cable $35 + $5.99 Delivery @ Zyron Tech",
-          "summary": "On the website RRP is $69.99 but discount code brings it down to $35. The Zyron PowaSnap 10000mAh MagSafe Power Bank combines magnetic wireless convenience with a built-in USB-C cable so you never … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 13:20:18 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -107,6 +107,18 @@
           "title": "[Switch] BioShock: Legacy Collection $8.24 @ Nintendo Store",
           "summary": "Includes: BioShock Remastered BioShock 2 Remastered BioShock Infinite: The Complete Edition, including all single-player add-on content. ]]>",
           "publishedAt": "Fri, 11 Dec 2026 09:01:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988420",
+          "url": "https://www.ozbargain.com.au/node/988420",
+          "title": "[XSX, XB1, PC] BioShock: Legacy Collection $8.24 @ Xbox",
+          "summary": "2K Games shadow-dropped the BioShock: Legacy Collection across Xbox and other platforms Also on game pass. What’s Included & New • Games & DLC: All three single-player campaigns and … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 08:59:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Starlink Mini $177 via Price Check (Click and Collect Only) @ The Good Guys",
           "summary": "$192 using price beat button, then further reduced by $15 at the check out for click and collect orders. Final price $177. No subscription required, can buy now and store until needed. Not quite as … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 23:43:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988360",
-          "url": "https://www.ozbargain.com.au/node/988360",
-          "title": "200x Cetirizine 10mg Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
-          "summary": "Hi Ozbargainers, Due to overwhelming popular demand I am rebooting an older expired deal - the only difference is we are now shipping a newer batch of product with a longer expiry date (expiry end … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 20:44:36 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
