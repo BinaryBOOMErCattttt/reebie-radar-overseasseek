@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-11T11:10:20.395Z",
+  "generatedAt": "2026-12-11T13:10:21.457Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988542",
+          "url": "https://www.ozbargain.com.au/node/988542",
+          "title": "Nature's Own Magnesium Glycinate 1150mg 300 Tablets $29.99 + Delivery ($0 C&C/In-Store) @ Chemist Warehouse",
+          "summary": "It improves sleep quality and helps relieve mild muscle spasms *when dietary intake of magnesium is inadequate. ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 22:33:45 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988522",
           "url": "https://www.ozbargain.com.au/node/988522",
@@ -126,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988420",
-          "url": "https://www.ozbargain.com.au/node/988420",
-          "title": "[XSX, XB1, PC] BioShock: Legacy Collection $8.24 @ Xbox",
-          "summary": "2K Games shadow-dropped the BioShock: Legacy Collection across Xbox and other platforms Also on game pass. What’s Included & New • Games & DLC: All three single-player campaigns and … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 08:59:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/988417",
           "url": "https://www.ozbargain.com.au/node/988417",
           "title": "Ozito PXC 18V 15L Wet & Dry Vacuum Kit $49 + Delivery ($0 C&C/In-Store) @ Bunnings",
@@ -250,6 +250,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
+          "url": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
+          "title": "“We Cannot Slow Down”: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future",
+          "summary": "We were lucky to grab a few minutes with Matt Russell, CEO of CloudLinux. You might recall our interview with Igor Seletskiy a few years ago. Now we have an update on where this important company thinks the hosting market is at, where it's going, and how they are evolving. This is a fireside chat with a huge player in the hosting world. Enjoy! The post “We Cannot Slow Down”: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future appeared first on LowEndBox . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 12:00:57 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
           "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
@@ -472,18 +484,6 @@
           "title": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow!",
           "summary": "$20/year for a VPS is a great price for a VPS anywhere, but when it's in a hard-to-find geography like Japan or Hong Kong...wow! Black Friday magic! This offer comes courtesy of Starry Network (aka StarryDNS). The post [BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow! appeared first on LowEndBox . ]]>",
           "publishedAt": "Sun, 29 Nov 2026 17:00:21 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-rackgenius-deal-3-of-3-get-a-2gb-vps-with-dedicated-cores-in-michigan/",
-          "url": "https://lowendbox.com/blog/black-friday-rackgenius-deal-3-of-3-get-a-2gb-vps-with-dedicated-cores-in-michigan/",
-          "title": "[BLACK FRIDAY] RackGenius Deal 3 of 3: Get a 2GB VPS with Dedicated Cores in Michigan!",
-          "summary": "Do you need some serious horsepower? How about a dedicated core of Ryzen with 2GB RAM VPS for only $5.63/month in Michigan. The post [BLACK FRIDAY] RackGenius Deal 3 of 3: Get a 2GB VPS with Dedicated Cores in Michigan! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sun, 29 Nov 2026 16:00:57 +0000",
           "kindHint": "deal",
           "categoryHint": "vps",
           "raw": {
