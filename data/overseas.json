@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-11T17:30:42.108Z",
+  "generatedAt": "2026-12-11T19:10:18.222Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/108609",
+          "url": "https://www.ozbargain.com.au/node/108609",
+          "title": "Free $5 Voucher for Signing-up to Cheesecake Shop",
+          "summary": "I love their Cakes. Do you..? Yummy…….. Find a shop T&C's (2026): *Welcome offer: Enjoy $5 off your first online order at cheesecake.com.au. Available to new subscribers … ]]>",
+          "publishedAt": "Sat, 29 Jun 2013 03:41:54 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988564",
           "url": "https://www.ozbargain.com.au/node/988564",
@@ -66,6 +78,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988501",
+          "url": "https://www.ozbargain.com.au/node/988501",
+          "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
+          "summary": "Because ‘tis the season to be spending, we wanted to give your wallet a little relief and keep your caffeinated spirits high! All thanks to our partners at Mastercard. As if you didn’t love … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 17:30:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988499",
           "url": "https://www.ozbargain.com.au/node/988499",
           "title": "[VIC] Free Pidapipo Gelato from 3-7pm Sat. (12/12), 1-5pm Sun. (13/12), 4-9pm (18/12), 3-4pm (19/12) @ TAC Pop-up (Melbourne)",
@@ -107,6 +131,30 @@
           "title": "[NSW] 100 Free Cups of Froyo Daily from 12pm Saturday & Sunday (12-13/12) @ Yogurberry (Ashfield Mall, Freq. Froyo Members)",
           "summary": "Join us for our Grand Opening on the 12th & 13th December from 12pm. What's on? • First 100 customers each day get a FREE cup (Frequent Froyo members only) • Claw Machine … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 13:17:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988446",
+          "url": "https://www.ozbargain.com.au/node/988446",
+          "title": "ASICS GEL-Nimbus 28 Men's & Women's Running Shoes (All Widths) $155 Delivered (RRP $280) @ Runners Shop",
+          "summary": "ASICS Gel Nimbus 28 – Road Running & Walking Shoe Designed for runners and walkers , the ASICS Gel Nimbus 28 continues as one of ASICS’ most trusted cushioned shoes. Built for road running … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 11:33:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988437",
+          "url": "https://www.ozbargain.com.au/node/988437",
+          "title": "[RACV] 15% off Gift Cards (Limit 1 Per Member, 2000 Redemptions Per Card Brand) @ RACV (Membership Required)",
+          "summary": "Appears targeted. I have a home and contents policy, nothing else. Received this promo via email. Bought a Coles gift card as I didn't really need any others but plenty of brands available like … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 10:13:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "[PC, Steam] BioShock: Legacy Collection $7.51 @ Steam",
           "summary": "All three games in the Bioshock series are now updated to the Legacy Edition which include: • Lore-expanding Newspaper and Journal collectibles • New Achievements • Support for 60 FPS at up to … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 08:43:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988412",
-          "url": "https://www.ozbargain.com.au/node/988412",
-          "title": "AmEx Statement Credit: Spend $100 or More at Selected Independent Liquor Stores, Get $30 Back (up to 2 Times) @ American Express",
-          "summary": "Repeat of previous deals. Appears the list of participating locations is very limited now. Offer is limited to a maximum of AU$60 credit per Card and AU$30 credit per eligible spend of … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 07:29:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988411",
-          "url": "https://www.ozbargain.com.au/node/988411",
-          "title": "Jason Bourne 5 Movie Ultimate Collection $9.99 @ AppleTV",
-          "summary": "Great price for 5 movies; $2 a pop. I paid $19.99 last week thinking that was a bargain. Queue the “but you don’t really own it” comments. You do you, internet peeps. ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 07:26:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988410",
-          "url": "https://www.ozbargain.com.au/node/988410",
-          "title": "[PC, Steam] ASTRONEER $4.39 @ Steam",
-          "summary": "ATL. Previously it was $9.22 Dev or publisher seems to have done a similar sale for the PC version. Guess my complaining on the switch 2 edition being vastly cheaper than PC is no longer valid. … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 07:24:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988409",
-          "url": "https://www.ozbargain.com.au/node/988409",
-          "title": "$10 Store Credit for Club Member (Activation Required) @ Supercheap Auto",
-          "summary": "Check your account on line, log in and it should come up in my offers. $10 Store credit As @argret mentioned, try this below. https://www.supercheapauto.com.au/account/loyalty-credit Scroll down … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 06:58:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/gobowling-free-bowling-for-a-year-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/gobowling-free-bowling-for-a-year-sweepstakes.html",
+          "title": "GoBowling “Free Bowling for a Year” Sweepstakes",
+          "summary": "Imagine winning $1,300 cash for a whole year of free bowling, enter daily for your shot! GOOD LUCK! 🎉 The post GoBowling “Free Bowling for a Year” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:00:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-scotch-clip-twist-tape-dispenser-only-4-47.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-scotch-clip-twist-tape-dispenser-only-4-47.html",
+          "title": "Amazon: Scotch Clip & Twist Tape Dispenser – Only $4.47",
+          "summary": "Snag the Scotch Clip & Twist Tape Dispenser on Amazon for just $4.47 shipped, perfect for wrapping gifts or staying organized at your desk! 🎁 The post Amazon: Scotch Clip & Twist Tape Dispenser – Only $4.47 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 18:51:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/free-snoopy-beanie-from-burger-king-december-14.html",
+          "url": "https://www.freebieshark.com/2026/12/free-snoopy-beanie-from-burger-king-december-14.html",
+          "title": "FREE Snoopy Beanie from Burger King (December 14)",
+          "summary": "🧢 Burger King is giving away free Snoopy Beanies to the first 100,000 people who upload a December BK receipt or a photo in a BK Crown, starting December 14 at 3 PM Eastern. The post FREE Snoopy Beanie from Burger King (December 14) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 18:43:18 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/disney-perks-ice-age-sweepstakes-2-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/disney-perks-ice-age-sweepstakes-2-winners.html",
+          "title": "Disney+ Perks “Ice Age” Sweepstakes (2 Winners)",
+          "summary": "With 2 winners scoring a premiere trip to LA or NYC, your shot at this Ice Age experience is very real, enter daily! GOOD LUCK! 🎉🎬 The post Disney+ Perks “Ice Age” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 18:00:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/pandora-jewelry-harry-potter-sweepstakes-2-winners.html",
           "url": "https://www.freebieshark.com/2026/12/pandora-jewelry-harry-potter-sweepstakes-2-winners.html",
           "title": "Pandora Jewelry “Harry Potter” Sweepstakes (2 Winners)",
@@ -717,54 +765,6 @@
           "title": "Amazon: Orgain Organic Vanilla Protein Powder – Only $13.98",
           "summary": "Orgain Organic Vanilla Protein Powder is down to just $13.98 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 💪 The post Amazon: Orgain Organic Vanilla Protein Powder – Only $13.98 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 10 Dec 2026 18:41:54 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/196-vodka-seltzer-hatelist-sweepstakes-61-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/196-vodka-seltzer-hatelist-sweepstakes-61-winners.html",
-          "title": "-196 Vodka Seltzer “Hatelist” Sweepstakes (61 Winners)",
-          "summary": "With 61 winners, the odds are on your side for a chance at a 7-night trip for two to Japan this holiday season. GOOD LUCK! 🎉✈️ The post -196 Vodka Seltzer “Hatelist” Sweepstakes (61 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 18:00:02 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-jimmybar-creatine-protein-bar-4-pack.html",
-          "url": "https://www.freebieshark.com/2026/12/free-jimmybar-creatine-protein-bar-4-pack.html",
-          "title": "FREE Jimmybar Creatine + Protein Bar 4-Pack",
-          "summary": "🎉 Jimmybar is giving away FREE 4-packs of their Creatine + Protein Bars by mail, first-time tasters only while supplies last! The post FREE Jimmybar Creatine + Protein Bar 4-Pack appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 17:10:24 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/sur-la-table-12-days-of-coffee-sweepstakes-12-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/sur-la-table-12-days-of-coffee-sweepstakes-12-winners.html",
-          "title": "Sur La Table “12 Days of Coffee” Sweepstakes (12 Winners)",
-          "summary": "I would love to see some FreebieSharkers win premium coffee gear just in time for Christmas! GOOD LUCK! 🎉☕ The post Sur La Table “12 Days of Coffee” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 17:00:05 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-onion-soup-dip-seasoning-mix-only-0-53.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-onion-soup-dip-seasoning-mix-only-0-53.html",
-          "title": "Amazon: Amazon Grocery Onion Soup & Dip Seasoning Mix – Only $0.53",
-          "summary": "Grab this Amazon Grocery Onion Soup & Dip Seasoning Mix for as little as 46¢ shipped on Amazon right now! The post Amazon: Amazon Grocery Onion Soup & Dip Seasoning Mix – Only $0.53 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 16:41:54 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
