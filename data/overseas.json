@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-11T05:10:19.592Z",
+  "generatedAt": "2026-12-11T07:10:21.868Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988502",
+          "url": "https://www.ozbargain.com.au/node/988502",
+          "title": "7-Eleven - 12 Days of Deals",
+          "summary": "Sharing an up-coming Christmas promotion by 7-Eleven starting this Sunday 13th Dec 2026. 13th Dec - $2 Gatorade 600ml varieties 14th Dec - $2 Super Slurpee 15th Dec - $3.50 Drumstick Slurpee … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 17:34:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988499",
+          "url": "https://www.ozbargain.com.au/node/988499",
+          "title": "[VIC] Free Pidapipo Gelato from 3-7pm Sat. (12/12), 1-5pm Sun. (13/12), 4-9pm (18/12), 3-4pm (19/12) @ TAC Pop-up (Melbourne)",
+          "summary": "The TAC is bringing an interactive activation to life at City Square, encouraging Victorians to think about the small choices they can make to help keep everyone safe on the road this festive … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 16:50:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988494",
+          "url": "https://www.ozbargain.com.au/node/988494",
+          "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
+          "summary": "looks like this bike is on clearance. previous price was $129 last black friday sale. ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 16:32:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988465",
           "url": "https://www.ozbargain.com.au/node/988465",
@@ -126,11 +162,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988410",
+          "url": "https://www.ozbargain.com.au/node/988410",
+          "title": "[PC, Steam] ASTRONEER $4.39 @ Steam",
+          "summary": "ATL. Previously it was $9.22 Dev or publisher seems to have done a similar sale for the PC version. Guess my complaining on the switch 2 edition being vastly cheaper than PC is no longer valid. … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 07:24:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988409",
           "url": "https://www.ozbargain.com.au/node/988409",
           "title": "$10 Store Credit, Requires Activation @ Supercheap Auto",
-          "summary": "Check your account on line, log in and it should come up in my offers. $10 Store credit Starts at 12.01am AEST on 11.12.2026 and ends at 11.59pm AEST on 20.12.2026 unless otherwise stated or ended … ]]>",
+          "summary": "Check your account on line, log in and it should come up in my offers. $10 Store credit As @argret mentioned, try this below. https://www.supercheapauto.com.au/account/loyalty-credit Scroll down … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 06:58:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988406",
+          "url": "https://www.ozbargain.com.au/node/988406",
+          "title": "Clinique Dramatically Different Moisturizing Lotion+ or Gel 125ml 2 for $66 Delivered @ Clinique",
+          "summary": "Buy one superstar, Get one FREE!* Purchase our best-selling Dramatically Different Moisturizing Lotion+ or Gel 125ml and get the same formula free! Valued at $130. Yours for only $65. ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 05:37:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -179,66 +239,6 @@
           "title": "200x Cetirizine 10mg Hayfever Relief Medication $14.99 Delivered @ PharmacySavings",
           "summary": "Hi Ozbargainers, Due to overwhelming popular demand I am rebooting an older expired deal - the only difference is we are now shipping a newer batch of product with a longer expiry date (expiry end … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 20:44:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988349",
-          "url": "https://www.ozbargain.com.au/node/988349",
-          "title": "$15 off Click & Collect Orders above $150 @ The Good Guys",
-          "summary": "Just in case you are thinking to buy something @ Goodguys anyways.. For example : $283 ($298-$15 = $283) for Moto G86 128/8 Gb https://www.thegoodguys.com.au/motorola-g86-128gb-cosmic-sky… $15 is … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 20:03:38 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988346",
-          "url": "https://www.ozbargain.com.au/node/988346",
-          "title": "Personalised Kit Kat Box 146g $5 (C&C / in store) @ Myer",
-          "summary": "Half price personalized kitkat box Set Includes: KitKat® 4 Finger Milk, KitKat® Milkybar® 4 Finger White, KitKat® Chunky Milk, KitKat® Peppermint Candy Cane 2 Finger. Extra Info: Personalised … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 19:59:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988339",
-          "url": "https://www.ozbargain.com.au/node/988339",
-          "title": "De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine $49 + Delivery (C&C/In-Store) @ Bunnings (Select Stores)",
-          "summary": "Edit: Stock is available in SA, TAS and selected VIC, NSW and ACT stores for $49 Bunnings have dropped the prices of these De'Longhi coffee machines from $99 and $109 respectively to $49 each … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 19:20:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988335",
-          "url": "https://www.ozbargain.com.au/node/988335",
-          "title": "[WA] IKEA Lagan Oven White $69 in-Store @ IKEA (Perth)",
-          "summary": "By the registers at the end of the warehouse section. ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 18:50:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988331",
-          "url": "https://www.ozbargain.com.au/node/988331",
-          "title": "[WA] Up to $10,000 Granny Flat Rental Incentive @ WA Government",
-          "summary": "WA will now pay you $10k to build a granny flat. The government paying you is the ultimate OzBargain. 😂 The deal: $10,000 for a new granny flat build, paid in three stages $5,000 for an … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 18:39:43 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
