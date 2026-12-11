@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-10T23:10:18.793Z",
+  "generatedAt": "2026-12-11T00:59:32.598Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988434",
+          "url": "https://www.ozbargain.com.au/node/988434",
+          "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349, X2D $1168.20, H2D $2113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+          "summary": "If you missed out on the Good Guys deal, this is slightly more for those with an RAC membership. Can't wait until we have some stores listing P3C & H3C! 3D Printers Model Original … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 10:05:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988424",
+          "url": "https://www.ozbargain.com.au/node/988424",
+          "title": "Philips Hue LightStrip Plus Dimmable LED Smart Light 1M Extension $20 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "60% off RRP. Showing as the cheapest price on Alexa Price History in the past year. Thanks to Bargain Radar where I spotted it, it was $19 26/11/25 according to BR, but not posted. It must have … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 09:22:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988422",
           "url": "https://www.ozbargain.com.au/node/988422",
-          "title": "12 Days of Deals Day 10: MX Keys S Combo $189.98 (Was $249.99), Up to 44% Off @ Costco (Memb Req)",
+          "title": "12 Days of Deals Day 10: Logitech MX Keys S Keyboard & Mouse $189.98 (Was $249.99) Delivered @ Costco (Membership Required)",
           "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 10, with savings of up to 44% or $600. The Logitech MX Keys S Combo includes: MX Keys S Wireless Keyboard MX Master 3S Wireless … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 09:07:04 +1100",
           "kindHint": "deal",
@@ -20,7 +44,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988421",
           "url": "https://www.ozbargain.com.au/node/988421",
-          "title": "[Switch] BioShock: The Collection $8.24 @ Nintendo Store",
+          "title": "[Switch] BioShock: Legacy Collection $8.24 @ Nintendo Store",
           "summary": "Includes: BioShock Remastered BioShock 2 Remastered BioShock Infinite: The Complete Edition, including all single-player add-on content. ]]>",
           "publishedAt": "Fri, 11 Dec 2026 09:01:36 +1100",
           "kindHint": "deal",
@@ -104,7 +128,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988393",
           "url": "https://www.ozbargain.com.au/node/988393",
-          "title": "Starlink Mini $177 (C&C) via Price Check @ The Good Guys",
+          "title": "Starlink Mini $177 via Price Check (Click and Collect Only) @ The Good Guys",
           "summary": "$192 using price beat button, then further reduced by $15 at the check out for click and collect orders. Final price $177. No subscription required, can buy now and store until needed. Not quite as … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 23:43:25 +1100",
           "kindHint": "deal",
@@ -152,7 +176,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988339",
           "url": "https://www.ozbargain.com.au/node/988339",
-          "title": "[VIC,SA,TAS] De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine $49 + Del (C&C/In-Sto) @ Bunnings (Select Stores)",
+          "title": "[VIC, SA, TAS, NSW] De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine $49 + Delivery (C&C/In-Store) @ Bunnings",
           "summary": "Edit: Stock is available in SA, TAS and selected VIC, NSW stores for $49 Bunnings have dropped the prices of these De'Longhi coffee machines from $99 and $109 respectively to $49 each following … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 19:20:28 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "Free Whopper through Shake & Win @ Hungry Jack's App",
           "summary": "It appears that Hungry Jacks has recently changed up their Shake & Win rewards and pricing along with a new Free Whopper reward which appears to have replaced the older free rewards. The odds … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 15:47:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988296",
-          "url": "https://www.ozbargain.com.au/node/988296",
-          "title": "Decent DE1Pro Espresso Machine A$5350.75 Inc Shipping & Tax (Usually A$6481.21) @ Decent Espresso",
-          "summary": "These are supposed to be the ants pants of profiling espresso machines. Been around for about 10 years. There is a lot of competition for it now. There is no extra cost - all shipping and import … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 14:04:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988275",
-          "url": "https://www.ozbargain.com.au/node/988275",
-          "title": "$20 Eatclub Promo Code for Your First Transaction @ Telstra Plus",
-          "summary": "Got this in the My Telstra app. Telstra Plus members with an active Telstra service can generate a $20 EatClub promo code to use on their first EatClub transaction. Generate the code in the My … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:42:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/chatterbuy-possible-free-ocean-spray-craisins.html",
+          "url": "https://www.freebieshark.com/2026/12/chatterbuy-possible-free-ocean-spray-craisins.html",
+          "title": "Chatterbuy: Possible FREE Ocean Spray Craisins",
+          "summary": "🍒 Ripple Street is giving away gift cards to 70 members to snag a free bag of Ocean Spray Craisins 50% Less Sugar Dried Cranberries at participating Kroger family stores! The post Chatterbuy: Possible FREE Ocean Spray Craisins appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:22 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/sweetwater-signed-epiphone-slash-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/sweetwater-signed-epiphone-slash-sweepstakes.html",
+          "title": "Sweetwater “Signed Epiphone Slash” Sweepstakes",
+          "summary": "One lucky winner will score a signed Epiphone Slash Les Paul Standard Guitar in November Burst. GOOD LUCK! 🎉🎸 The post Sweetwater “Signed Epiphone Slash” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 23:50:18 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/better-for-you-baking-bundle-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/better-for-you-baking-bundle-sweepstakes.html",
+          "title": "Better-for-You Baking Bundle Sweepstakes",
+          "summary": "One lucky winner scores a $600+ holiday baking bundle with HexClad bakeware and better-for-you pantry staples. GOOD LUCK! 🎉🎂 The post Better-for-You Baking Bundle Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 23:20:03 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/space-dust-ipa-soundtrack-sweepstakes-4-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/space-dust-ipa-soundtrack-sweepstakes-4-winners.html",
+          "title": "Space Dust IPA “Soundtrack” Sweepstakes (4 Winners)",
+          "summary": "4 winners will each score a $500 Live Nation Concert Cash Code, a sound system, and IPA merch before the new year. GOOD LUCK! 🎉🎵 The post Space Dust IPA “Soundtrack” Sweepstakes (4 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 23:00:55 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/free-personalized-christmas-card-new-accounts.html",
           "url": "https://www.freebieshark.com/2026/12/free-personalized-christmas-card-new-accounts.html",
           "title": "FREE Personalized Christmas Card (New Accounts)",
@@ -722,60 +770,42 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/schick-jonas-brothers-concert-tickets-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/schick-jonas-brothers-concert-tickets-instagram-giveaway.html",
-          "title": "Schick “Jonas Brothers Concert Tickets” Instagram Giveaway",
-          "summary": "Imagine winning Jonas Brothers concert tickets plus a $200 Visa gift card and Schick Hydro razors, enter on Instagram now! GOOD LUCK! 🎉🎤 The post Schick “Jonas Brothers Concert Tickets” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:24:06 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/pebbles-holiday-naughty-or-nice-list-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/pebbles-holiday-naughty-or-nice-list-instagram-giveaway.html",
-          "title": "PEBBLES “Holiday Naughty or Nice List” Instagram Giveaway",
-          "summary": "A festive PEBBLES Holiday Kit worth $1,000 could be yours this Christmas season, enter for your chance to win! GOOD LUCK! 🎉🎁 The post PEBBLES “Holiday Naughty or Nice List” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 02:23:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/visit-antigua-and-barbuda-love-link-caribbean-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/visit-antigua-and-barbuda-love-link-caribbean-sweepstakes.html",
-          "title": "Visit Antigua and Barbuda Sweepstakes",
-          "summary": "Win a 3-night Caribbean trip for two to Antigua and Barbuda this holiday season! GOOD LUCK! 🎉✨ The post Visit Antigua and Barbuda Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 00:00:06 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bud-light-playoff-payoff-sweepstakes-103-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/bud-light-playoff-payoff-sweepstakes-103-winners.html",
-          "title": "Bud Light “Playoff Payoff” Sweepstakes (103 Winners)",
-          "summary": "Your shot at Super Bowl LXI tickets starts now, with 103 winners scoring prizes including a $10,000 game-day experience! GOOD LUCK! 🎉🏈 The post Bud Light “Playoff Payoff” Sweepstakes (103 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 09 Dec 2026 23:00:23 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
+          "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
+          "summary": "Score Dying Light: The Beast - Action Hero Essentials (DLC) for free via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
+          "publishedAt": "2026-12-10 19:35:46",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1b4562127e4.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$9.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
+          "title": "Dying Light - Hellraid (Epic Games) Giveaway",
+          "summary": "Claim your free Dying Light - Hellraid (DLC) via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
+          "publishedAt": "2026-12-10 19:30:20",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1b441ce355a.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$9.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
@@ -1344,36 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "url": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
-          "title": "Idle Champions Lae'zel Key Giveaway",
-          "summary": "Claim your free Idle Champions Lae'zel Key and unlock the Champion Lae'zel and Three Gold Lae'zel Chests. Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
-          "publishedAt": "2026-04-16 12:32:43",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e10f2ba97f6.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/deadswitch-combat-soldier-bundle-steam-giveaway",
-          "url": "https://www.gamerpower.com/open/deadswitch-combat-soldier-bundle-steam-giveaway",
-          "title": "Deadswitch Combat: Soldier Bundle (Steam) Giveaway",
-          "summary": "Claim your free Deadswitch Combat: Soldier Bundle Steam DLC key and unlock all 300+ soldier items! Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
-          "publishedAt": "2026-04-06 20:16:09",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69d44cc9b09a2.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$9.99",
-            "platforms": "PC, Steam"
           }
         }
       ]
