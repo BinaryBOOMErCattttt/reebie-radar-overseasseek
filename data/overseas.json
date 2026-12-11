@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-11T09:10:20.373Z",
+  "generatedAt": "2026-12-11T11:10:20.395Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988522",
+          "url": "https://www.ozbargain.com.au/node/988522",
+          "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
+          "summary": "Hackers have given us a little discount. These normally go for $69 at Bunnings and $100+ elsewhere. ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 20:25:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988503",
           "url": "https://www.ozbargain.com.au/node/988503",
@@ -68,7 +80,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988434",
           "url": "https://www.ozbargain.com.au/node/988434",
-          "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349, X2D $1168.20, H2D $2113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+          "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
           "summary": "If you missed out on the Good Guys deal, this is slightly more for those with an RAC membership. Can't wait until we have some stores listing P3C & H3C! 3D Printers Model Original … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 10:05:53 +1100",
           "kindHint": "deal",
@@ -227,18 +239,6 @@
           "title": "[PC, Epic] Free - Skull and Bones Deluxe Edition | [Android] Horn @ Epic Games",
           "summary": "Next PC/mobile freebie from Epic games. Available to claim at 2am AEST. PC - Skull and Bones Deluxe Edition Mobile - Horn Skull and Bones Deluxe Edition - … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 02:07:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988393",
-          "url": "https://www.ozbargain.com.au/node/988393",
-          "title": "Starlink Mini $177 via Price Check (Click and Collect Only) @ The Good Guys",
-          "summary": "$192 using price beat button, then further reduced by $15 at the check out for click and collect orders. Final price $177. No subscription required, can buy now and store until needed. Not quite as … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 23:43:25 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
