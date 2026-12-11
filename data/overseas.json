@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:10:21.457Z",
+  "generatedAt": "2026-12-11T15:10:28.453Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -138,6 +138,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988420",
+          "url": "https://www.ozbargain.com.au/node/988420",
+          "title": "[XSX, XB1, PC] BioShock: Legacy Collection $8.24 @ Xbox",
+          "summary": "2K Games shadow-dropped the BioShock: Legacy Collection across Xbox and other platforms Also on game pass. What’s Included & New • Games & DLC: All three single-player campaigns and … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 08:59:08 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988417",
           "url": "https://www.ozbargain.com.au/node/988417",
           "title": "Ozito PXC 18V 15L Wet & Dry Vacuum Kit $49 + Delivery ($0 C&C/In-Store) @ Bunnings",
@@ -200,7 +212,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988409",
           "url": "https://www.ozbargain.com.au/node/988409",
-          "title": "$10 Store Credit, Requires Activation @ Supercheap Auto",
+          "title": "$10 Store Credit for Club Member (Activation Required) @ Supercheap Auto",
           "summary": "Check your account on line, log in and it should come up in my offers. $10 Store credit As @argret mentioned, try this below. https://www.supercheapauto.com.au/account/loyalty-credit Scroll down … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 06:58:56 +1100",
           "kindHint": "deal",
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Spyro Reignited Trilogy $6.39 @ Steam",
           "summary": "Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 05:10:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988402",
-          "url": "https://www.ozbargain.com.au/node/988402",
-          "title": "[PC, Epic] Free - Skull and Bones Deluxe Edition | [Android] Horn @ Epic Games",
-          "summary": "Next PC/mobile freebie from Epic games. Available to claim at 2am AEST. PC - Skull and Bones Deluxe Edition Mobile - Horn Skull and Bones Deluxe Edition - … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 02:07:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/wild-about-sprouts-wild-about-paradise-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/wild-about-sprouts-wild-about-paradise-sweepstakes.html",
+          "title": "Wild About Sprouts “Wild About Paradise” Sweepstakes",
+          "summary": "Your shot at a Hawaiian getaway for two starts now, enter the Wild About Paradise Sweepstakes today! GOOD LUCK! 🎉✨ The post Wild About Sprouts “Wild About Paradise” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 15:00:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/mobil-1-metal-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/mobil-1-metal-sweepstakes-10-winners.html",
+          "title": "Mobil 1 “Metal” Sweepstakes (10 Winners)",
+          "summary": "10 winners will each score a Gold Mobil 1 Hot Wheels collectible and exclusive Dirty Donny black light art prints! GOOD LUCK! 🎉🏎️ The post Mobil 1 “Metal” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 14:00:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/thrilljoy-post-malone-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/thrilljoy-post-malone-sweepstakes.html",
+          "title": "Thrilljoy “Post Malone” Sweepstakes",
+          "summary": "Win a Post Malone meet-and-greet, concert tickets, merch, and a $1,000 Expedia gift card for your chance at the ultimate fan experience! GOOD LUCK! 🎉🎤 The post Thrilljoy “Post Malone” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 13:00:55 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/chatterbuy-possible-free-ocean-spray-craisins.html",
           "url": "https://www.freebieshark.com/2026/12/chatterbuy-possible-free-ocean-spray-craisins.html",
           "title": "Chatterbuy: Possible FREE Ocean Spray Craisins",
@@ -729,42 +765,6 @@
           "title": "Amazon: Amazon Saver Traditional Pizza Sauce – Only $0.88",
           "summary": "Stock up! Amazon Saver Traditional Pizza Sauce is as low as 88¢ shipped after a digital coupon and Subscribe & Save. 🍕 The post Amazon: Amazon Saver Traditional Pizza Sauce – Only $0.88 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 10 Dec 2026 14:41:54 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bravo-universal-studios-hollywood-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/bravo-universal-studios-hollywood-sweepstakes.html",
-          "title": "Bravo “Universal Studios Hollywood” Sweepstakes",
-          "summary": "Imagine winning a 2-night trip for four to Universal Studios Hollywood! GOOD LUCK! 🎉🎢 The post Bravo “Universal Studios Hollywood” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 14:00:12 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/nbc-nbc100-swag-bag-sweepstakes-100-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/nbc-nbc100-swag-bag-sweepstakes-100-winners.html",
-          "title": "NBC “NBC100 Swag Bag” Sweepstakes (100 Winners)",
-          "summary": "Up for grabs: 100 NBC100 swag bags stuffed with branded goodies, so enter for your shot at one! GOOD LUCK! 🎉🎁 The post NBC “NBC100 Swag Bag” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 13:00:48 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-olly-body-wash-revive-only-3-29.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-olly-body-wash-revive-only-3-29.html",
-          "title": "Amazon: OLLY Body Wash Revive – Only $3.29",
-          "summary": "OLLY Body Wash Revive is down to as low as $2.99 shipped on Amazon after stacking a digital coupon with Subscribe & Save! 🧴 The post Amazon: OLLY Body Wash Revive – Only $3.29 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:41:54 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
