@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-11T03:10:24.587Z",
+  "generatedAt": "2026-12-11T05:10:19.592Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988465",
+          "url": "https://www.ozbargain.com.au/node/988465",
+          "title": "Zyron PowaSnap MagSafe Power Bank 10000mAh with Built-In USB-C Cable $35 + $5.99 Delivery @ Zyron Tech",
+          "summary": "On the website RRP is $69.99 but discount code brings it down to $35. The Zyron PowaSnap 10000mAh MagSafe Power Bank combines magnetic wireless convenience with a built-in USB-C cable so you never … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 13:20:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988464",
+          "url": "https://www.ozbargain.com.au/node/988464",
+          "title": "[NSW] 100 Free Cups of Froyo Daily from 12pm Saturday & Sunday (12-13/12) @ Yogurberry (Ashfield Mall, Freq. Froyo Members)",
+          "summary": "Join us for our Grand Opening on the 12th & 13th December from 12pm. What's on? • First 100 customers each day get a FREE cup (Frequent Froyo members only) • Claw Machine … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 13:17:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988434",
           "url": "https://www.ozbargain.com.au/node/988434",
@@ -198,47 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988335",
+          "url": "https://www.ozbargain.com.au/node/988335",
+          "title": "[WA] IKEA Lagan Oven White $69 in-Store @ IKEA (Perth)",
+          "summary": "By the registers at the end of the warehouse section. ]]>",
+          "publishedAt": "Thu, 10 Dec 2026 18:50:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988331",
           "url": "https://www.ozbargain.com.au/node/988331",
           "title": "[WA] Up to $10,000 Granny Flat Rental Incentive @ WA Government",
           "summary": "WA will now pay you $10k to build a granny flat. The government paying you is the ultimate OzBargain. 😂 The deal: $10,000 for a new granny flat build, paid in three stages $5,000 for an … ]]>",
           "publishedAt": "Thu, 10 Dec 2026 18:39:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988325",
-          "url": "https://www.ozbargain.com.au/node/988325",
-          "title": "[NSW] One Free Ride up to 20 Minutes @ Lime, Sydney",
-          "summary": "Got this from a survey. Terms: Offer is valid for 1 free ride, up to 20 minutes. Valid only on rides in Sydney. Discount is valid until January 31, 2026. Promotional value, coupon code, and other … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 17:47:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988320",
-          "url": "https://www.ozbargain.com.au/node/988320",
-          "title": "Kewpie Mayonnaise Original 500g $5.70 (Was $9.50, 40% off) @ Coles",
-          "summary": "Rare special of the week. Japanese style mayo, tastes amazing but dangerously addictive. Lowest price since tracking. Trouble accessing the Coles website or app? Check out StockUp. The full … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 17:30:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988316",
-          "url": "https://www.ozbargain.com.au/node/988316",
-          "title": "[Switch] Astroneer $3.99 @ Nintendo eShop",
-          "summary": "Explore and Reshape Distant Worlds! Astroneer is set during the 25th century Intergalactic Age of Discovery, where Astroneers explore the frontiers of outer space, risking their lives in harsh … ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 16:30:45 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
