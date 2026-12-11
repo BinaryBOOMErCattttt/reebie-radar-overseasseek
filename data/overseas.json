@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-11T19:10:18.222Z",
+  "generatedAt": "2026-12-11T21:10:17.266Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988569",
+          "url": "https://www.ozbargain.com.au/node/988569",
+          "title": "[Switch] Untitled Goose Game $12, Thank Goodness You're Here! $14.99, Bundle $23.99 @ Nintendo eShop",
+          "summary": "$30 $12 (60% off). Matches previous low. Also Available: Thank Goodness You're Here! $29.99 $14.99 (50% off) (Matches previous low) Untitled Goose Game & Thank Goodness You're … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 06:56:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/108609",
           "url": "https://www.ozbargain.com.au/node/108609",
@@ -42,11 +54,47 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988538",
+          "url": "https://www.ozbargain.com.au/node/988538",
+          "title": "[iOS] Free: Hold the Front: Tower Defense Full Version (Was A$4.99) via Code LIGNE2026 @ Apple App Store",
+          "summary": "A Tower Defense just released on iPhone and iPad. For the launch, the full version is free until 31 December 2026. THE GAME You don't just place towers here. You drive a hero right on the … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 22:11:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988522",
           "url": "https://www.ozbargain.com.au/node/988522",
           "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
           "summary": "Hackers have given us a little discount. These normally go for $69 at Bunnings and $100+ elsewhere. ]]>",
           "publishedAt": "Fri, 11 Dec 2026 20:25:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988518",
+          "url": "https://www.ozbargain.com.au/node/988518",
+          "title": "[Pre-Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games",
+          "summary": "Been a while since there's been a steep trade in bonus like this, trade in of 2x Switch 1, Switch 2, PS5 or XSX games (minimum value $10 each) to get it for $19. And also yes, Switch 2 version … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:56:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988517",
+          "url": "https://www.ozbargain.com.au/node/988517",
+          "title": "Motorola G06 4G 64GB Tapestry Blue phone and Watch bundle $178 @ The Good Guy",
+          "summary": "The g06 4G 64GB Blue stores up to 64GB of apps, photos and files for everyday use. A large 6.88 inch LCD display with a 120Hz refresh rate renders smooth visuals for browsing, gaming and video … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:55:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -114,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988483",
+          "url": "https://www.ozbargain.com.au/node/988483",
+          "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
+          "summary": "No promotional code required. Discount applied at the check out/payment stage. Remember to use BWS clearance list to find even better deals. 10% Off Sitewide: Terms & Conditions: AU residents … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 15:08:08 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988465",
           "url": "https://www.ozbargain.com.au/node/988465",
           "title": "Zyron PowaSnap MagSafe Power Bank 10000mAh with Built-In USB-C Cable $35 + $5.99 Delivery @ Zyron Tech",
@@ -138,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988462",
+          "url": "https://www.ozbargain.com.au/node/988462",
+          "title": "Dune 4WD Frontier 2.0 30L Single Zone Fridge/Freezer: 2 for $399 + Delivery ($0 C&C) @ Anaconda",
+          "summary": "Two Dune Frontier 30L Fridge Freezers for $399 instead of $249 each ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 13:05:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988446",
           "url": "https://www.ozbargain.com.au/node/988446",
           "title": "ASICS GEL-Nimbus 28 Men's & Women's Running Shoes (All Widths) $155 Delivered (RRP $280) @ Runners Shop",
@@ -150,95 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988439",
+          "url": "https://www.ozbargain.com.au/node/988439",
+          "title": "amaysim 150GB 184 Day Prepaid Mobile Plan + Pixel 9 Pro: 256GB $799, 512GB $849 Delivered @ amaysim",
+          "summary": "amaysim have bundled with the $150 150GB unlimited 184-day plan (new services only_ across Pixel 9 Pro series. (Similar offer available on Pixel 9 Pro XL & Pixel 9) You can get the Pixel 9 Pro … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 10:59:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988437",
           "url": "https://www.ozbargain.com.au/node/988437",
           "title": "[RACV] 15% off Gift Cards (Limit 1 Per Member, 2000 Redemptions Per Card Brand) @ RACV (Membership Required)",
           "summary": "Appears targeted. I have a home and contents policy, nothing else. Received this promo via email. Bought a Coles gift card as I didn't really need any others but plenty of brands available like … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 10:13:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988434",
-          "url": "https://www.ozbargain.com.au/node/988434",
-          "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
-          "summary": "If you missed out on the Good Guys deal, this is slightly more for those with an RAC membership. Can't wait until we have some stores listing P3C & H3C! 3D Printers Model Original … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 10:05:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988427",
-          "url": "https://www.ozbargain.com.au/node/988427",
-          "title": "[Switch, Switch 2] Free - Shiny Yveltal for Pokémon Legends: Z-A and Furniture for Pokémon Pokopia via in-Game Mystery Gift",
-          "summary": "The Extension from this Deal: https://www.ozbargain.com.au/node/982852 There’s a Shiny Yveltal waiting to join you on your Lumiose City adventures in Pokémon Legends: Z-A. You can claim this … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 09:31:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988422",
-          "url": "https://www.ozbargain.com.au/node/988422",
-          "title": "12 Days of Deals Day 10: Logitech MX Keys S Keyboard & Mouse $189.98 (Was $249.99) Delivered @ Costco (Membership Required)",
-          "summary": "Costco's 12 Days of Deals continues with 8 deals on Day 10, with savings of up to 44% or $600. The Logitech MX Keys S Combo includes: MX Keys S Wireless Keyboard MX Master 3S Wireless … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 09:07:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988421",
-          "url": "https://www.ozbargain.com.au/node/988421",
-          "title": "[Switch] BioShock: Legacy Collection $8.24 @ Nintendo Store",
-          "summary": "Includes: BioShock Remastered BioShock 2 Remastered BioShock Infinite: The Complete Edition, including all single-player add-on content. ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 09:01:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988420",
-          "url": "https://www.ozbargain.com.au/node/988420",
-          "title": "[XSX, XB1, PC] BioShock: Legacy Collection $8.24 @ Xbox",
-          "summary": "2K Games shadow-dropped the BioShock: Legacy Collection across Xbox and other platforms Also on game pass. What’s Included & New • Games & DLC: All three single-player campaigns and … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 08:59:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988417",
-          "url": "https://www.ozbargain.com.au/node/988417",
-          "title": "Ozito PXC 18V 15L Wet & Dry Vacuum Kit $49 + Delivery ($0 C&C/In-Store) @ Bunnings",
-          "summary": "Price drop from $99 a few days ago. Could be location based, check local store. ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 08:45:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988416",
-          "url": "https://www.ozbargain.com.au/node/988416",
-          "title": "[PC, Steam] BioShock: Legacy Collection $7.51 @ Steam",
-          "summary": "All three games in the Bioshock series are now updated to the Legacy Edition which include: • Lore-expanding Newspaper and Journal collectibles • New Achievements • Support for 60 FPS at up to … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 08:43:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/unilever-holiday-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/unilever-holiday-sweepstakes-10-winners.html",
+          "title": "Unilever “Holiday” Sweepstakes (10 Winners)",
+          "summary": "Win a $500 Unilever shopping offer, 10 lucky winners will be chosen! GOOD LUCK! 🎉🎁 The post Unilever “Holiday” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 21:00:29 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-kool-aid-jammers-30-count-variety-pack-only-5-93.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-kool-aid-jammers-30-count-variety-pack-only-5-93.html",
+          "title": "Amazon: Kool-Aid Jammers 30-Count Variety Pack – Only $5.93",
+          "summary": "Grab a 30-count Kool-Aid Jammers Variety Pack for as low as $5.93 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🧃 The post Amazon: Kool-Aid Jammers 30-Count Variety Pack – Only $5.93 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 20:51:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/seaglass-dry-january-sweepstakes-3-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/seaglass-dry-january-sweepstakes-3-winners.html",
+          "title": "Seaglass “Dry January” Sweepstakes (3 Winners)",
+          "summary": "Your shot at a $2,500 Visa Gift Card starts now, enter daily for your chance to win! GOOD LUCK! 🎉💰 The post Seaglass “Dry January” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 20:00:29 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/free-a-charlie-brown-christmas-streaming-on-apple-tv-dec-12-13.html",
+          "url": "https://www.freebieshark.com/2026/12/free-a-charlie-brown-christmas-streaming-on-apple-tv-dec-12-13.html",
+          "title": "FREE A Charlie Brown Christmas Streaming on Apple TV (Dec 12-13)",
+          "summary": "🎄 Stream A Charlie Brown Christmas for free on Apple TV this Saturday and Sunday, December 12-13, no subscription needed. The post FREE A Charlie Brown Christmas Streaming on Apple TV (Dec 12-13) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:16:45 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/gobowling-free-bowling-for-a-year-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/gobowling-free-bowling-for-a-year-sweepstakes.html",
           "title": "GoBowling “Free Bowling for a Year” Sweepstakes",
@@ -722,54 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-kong-dog-or-cat-toy-from-nexgard-for-pets-2.html",
-          "url": "https://www.freebieshark.com/2026/12/free-kong-dog-or-cat-toy-from-nexgard-for-pets-2.html",
-          "title": "FREE Kong Dog or Cat Toy from NexGard for Pets",
-          "summary": "🐾 Pet owners can join the NexGard for Pets Paw Promise program and score a FREE Kong dog or cat toy! The post FREE Kong Dog or Cat Toy from NexGard for Pets appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 20:50:08 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/white-claw-coachella-sweepstakes-2.html",
-          "url": "https://www.freebieshark.com/2026/12/white-claw-coachella-sweepstakes-2.html",
-          "title": "White Claw “Coachella” Sweepstakes",
-          "summary": "Enter daily for your shot at two Coachella 2028 passes and $3,000 in spending money! GOOD LUCK! 🎉🎤 The post White Claw “Coachella” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 20:00:31 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/live-with-kelly-and-mark-holiday-self-care-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/live-with-kelly-and-mark-holiday-self-care-sweepstakes.html",
-          "title": "LIVE with Kelly and Mark “Holiday Self-Care” Sweepstakes",
-          "summary": "A $2,000 cash prize and a year of spa bliss could be yours this holiday season, enter daily! GOOD LUCK! 🎉✨ The post LIVE with Kelly and Mark “Holiday Self-Care” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 19:00:00 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-orgain-organic-vanilla-protein-powder-only-13-98-2.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-orgain-organic-vanilla-protein-powder-only-13-98-2.html",
-          "title": "Amazon: Orgain Organic Vanilla Protein Powder – Only $13.98",
-          "summary": "Orgain Organic Vanilla Protein Powder is down to just $13.98 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 💪 The post Amazon: Orgain Organic Vanilla Protein Powder – Only $13.98 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 18:41:54 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -894,21 +894,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-          "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-          "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-          "summary": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-          "publishedAt": "2026-12-09 13:10:38",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$14.99",
-            "platforms": "PC, Steam"
           }
         },
         {
@@ -1374,6 +1359,21 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Playstation 5, Android, iOS"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/super-animal-royale-bundle-key-giveaway",
+          "url": "https://www.gamerpower.com/open/super-animal-royale-bundle-key-giveaway",
+          "title": "Super Animal Royale Bundle Key Giveaway",
+          "summary": "Claim your free Super Animal Royale bundle key and unlock free in-game items, including an outfit, hairband, pen melee weapon, and book gravestone. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-04-16 12:40:13",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69e110ed9597c.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
           }
         }
       ]
