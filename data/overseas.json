@@ -1,15 +1,39 @@
 {
-  "generatedAt": "2026-12-12T05:10:22.203Z",
+  "generatedAt": "2026-12-12T07:10:21.170Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988624",
+          "url": "https://www.ozbargain.com.au/node/988624",
+          "title": "Birkenstocks up to 50% off e.g. Kumba variety for $130 + shipping, save $130 @ Grundy's (Free shipping $150+)",
+          "summary": "I was shocked to learn that new Birkenstocks are about $260 so have had my eye out for a decent sale. Today Grundy is offering 15-50% off. I was interested in the Kumba which was available in my size … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 16:36:12 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988620",
+          "url": "https://www.ozbargain.com.au/node/988620",
+          "title": "Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec",
+          "summary": "I bought this Lexar NS100 1TB SSD for around $190 during Amazon Prime Day. Centre Com lists it as the LNS100, but the model number (LNS100-1TRB) is exactly the same as the one on Amazon, which is … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 15:35:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988616",
           "url": "https://www.ozbargain.com.au/node/988616",
           "title": "7 x Bottles of Chandon for $132.50 @ Liquorland ($0 C&C/Delivery)",
-          "summary": "Stack multiple deals for a very reasonable $18.93 ea, just in time for Christmas. :) Currently $36 for a single bottle. 2 for $50 (works for odd numbers beyond 2 @ $25 ea) 10% off 6+ bottles (auto … ]]>",
+          "summary": "Stack multiple deals for a very reasonable $18.93 ea, just in time for Christmas. :) Currently $36 for a single bottle (though usually discounted and $22 at Dan's. More commonly around … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 15:23:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -35,18 +59,6 @@
           "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
           "summary": "This SHiFT code will give you five free loot keys for the Borderlands and Wonderlands games: SFF3J-5CHH3-B3J3T-TJB3T-3FCCX Redeem in-game or at shift.gearbox.com. Good luck, and happy … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 13:18:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988598",
-          "url": "https://www.ozbargain.com.au/node/988598",
-          "title": "Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars",
-          "summary": "Price matched with dan murphys and used code GET10 code Brings it down to $188.09 Click and collect ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 13:03:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988543",
+          "url": "https://www.ozbargain.com.au/node/988543",
+          "title": "Get up to a US$1,000 Asset Reward When You Make Your First Deposit of US$250-US$10,000 or More and Hold It for 12 Months @ eToro",
+          "summary": "Effectively 10% p.a. plus whatever you expect to make trading. I would definitely recommend going through the T&Cs PDF as there a few things that could catch you. First-deposit asset reward: … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 22:35:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988542",
           "url": "https://www.ozbargain.com.au/node/988542",
           "title": "Nature's Own Magnesium Glycinate 150mg 300 Tablets $29.99 + Delivery ($0 C&C/In-Store) @ Chemist Warehouse",
@@ -215,30 +239,6 @@
           "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
           "summary": "Hackers have given us a little discount. These normally go for $69 at Bunnings and $100+ elsewhere. ]]>",
           "publishedAt": "Fri, 11 Dec 2026 20:25:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988518",
-          "url": "https://www.ozbargain.com.au/node/988518",
-          "title": "[Pre Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games",
-          "summary": "Been a while since there's been a steep trade in bonus like this, trade in of 2x Switch 1, Switch 2, PS5 or XSX games (minimum value $10 each) to get it for $19. And also yes, Switch 2 version … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 19:56:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988517",
-          "url": "https://www.ozbargain.com.au/node/988517",
-          "title": "Motorola G06 4G 64GB Tapestry Blue phone and Watch bundle $178 @ The Good Guy",
-          "summary": "The g06 4G 64GB Blue stores up to 64GB of apps, photos and files for everyday use. A large 6.88 inch LCD display with a 120Hz refresh rate renders smooth visuals for browsing, gaming and video … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 19:55:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
