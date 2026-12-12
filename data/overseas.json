@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-12T07:10:21.170Z",
+  "generatedAt": "2026-12-12T09:04:31.098Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988647",
+          "url": "https://www.ozbargain.com.au/node/988647",
+          "title": "Motorola Moto G86 128GB/8GB $282.15 Delivered @ Mobileciti",
+          "summary": "Not ATL but still a reasonably good price for Moto G86 128/8 available in both colours. Here's the screenshot: https://imgur.com/a/sfFTXta ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 18:55:12 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/884295",
+          "url": "https://www.ozbargain.com.au/node/884295",
+          "title": "$50 Referral Bonus When You Create a New Account and Request a Wage Advance (Min $5 Fee) @ MyPayNow",
+          "summary": "This promotion is back again around Christmas time! Refer a Friend (RAF) — MyPayNow Pty Ltd ACN 635410909 Start Date: 4 December 2024 Promotion End Date: Ongoing until further notice Steps … ]]>",
+          "publishedAt": "Sat, 14 Dec 2024 18:32:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988633",
+          "url": "https://www.ozbargain.com.au/node/988633",
+          "title": "[PC, Steam] Assetto Corsa EVO $47.16 @ Steam",
+          "summary": "Assetto Corsa EVO redefines the realism and features of one of the most popular multiplatform driving simulations ever developed. Featuring cars and tracks from different classes spanning across … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 17:30:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988624",
           "url": "https://www.ozbargain.com.au/node/988624",
@@ -30,10 +66,22 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988617",
+          "url": "https://www.ozbargain.com.au/node/988617",
+          "title": "[VIC, NSW, WA] Daily discounts at Pafu, Hokkaido Cheese Tart and Kurimu from 12/12 to 23/12",
+          "summary": "\"12 days of discounts\" across all Pafu, Hokkaido Cheese Tarts and Kurimu shops for Japanese sweets and desserts. Varies by day. I'd say the 16th is best value at buy one get one … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 15:29:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988616",
           "url": "https://www.ozbargain.com.au/node/988616",
-          "title": "7 x Bottles of Chandon for $132.50 @ Liquorland ($0 C&C/Delivery)",
-          "summary": "Stack multiple deals for a very reasonable $18.93 ea, just in time for Christmas. :) Currently $36 for a single bottle (though usually discounted and $22 at Dan's. More commonly around … ]]>",
+          "title": "6 x Bottles of Chandon for $110 @ Liquorland ($0 C&C/Delivery)",
+          "summary": "Stack multiple deals for a very reasonable $18.33 ea, just in time for Christmas. :) Currently $36 for a single bottle (though usually discounted and $22 at Dan's. More commonly around … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 15:23:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -71,30 +119,6 @@
           "title": "[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG",
           "summary": "A few entries in the Final Fantasy series have popped up on GOG as part of their preservation program, meaning they're DRM-Free (if you never got them on Steam!) There's other Square Enix … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 11:53:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988590",
-          "url": "https://www.ozbargain.com.au/node/988590",
-          "title": "Bendix Ultimate Tow Plus Portable Electric Brake Controller $660 + Delivery ($0 QLD, NSW, VIC C&C/in-Store) @ Allied Auto Online",
-          "summary": "Price matched st SCA for $650 Just upgraded the trailer and was about to arrange an install for a brake controller. Mate recommended this so I can move it between cars. Great price of you're … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 11:01:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988589",
-          "url": "https://www.ozbargain.com.au/node/988589",
-          "title": "Vitamix Ascent 2500i Black and Dry Grains Bundle VMB0042 $799.96 @ Costco Wholesale - online price.",
-          "summary": "Description Vitamix Ascent 2500i Black and Dry Grains Bundle VMB0042 Combining smart-tech design with power and precision, the Ascent Series blenders are the only true high power … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 11:00:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -164,7 +188,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988565",
           "url": "https://www.ozbargain.com.au/node/988565",
-          "title": "Intel Arc B580 12GB (MAXSUN Milestone) $479 + Delivery ($0 to Metro / VIC, QLD C&C / in-Store) @ Scorptec",
+          "title": "MAXSUN Intel Arc B580 Milestone 12GB Graphics Card $479 + Delivery ($0 to Metro / VIC, QLD C&C / in-Store) @ Scorptec",
           "summary": "Update 12/12: The Intel 2 game bundle was removed from this card on Scorptec's site at midnight. If anyone confirms with Scorptec that the Maxsun still qualifies, I will update the … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 00:48:02 +1100",
           "kindHint": "deal",
@@ -179,18 +203,6 @@
           "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
           "summary": "Your Energy service must remain active for at least 45 days after connection date to be eligible for cashback. Your Broadband service must remain active for at least 90 days after connection date to … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 00:27:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988543",
-          "url": "https://www.ozbargain.com.au/node/988543",
-          "title": "Get up to a US$1,000 Asset Reward When You Make Your First Deposit of US$250-US$10,000 or More and Hold It for 12 Months @ eToro",
-          "summary": "Effectively 10% p.a. plus whatever you expect to make trading. I would definitely recommend going through the T&Cs PDF as there a few things that could catch you. First-deposit asset reward: … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 22:35:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[iOS] Free: Hold the Front: Tower Defense Full Version (Was A$4.99) @ Apple App Store",
           "summary": "A Tower Defense just released on iPhone and iPad. For the launch, the full version is free until 31 December 2026. THE GAME You don't just place towers here. You drive a hero right on the … ]]>",
           "publishedAt": "Fri, 11 Dec 2026 22:11:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988522",
-          "url": "https://www.ozbargain.com.au/node/988522",
-          "title": "Campmaster DualFuel Single Burner Stove $49 @ Bunnings",
-          "summary": "Hackers have given us a little discount. These normally go for $69 at Bunnings and $100+ elsewhere. ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 20:25:40 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
