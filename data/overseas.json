@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-12T03:10:17.802Z",
+  "generatedAt": "2026-12-12T05:10:22.203Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/988616",
+          "url": "https://www.ozbargain.com.au/node/988616",
+          "title": "7 x Bottles of Chandon for $132.50 @ Liquorland ($0 C&C/Delivery)",
+          "summary": "Stack multiple deals for a very reasonable $18.93 ea, just in time for Christmas. :) Currently $36 for a single bottle. 2 for $50 (works for odd numbers beyond 2 @ $25 ea) 10% off 6+ bottles (auto … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 15:23:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988603",
           "url": "https://www.ozbargain.com.au/node/988603",
-          "title": "NutriBullet Chill - White ($99.95) + (Free Delivery) @ NutriBullet Australia",
+          "title": "NutriBullet Chill Ice Cream Maker - White $99.95 Delivered @ NutriBullet Australia",
           "summary": "Lowest price for a long time (was $299.95) Comes with Motor Base, Blade and 3x pint cups Delivery showing as free to my area (metro NSW) Description of product below: \"Powerful performance, … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 13:32:20 +1100",
           "kindHint": "deal",
@@ -30,9 +42,21 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988598",
+          "url": "https://www.ozbargain.com.au/node/988598",
+          "title": "Johnnie Walker Blue Label Whisky 700ml $209.99 + Shipping ($0 to Metro) @ Kent Street Cellars",
+          "summary": "Price matched with dan murphys and used code GET10 code Brings it down to $188.09 Click and collect ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 13:03:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988593",
           "url": "https://www.ozbargain.com.au/node/988593",
-          "title": "[PC, GOG] Final Fantasy X/X-2, XII: The Zodiac Age, World of Final Fantasy & more - Up to 70% off",
+          "title": "[PC] Final Fantasy X/X-2 $17.99, XII: The Zodiac Age $17.65, World of Final Fantasy $18.19 & More - Up to 70% off @ GOG",
           "summary": "A few entries in the Final Fantasy series have popped up on GOG as part of their preservation program, meaning they're DRM-Free (if you never got them on Steam!) There's other Square Enix … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 11:53:10 +1100",
           "kindHint": "deal",
@@ -44,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988590",
           "url": "https://www.ozbargain.com.au/node/988590",
-          "title": "Bendix Ultimate Tow Plus Portable Electric Brake Controller $660 plus shipping, free CC",
+          "title": "Bendix Ultimate Tow Plus Portable Electric Brake Controller $660 + Delivery ($0 QLD, NSW, VIC C&C/in-Store) @ Allied Auto Online",
           "summary": "Price matched st SCA for $650 Just upgraded the trailer and was about to arrange an install for a brake controller. Mate recommended this so I can move it between cars. Great price of you're … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 11:01:30 +1100",
           "kindHint": "deal",
@@ -126,6 +150,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988565",
+          "url": "https://www.ozbargain.com.au/node/988565",
+          "title": "Intel Arc B580 12GB (MAXSUN Milestone) $479 + Delivery ($0 to Metro / VIC, QLD C&C / in-Store) @ Scorptec",
+          "summary": "Update 12/12: The Intel 2 game bundle was removed from this card on Scorptec's site at midnight. If anyone confirms with Scorptec that the Maxsun still qualifies, I will update the … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 00:48:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988564",
           "url": "https://www.ozbargain.com.au/node/988564",
           "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
@@ -186,11 +222,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988503",
-          "url": "https://www.ozbargain.com.au/node/988503",
-          "title": "Buy One Get One Free Burrito at Taco Bell (Thursday to Sunday Only) @ DoorDash",
-          "summary": "Buy one select burrito, get the second one for free. Max 3 redemptions per customer, max 1 redemption per order. Burritos: Crispy chicken burrito Chipotle crunch burrito Boss burrito Shredded beef … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 17:45:28 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988518",
+          "url": "https://www.ozbargain.com.au/node/988518",
+          "title": "[Pre Order, Switch 2, PS5, XSX] Spyro: A Realm Beyond $19 With Trade-In of 2 Select Games @ EB Games",
+          "summary": "Been a while since there's been a steep trade in bonus like this, trade in of 2x Switch 1, Switch 2, PS5 or XSX games (minimum value $10 each) to get it for $19. And also yes, Switch 2 version … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:56:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,47 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988502",
-          "url": "https://www.ozbargain.com.au/node/988502",
-          "title": "7-Eleven - 12 Days of Deals",
-          "summary": "Sharing an up-coming Christmas promotion by 7-Eleven starting this Sunday 13th Dec 2026. 13th Dec - $2 Gatorade 600ml varieties 14th Dec - $2 Super Slurpee 15th Dec - $3.50 Drumstick Slurpee … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 17:34:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988501",
-          "url": "https://www.ozbargain.com.au/node/988501",
-          "title": "$2 off Your Next 3 Coffees with Mastercard Click to Pay @ Skip App",
-          "summary": "Because ‘tis the season to be spending, we wanted to give your wallet a little relief and keep your caffeinated spirits high! All thanks to our partners at Mastercard. As if you didn’t love … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 17:30:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988499",
-          "url": "https://www.ozbargain.com.au/node/988499",
-          "title": "[VIC] Free Pidapipo Gelato from 3-7pm Sat. (12/12), 1-5pm Sun. (13/12), 4-9pm (18/12), 3-4pm (19/12) @ TAC Pop-up (Melbourne)",
-          "summary": "The TAC is bringing an interactive activation to life at City Square, encouraging Victorians to think about the small choices they can make to help keep everyone safe on the road this festive … ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 16:50:55 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988494",
-          "url": "https://www.ozbargain.com.au/node/988494",
-          "title": "Dunlop 26 Inch Mountain Bike $49 + Delivery ($0 C&C / in-Store) @ Bunnings",
-          "summary": "looks like this bike is on clearance. previous price was $129 last black friday sale. ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 16:32:31 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988517",
+          "url": "https://www.ozbargain.com.au/node/988517",
+          "title": "Motorola G06 4G 64GB Tapestry Blue phone and Watch bundle $178 @ The Good Guy",
+          "summary": "The g06 4G 64GB Blue stores up to 64GB of apps, photos and files for everyday use. A large 6.88 inch LCD display with a 120Hz refresh rate renders smooth visuals for browsing, gaming and video … ]]>",
+          "publishedAt": "Fri, 11 Dec 2026 19:55:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
