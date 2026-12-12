@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-12T11:10:20.650Z",
+  "generatedAt": "2026-12-12T13:10:25.112Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988657",
+          "url": "https://www.ozbargain.com.au/node/988657",
+          "title": "4 eVouchers for $45 (Free Cinebuzz Membership Required) @ Event Cinemas (Not for VIC/TAS/ACT)",
+          "summary": "Get four vouchers for only $45! (That's just $11.25 per voucher) Not available to use on sessions from 5pm Thursday - Saturday or Public Holidays Vouchers expire 30th June 2027 You must be a … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 23:04:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988650",
           "url": "https://www.ozbargain.com.au/node/988650",
@@ -162,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988589",
+          "url": "https://www.ozbargain.com.au/node/988589",
+          "title": "Vitamix Ascent 2500i Black Dry Grains Bundle $799.96 Delivered @ Costco (Membership Required)",
+          "summary": "Description Vitamix Ascent 2500i Black and Dry Grains Bundle VMB0042 Combining smart-tech design with power and precision, the Ascent Series blenders are the only true high power … ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 11:00:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988588",
           "url": "https://www.ozbargain.com.au/node/988588",
           "title": "[PC, Steam] Phoenix Wright: Ace Attorney Trilogy $9.98 @ Steam",
@@ -220,36 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988565",
-          "url": "https://www.ozbargain.com.au/node/988565",
-          "title": "MAXSUN Intel Arc B580 Milestone 12GB Graphics Card $479 + Delivery ($0 to Metro / VIC, QLD C&C / in-Store) @ Scorptec",
-          "summary": "Update 12/12: The Intel 2 game bundle was removed from this card on Scorptec's site at midnight. If anyone confirms with Scorptec that the Maxsun still qualifies, I will update the … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 00:48:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988564",
-          "url": "https://www.ozbargain.com.au/node/988564",
-          "title": "Switch with Econnex (Stay 45/90 Days Energy/Broadband) for Cashback: $200 Electricity, $120 Gas, $150 Broadband @ TopCashback AU",
-          "summary": "Your Energy service must remain active for at least 45 days after connection date to be eligible for cashback. Your Broadband service must remain active for at least 90 days after connection date to … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 00:27:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/",
+          "url": "https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/",
+          "title": "Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR!",
+          "summary": "I guess the guys over at DediRock are not watching their calendars closely, because I got an email this week with an amazing deal! The post Hey Guys, Keep This Quiet: DediRock Forgot Black Friday is Over – Get a 2GB VPS for Only $12.88/YEAR! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Sat, 12 Dec 2026 12:00:32 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
           "url": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
@@ -472,18 +484,6 @@
           "title": "[BLACK FRIDAY] FiberState MEGA SALE is ON FIRE – Big Bandwidth Dedicated Servers and a BIG PRIZE Giveaway!",
           "summary": "FiberState has 🔥HOT🔥 dedicated server offers for you this Black Friday! Plus they're giving away some amazing prizes, including a Nintendo Switch 2, Apple AirPods Pro, and more! The post [BLACK FRIDAY] FiberState MEGA SALE is ON FIRE – Big Bandwidth Dedicated Servers and a BIG PRIZE Giveaway! appeared first on LowEndBox . ]]>",
           "publishedAt": "Sun, 29 Nov 2026 18:24:59 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-starry-network-has-a-special-20-year-vps-offer-in-japan-hong-kong-and-more-wow/",
-          "url": "https://lowendbox.com/blog/black-friday-starry-network-has-a-special-20-year-vps-offer-in-japan-hong-kong-and-more-wow/",
-          "title": "[BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow!",
-          "summary": "$20/year for a VPS is a great price for a VPS anywhere, but when it's in a hard-to-find geography like Japan or Hong Kong...wow! Black Friday magic! This offer comes courtesy of Starry Network (aka StarryDNS). The post [BLACK FRIDAY] Starry Network has a Special $20/Year VPS Offer in Japan, Hong Kong, and MORE! Wow! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sun, 29 Nov 2026 17:00:21 +0000",
           "kindHint": "deal",
           "categoryHint": "vps",
           "raw": {
