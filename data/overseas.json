@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-13T01:44:48.202Z",
+  "generatedAt": "2026-12-13T03:10:18.270Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988714",
+          "url": "https://www.ozbargain.com.au/node/988714",
+          "title": "Apple MacBook Pro 14.2\" PROLED XDR M5 Pro 24GB/1TB $4,159 (RRP $4,599) Delivered @ Hub by Triforce (PB $3,951.05 @ Officeworks)",
+          "summary": "Biggest discount yet on the PROLED Macs. Other configurations are available with limited stock. I did Officeworks price beat with no issues and stacked 10% off Ultimate gift cards as well as 5x … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 13:49:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988713",
+          "url": "https://www.ozbargain.com.au/node/988713",
+          "title": "[PC, Steam] Dying Light 2 Stay Human: Reloaded Edition for $7.92 @ Green Man Gaming",
+          "summary": "This is an all time low price according to isthereanydeal. ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 13:46:15 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988712",
+          "url": "https://www.ozbargain.com.au/node/988712",
+          "title": "Ninja Nutri Precision Blender (900W - BN451) $49 Delivered @ Bing Lee eBay",
+          "summary": "The Ninja Nutri Precision Blender BN451 is a powerful 900-watt personal drink maker, ideal for crafting smoothies, shakes, and nutritious extractions. It efficiently crushes ice and pulverises tough … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 13:37:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/910700",
+          "url": "https://www.ozbargain.com.au/node/910700",
+          "title": "[QLD] Free $200 Sport Voucher Per Child Aged 5-17 @ Department of Sport, Queensland Government",
+          "summary": "The new government's version of the Fair Play vouchers. You can't apply yet, but can register for updates. \"Play On! Queensland The Queensland Government is delivering cost of living … ]]>",
+          "publishedAt": "Sun, 15 Jun 2025 11:52:11 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988708",
           "url": "https://www.ozbargain.com.au/node/988708",
@@ -56,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988688",
           "url": "https://www.ozbargain.com.au/node/988688",
-          "title": "Slay The Spire $103, Seti $78, Lost Ruins of Arnak $78, Rebirth $71 @ EB Games",
+          "title": "Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games",
           "summary": "Weekend Sale at EB Games. The prices are decent, but you get another 10% off if you have their paid membership 'EB World Plus' EB World Plus pricing for the games in the title, these are … ]]>",
           "publishedAt": "Sun, 13 Dec 2026 10:11:55 +1100",
           "kindHint": "deal",
@@ -191,54 +239,6 @@
           "title": "Up to 50% off Birkenstock: Kumba $130 (Was $260) + Delivery ($0 w/ $150 Order) @ Grundy's",
           "summary": "I was shocked to learn that new Birkenstocks are about $260 so have had my eye out for a decent sale. Today Grundy is offering 15-50% off. I was interested in the Kumba which was available in my size … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 16:36:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988620",
-          "url": "https://www.ozbargain.com.au/node/988620",
-          "title": "Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec",
-          "summary": "I bought this Lexar NS100 1TB SSD for around $190 during Amazon Prime Day. Centre Com lists it as the LNS100, but the model number (LNS100-1TRB) is exactly the same as the one on Amazon, which is … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 15:35:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988617",
-          "url": "https://www.ozbargain.com.au/node/988617",
-          "title": "12 Days of Daily Deals (BOGOF 16/12, 20% off Storewide 17/12 + More) @ Pafu, Hokkaido Cheese Tart & Kurimu",
-          "summary": "\"12 Days of Sweetmas\" across all Pafu, Hokkaido Cheese Tart and Kurimu shops for Japanese sweets and desserts. A different offer each day: Sat 12 Dec: 15% off storewide Sun 13 Dec: Any 2 … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 15:29:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988616",
-          "url": "https://www.ozbargain.com.au/node/988616",
-          "title": "6 x Bottles of Chandon for $110 @ Liquorland ($0 C&C/Delivery)",
-          "summary": "Stack multiple deals for a very reasonable $18.33 ea, just in time for Christmas. :) Currently $36 for a single bottle (though usually discounted and $22 at Dan's. More commonly around … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 15:23:46 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988615",
-          "url": "https://www.ozbargain.com.au/node/988615",
-          "title": "Motorola G86 Power 128GB Spellbound and Motorola Silicone Watch Bundle $347 @ The Good Guys",
-          "summary": "The g86 128GB Spellbound displays content on a 6.7 inch Super HD AMOLED screen with 446ppi clarity.This Motorola mobile phone fits users who want a bright, spacious display for streaming, browsing … ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 15:17:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -789,36 +789,6 @@
             "source": "gamerpower",
             "worth": "$2.99",
             "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
-          "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
-          "summary": "Score Dying Light: The Beast - Action Hero Essentials (DLC) for free via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-          "publishedAt": "2026-12-10 19:35:46",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1b4562127e4.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$9.99",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/dying-light-hellraid-epic-games-giveaway",
-          "title": "Dying Light - Hellraid (Epic Games) Giveaway",
-          "summary": "Claim your free Dying Light - Hellraid (DLC) via Epic Games Store. Please note the base game is required to enjoy this DLC content.",
-          "publishedAt": "2026-12-10 19:30:20",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1b441ce355a.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$9.99",
-            "platforms": "PC, Epic Games Store"
           }
         },
         {
@@ -1374,6 +1344,36 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
+          "url": "https://www.gamerpower.com/open/idle-champions-lae-zel-key-giveaway",
+          "title": "Idle Champions Lae'zel Key Giveaway",
+          "summary": "Claim your free Idle Champions Lae'zel Key and unlock the Champion Lae'zel and Three Gold Lae'zel Chests. Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
+          "publishedAt": "2026-04-16 12:32:43",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69e10f2ba97f6.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/deadswitch-combat-soldier-bundle-steam-giveaway",
+          "url": "https://www.gamerpower.com/open/deadswitch-combat-soldier-bundle-steam-giveaway",
+          "title": "Deadswitch Combat: Soldier Bundle (Steam) Giveaway",
+          "summary": "Claim your free Deadswitch Combat: Soldier Bundle Steam DLC key and unlock all 300+ soldier items! Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can earn ARP daily for free.",
+          "publishedAt": "2026-04-06 20:16:09",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69d44cc9b09a2.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$9.99",
+            "platforms": "PC, Steam"
           }
         }
       ]
