@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-13T05:10:19.265Z",
+  "generatedAt": "2026-12-13T07:10:19.385Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/988726",
-          "url": "https://www.ozbargain.com.au/node/988726",
-          "title": "TOMBOW MONO GRAPH MG 0.5 HB LEADS PK 40 $1.70 (RRP $12.46) +Delivery ($0 Prime/$59 Spend) @ Amazon Japan Store Amazon",
-          "summary": "More than 19 available. Doesn't look like limited quantity. Features: Case: One-touch open case Features: Can be used as a single item or as a batch Lead diameter: 0.02 inches … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 15:56:55 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/988733",
+          "url": "https://www.ozbargain.com.au/node/988733",
+          "title": "[NSW, VIC] Fraser Briggs Premium Lager Case (24 Bottles) $14.29 + Delivery @ ALDI via DoorDash",
+          "summary": "ALDI selling cases of beer for $14.29. that's 24 bottles for the price of a 6 pack. Get in quick. Plenty of stock around. You'll need to pay service charge and delivery on top if you … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 16:51:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988727",
+          "url": "https://www.ozbargain.com.au/node/988727",
+          "title": "roborock Qrevo L Robot Vacuum and Mop, All-in-one Vacuum Cleaner $428.99 (RRP $1,323) Delivered @ Roborock AU Official Amazon",
+          "summary": "was randomly looking at robo vacuums and this is slightly cheaper than the $429 deal a few months back. not sure if ATL but deal ends in 2 hrs Features: 10,000Pa HyperForce Suction: … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 15:58:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988725",
+          "url": "https://www.ozbargain.com.au/node/988725",
+          "title": "Stan Smith Shoes Cloud White $74.12 (Was $180) + Delivery @ adidas",
+          "summary": "Stan Smith Shoes An authentic version of the iconic 1972 tennis classic. Most sizes available except US13 which I of course happen to be. ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 15:54:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -116,7 +140,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988688",
           "url": "https://www.ozbargain.com.au/node/988688",
-          "title": "Slay The Spire (Board Game) $103, SETI $78, Lost Ruins of Arnak $78, Rebirth $71 + Delivery ($0 C&C) @ EB Games",
+          "title": "Slay the Spire (Board Game) $103.20, SETI $78.40, Lost Ruins of Arnak $78.40, Rebirth $71.20 + Delivery ($0 C&C) @ EB Games",
           "summary": "Weekend Sale at EB Games. The prices are decent, but you get another 10% off if you have their paid membership 'EB World Plus' EB World Plus pricing for the games in the title, these are … ]]>",
           "publishedAt": "Sun, 13 Dec 2026 10:11:55 +1100",
           "kindHint": "deal",
@@ -174,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988658",
+          "url": "https://www.ozbargain.com.au/node/988658",
+          "title": "Logitech MX Keys S Advanced Wireless Illuminated Keyboard (Graphite) $125 (RRP $229) Delivered @ AllPhones",
+          "summary": "Inspired by https://www.ozbargain.com.au/node/988422 (and also https://www.ozbargain.com.au/node/987802) If you just want the keyboard (Logitech MX Keys S Wireless)… then check out … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 02:23:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988657",
           "url": "https://www.ozbargain.com.au/node/988657",
           "title": "4 eVouchers for $45 (Free Cinebuzz Membership Required) @ Event Cinemas (Not for VIC/TAS/ACT)",
@@ -203,42 +239,6 @@
           "title": "[eBook] Free - Linux for Beginners, Shell Scripting, Python Programming for Beginners + More by Jason Cannon @ Amazon AU & US",
           "summary": "eBook AU link US link Linux for Beginners: An Introduction to the Linux Operating System and Command Line AU US Shell Scripting: How to Automate Command Line Tasks Using Bash … ]]>",
           "publishedAt": "Sat, 12 Dec 2026 20:36:46 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988648",
-          "url": "https://www.ozbargain.com.au/node/988648",
-          "title": "[Android, WearOS] Minimal Watch Face - DA139 $0.17 (Was $1.69) @ Google Play",
-          "summary": "Minimal Analog Watch Face for Wear OS You can find free coupons and other discounted watch faces in my catalog app. Catalog app ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 19:07:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988647",
-          "url": "https://www.ozbargain.com.au/node/988647",
-          "title": "Motorola Moto G86 128GB/8GB $282.15 Delivered @ Mobileciti",
-          "summary": "Not ATL but still a reasonably good price for Moto G86 128/8 available in both colours. Here's the screenshot: https://imgur.com/a/sfFTXta ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 18:55:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/884295",
-          "url": "https://www.ozbargain.com.au/node/884295",
-          "title": "$50 Referral Bonus When You Create a New Account and Request a Wage Advance (Min $5 Fee) @ MyPayNow",
-          "summary": "This promotion is back again around Christmas time! Refer a Friend (RAF) — MyPayNow Pty Ltd ACN 635410909 Start Date: 4 December 2024 Promotion End Date: Ongoing until further notice Steps … ]]>",
-          "publishedAt": "Sat, 14 Dec 2024 18:32:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
