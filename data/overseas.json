@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-13T21:10:19.901Z",
+  "generatedAt": "2026-12-13T23:10:25.460Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988786",
+          "url": "https://www.ozbargain.com.au/node/988786",
+          "title": "[PC, Steam] Inscryption $7.23 @ Steam",
+          "summary": "Included in Game Pass Premium, PC Game Pass, and Game Pass Ultimate if you have a subscription. Overwhelmingly positive reviews. New ATL at 75% off. No commentary playthrough is about 8hrs 30min so … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 09:35:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988779",
           "url": "https://www.ozbargain.com.au/node/988779",
@@ -20,9 +32,21 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988776",
           "url": "https://www.ozbargain.com.au/node/988776",
-          "title": "eBay Australia: 10% Cashback ($20 Cap Per Member, Excludes Coupons) @ TopCashback AU",
+          "title": "eBay Australia: 10% Cashback ($20 Cap Per Member Per Day, Excludes Coupons) @ TopCashback AU",
           "summary": "If your order reports into your account with $0 cashback, it's likely you applied a coupon code, against the terms of the retailer as set out on this page. Cashback is ineligible on the … ]]>",
           "publishedAt": "Mon, 14 Dec 2026 00:21:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988775",
+          "url": "https://www.ozbargain.com.au/node/988775",
+          "title": "[Afterpay] $10 off $120 Spend in 1 Transaction on Eligible Items with Afterpay @ Amazon AU",
+          "summary": "These terms and conditions apply to the offer where Amazon.com.au customers who (1) have a billing address in Australia; (2) purchase a minimum $120 worth of Eligible Items in a single order during … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 00:08:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -138,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/988737",
+          "url": "https://www.ozbargain.com.au/node/988737",
+          "title": "Apple AirTag 4 Pack (2nd Gen) $138 Delivered @ MSY",
+          "summary": "Merry Christmas to all the ADHD loved ones throwing away their car keys, wallets and personal valuables. MSY is eligible for Price Beat at Officeworks, to take it down to $122.55 for a pack of 4, … ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 17:50:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/988733",
           "url": "https://www.ozbargain.com.au/node/988733",
           "title": "[NSW, VIC] Fraser Briggs Premium Lager Case (24 Bottles) $14.29 + Delivery @ ALDI via DoorDash",
@@ -203,42 +239,6 @@
           "title": "[QLD] Free $200 Sport Voucher Per Child Aged 5-17 @ Department of Sport, Queensland Government",
           "summary": "The new government's version of the Fair Play vouchers. You can't apply yet, but can register for updates. \"Play On! Queensland The Queensland Government is delivering cost of living … ]]>",
           "publishedAt": "Sun, 15 Jun 2025 11:52:11 +1000",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988706",
-          "url": "https://www.ozbargain.com.au/node/988706",
-          "title": "[Android, iOS] Balatro $8.99 @ Google Play & Apple App Store",
-          "summary": "Android iOS Welcome to the official Balatro game! Your goal is to beat Boss Blinds by making strong poker hands. Find new Jokers that change the game and create awesome and exciting combos! Take … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 11:45:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988704",
-          "url": "https://www.ozbargain.com.au/node/988704",
-          "title": "Neoloop 500/50 $90/M, 1000/100 $109/M, 1000/400 $135/M, 2000/500 $199/M (Includes a Static IPv4 & IPv6) @ Carbon Comms",
-          "summary": "Hey OzBargainers! George here from Carbon Comms. For those living in estates serviced by Neoloop (formerly Lynham Networks), we're offering competitive fibre broadband plans with high upload … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 11:42:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988687",
-          "url": "https://www.ozbargain.com.au/node/988687",
-          "title": "Quilton 3-Ply Toilet Tissue 48 Rolls $20 (Was $23) In-Store Only @ BIG W",
-          "summary": "Usual price is $23, but look out for the yellow sticker price of just $20 – saving $3! Other than Amazon Subscribe & Save, this is likely one of the cheapest prices you’ll find. Please … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 10:10:01 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/taco-bell-nacho-fries-for-life-sweepstakes-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/taco-bell-nacho-fries-for-life-sweepstakes-5-winners.html",
+          "title": "Taco Bell “Nacho Fries for Life” Sweepstakes (5 Winners)",
+          "summary": "The holidays just got crunchier with a shot at Nacho Fries for life, a $4,700 Taco Bell gift card! GOOD LUCK! 🎉🍔 The post Taco Bell “Nacho Fries for Life” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 23:00:25 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/visible-wm-phoenix-open-sweepstakes-2-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/visible-wm-phoenix-open-sweepstakes-2-winners.html",
+          "title": "Visible “WM Phoenix Open” Sweepstakes (2 Winners)",
+          "summary": "Enter once for your shot at a dream trip to the WM Phoenix Open in Scottsdale, AZ! GOOD LUCK! 🎉⛳ The post Visible “WM Phoenix Open” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 13 Dec 2026 22:00:55 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/resolute-racing-eclipse-awards-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/resolute-racing-eclipse-awards-sweepstakes.html",
           "title": "Resolute Racing “Eclipse Awards” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "Perdue “Holiday Nuggets” Sweepstakes (50 Winners)",
           "summary": "With 50 winners, the odds are in your favor for a case of Yummy Dino Buddies Holiday Nuggets! GOOD LUCK! 🎉🍗 The post Perdue “Holiday Nuggets” Sweepstakes (50 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 12 Dec 2026 16:30:12 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/wet-fly-swing-fly-fishing-trip-and-gear-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/wet-fly-swing-fly-fishing-trip-and-gear-sweepstakes.html",
-          "title": "Wet Fly Swing “Fly Fishing Trip and Gear” Sweepstakes",
-          "summary": "One lucky winner will score a 6-day Newfoundland fly fishing trip plus gear! GOOD LUCK! 🎉🎣 The post Wet Fly Swing “Fly Fishing Trip and Gear” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 16:00:17 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bubble-year-supply-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/bubble-year-supply-sweepstakes.html",
-          "title": "Bubble “Year Supply” Sweepstakes",
-          "summary": "One winner scores a full year of Bubble skincare, could it be you? GOOD LUCK! 🎉✨ The post Bubble “Year Supply” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 15:00:08 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
