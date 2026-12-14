@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-14T11:10:22.117Z",
+  "generatedAt": "2026-12-14T13:10:22.777Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988905",
+          "url": "https://www.ozbargain.com.au/node/988905",
+          "title": "Timex Q Continental GMT Silver Dial Black Rubber $189 Delivered (RRP $449) @ Watch Direct",
+          "summary": "Another watch I do not need, but $189 delivered is making a solid argument. My other watches are pretending not to notice. 😅 Timex Q Continental GMT TW2Y12200, silver dial, black rubber … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 23:15:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988902",
+          "url": "https://www.ozbargain.com.au/node/988902",
+          "title": "Apple Watch Series 10 GPS + Cellular 46mm Slate Titanium Milanese Loop M/L $599 + Delivery (Was $1,359) @ IITSUPPORT",
+          "summary": "My aluminium watch just saw this and asked for a transfer. Titanium, cellular, Milanese, $599. I did not budget for my wrist to have better taste than me. 😅 Series 10 46mm GPS + Cellular, Slate … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 22:43:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988898",
+          "url": "https://www.ozbargain.com.au/node/988898",
+          "title": "[WA] Corsair Vengeance RGB Pro 16GB (2x8GB) DDR4-3600 C18 RAM $119 @ PLE Computers (In-Store Only)",
+          "summary": "RAM prices have lost the plot, this is old DDR4 money. 16GB kit 2x8GB DDR4-3600 C18 AMD Optimised, RGB WA stores only approx 1 business day: Bentley, Cockburn, Osborne Park, Wangara VIC Dandenong … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 21:56:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988896",
           "url": "https://www.ozbargain.com.au/node/988896",
@@ -208,48 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988779",
-          "url": "https://www.ozbargain.com.au/node/988779",
-          "title": "eBay Australia Cashback: 10% (4-10pm AEDT, $20 Cap/Order), [Bank] 2% & 10% Bonus with Apple Pay ($20 Cap/Order Each) @ ShopBack",
-          "summary": "The 2% Bank bonus cashback requires payment with your linked eligible Westpac, St.George, Bank of Melbourne or BankSA card. The 10% Apple Pay bonus cashback requires payment through Apple Pay with … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 01:08:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988776",
-          "url": "https://www.ozbargain.com.au/node/988776",
-          "title": "eBay Australia: 10% Cashback ($20 Cap Per Member Per Day, Excludes Coupons) @ TopCashback AU",
-          "summary": "If your order reports into your account with $0 cashback, it's likely you applied a coupon code, against the terms of the retailer as set out on this page. Cashback is ineligible on the … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 00:21:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988775",
-          "url": "https://www.ozbargain.com.au/node/988775",
-          "title": "[Afterpay] $10 off $120 Spend in 1 Transaction on Eligible Items with Afterpay @ Amazon AU",
-          "summary": "These terms and conditions apply to the offer where Amazon.com.au customers who (1) have a billing address in Australia; (2) purchase a minimum $120 worth of Eligible Items in a single order during … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 00:08:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
+          "url": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
+          "title": "I Heard a Rumor About Godlike.Host – Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away!",
+          "summary": "Godlike.Host is back with some great pricing for our readers. You'll need our special coupon code to get these deals! And be aware: they're going away soon! The post I Heard a Rumor About Godlike.Host – Their 2GB KVM VPS for $1.83/Month First Year Offer Is Going Away! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 12:00:28 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/serverhosts-openclaw-vps-lineup-in-now-live/",
           "url": "https://lowendbox.com/blog/serverhosts-openclaw-vps-lineup-in-now-live/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/black-friday-get-a-cheap-vps-in-one-of-seven-cities-from-infrawire-hong-kong-paris-istanbul-london-amsterdam-new-jersey-and-frankfurt/",
-          "url": "https://lowendbox.com/blog/black-friday-get-a-cheap-vps-in-one-of-seven-cities-from-infrawire-hong-kong-paris-istanbul-london-amsterdam-new-jersey-and-frankfurt/",
-          "title": "[BLACK FRIDAY] Get a Cheap VPS in One of Seven Cities from Infrawire! Hong Kong, Paris, Istanbul, London Amsterdam, New Jersey, and Frankfurt!",
-          "summary": "Black Friday continues with a deal from Infrawire, a brand of WEDEPLOY SAS, a French hosting firm. They've got deals for us in Amasterdam, Frankfurt, Hong Kong, Istanbul, London, New Jersey, and Paris! The post [BLACK FRIDAY] Get a Cheap VPS in One of Seven Cities from Infrawire! Hong Kong, Paris, Istanbul, London Amsterdam, New Jersey, and Frankfurt! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Sun, 29 Nov 2026 20:00:45 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/college-football-playoff-vip-experience-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/college-football-playoff-vip-experience-sweepstakes.html",
+          "title": "College Football Playoff “VIP Experience” Sweepstakes",
+          "summary": "A VIP trip for two to the CFP National Championship in Las Vegas could be yours this January! GOOD LUCK! 🎉🏈 The post College Football Playoff “VIP Experience” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 13:00:24 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/amazon-frito-lay-chips-variety-18-pack-only-6-49-2.html",
           "url": "https://www.freebieshark.com/2026/12/amazon-frito-lay-chips-variety-18-pack-only-6-49-2.html",
@@ -753,18 +765,6 @@
           "title": "G Adventures “Holiday” Sweepstakes",
           "summary": "Don't miss your chance at a $4,999 travel voucher just in time for the holidays! GOOD LUCK! 🎉✈️ The post G Adventures “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 12 Dec 2026 19:00:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-nerds-gummy-clusters-only-2-98.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-nerds-gummy-clusters-only-2-98.html",
-          "title": "Amazon: NERDS Gummy Clusters – Only $2.98",
-          "summary": "NERDS Gummy Clusters are as low as $2.58 shipped on Amazon when you stack a digital coupon with Subscribe & Save! 🍬 The post Amazon: NERDS Gummy Clusters – Only $2.98 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 12 Dec 2026 18:43:16 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
