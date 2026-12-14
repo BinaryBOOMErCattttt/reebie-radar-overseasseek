@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-14T07:10:19.468Z",
+  "generatedAt": "2026-12-14T09:10:21.847Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988884",
+          "url": "https://www.ozbargain.com.au/node/988884",
+          "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
+          "summary": "Some more 40% off LEGO's matching Myer. LEGO City Fries Food Truck 60488 $29.99 $17.99 LEGO® City Fries Food Truck 60488 Toy Building Set for Boys and Girls, Food Accessories for Pretend … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 18:00:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988878",
+          "url": "https://www.ozbargain.com.au/node/988878",
+          "title": "LEGO Speed Champions Audi Revolut F1 Team R26 Race Car 77259 $23 and More + Delivery ($0 OnePass / $65 Spend / C&C) @ Kmart",
+          "summary": "LEGO Speed Champions – Up to 32% Off at Kmart Some great prices on selected LEGO Speed Champions sets at Kmart. Perfect for LEGO fans, car enthusiasts and collectors! LEGO Speed Champions Ferrari … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 17:32:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988877",
+          "url": "https://www.ozbargain.com.au/node/988877",
+          "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15.00 at Coles + 82 More",
+          "summary": "Woolworths is still down so no catalogue that's available yet, I'll update this if it becomes available later. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 December to Thu … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 17:31:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988865",
           "url": "https://www.ozbargain.com.au/node/988865",
@@ -56,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988853",
           "url": "https://www.ozbargain.com.au/node/988853",
-          "title": "Woolworths Online: Get $10 Cash Back When You Spend $50 or More @ Up Bank (Activation Required)",
+          "title": "Woolworths Online: Get $10 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
           "summary": "A deal for (one day) when Woolworths Online is available again… Spend $50 or more in a single transaction. Limited to 1 cashback transaction(s). Offer is valid for online purchases only (oh, … ]]>",
           "publishedAt": "Mon, 14 Dec 2026 14:22:52 +1100",
           "kindHint": "deal",
@@ -68,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988851",
           "url": "https://www.ozbargain.com.au/node/988851",
-          "title": "JB Hi-Fi: Get $15 Cash Back When You Spend $50 or More @ Up Bank (Activation Required)",
+          "title": "JB Hi-Fi: Get $15 Cashback When You Spend $50 or More @ Up Bank (Activation Required)",
           "summary": "Spend $50 or more in a single transaction. Limited to 1 cashback transaction(s). Offer is valid for purchases in-store and online. Excludes JB Hi-Fi Business sales and products sold via third parties … ]]>",
           "publishedAt": "Mon, 14 Dec 2026 14:17:09 +1100",
           "kindHint": "deal",
@@ -203,42 +239,6 @@
           "title": "Samsung EVO Select (2024) microSD 512GB $138.24 Delivered @ Amazon UK via Amazon AU",
           "summary": "Good price in the current environment. Not suitable for the Switch 2 Features: Speed optimised microSD memory card - perfect for use in smartphones and tablets High speed: suitable for … ]]>",
           "publishedAt": "Sun, 13 Dec 2026 22:41:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988758",
-          "url": "https://www.ozbargain.com.au/node/988758",
-          "title": "Xbox Game Pass Ultimate 14-Day Trial for $1 (Ongoing $25.95/Month) @ Xbox",
-          "summary": "Noticed this when poking around with my Hisense free custom controller and gamepass redemption. Good timing for those who play Rocket League. Redeem now for Fortnite crew which gives you Rocket Pass … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 21:50:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988754",
-          "url": "https://www.ozbargain.com.au/node/988754",
-          "title": "[Prime] Anker Prime 200W 6-Port GaN USB-C Charging Station $89.99 Delivered @ AnkerDirect AU via Amazon AU",
-          "summary": "needs Prime membership. anker charger deal? equal to atl according to history. posted last time $94 with plenty of good deal vote. https://www.ozbargain.com.au/node/980202 I remember some negative … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 21:23:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988748",
-          "url": "https://www.ozbargain.com.au/node/988748",
-          "title": "[PC, Mac, PS5, XSX] Path of Exile 2 (1.0 Full Release) - Now Free to Play @ Path of Exile / Steam / Consoles",
-          "summary": "Long-time lurker and first-time poster here, so please go easy on me! I was genuinely surprised nobody had posted this yet, especially since the 1.0 launch just went live. Need to refresh the search … ]]>",
-          "publishedAt": "Sun, 13 Dec 2026 20:08:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
