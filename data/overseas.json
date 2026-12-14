@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-14T05:10:19.897Z",
+  "generatedAt": "2026-12-14T06:00:22.851Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988865",
+          "url": "https://www.ozbargain.com.au/node/988865",
+          "title": "[Refurb] Eufycam 3 Solar (S330) 2-Pack with HomeBase 3 (Grade A) $315 Delivered @ Goodbuyz",
+          "summary": "A fairly good deal for A-Grade Refurb. 4-Pack also available - check this deal. Out of Stock. eufy Security eufyCam 3 2-Camera Kit, 4K Wireless Security Camera with Integrated Solar Panel, Face … ]]>",
+          "publishedAt": "Mon, 14 Dec 2026 16:04:08 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/988861",
           "url": "https://www.ozbargain.com.au/node/988861",
@@ -119,18 +131,6 @@
           "title": "ELEGOO Filament: Buy 3, Get 2 Free (Add 5): 5x 1kg Rapid PETG $50.95 ($49.75 eBay Plus) + Del ($0 to Metro Areas) @ ELEGOO eBay",
           "summary": "Back to 15% & 17% for eBay Plus members Highlights Elegoo 1kg PLA Basic Refills $10.19 per kg - Mix 5 Elegoo 1kg Rapid PETG $10.19per kg - Mix 5 JAYO 1.1kg PETG $13.12 per kg - Mix 10 Deal … ]]>",
           "publishedAt": "Mon, 14 Dec 2026 11:41:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988792",
-          "url": "https://www.ozbargain.com.au/node/988792",
-          "title": "Dreame R10 Vacuum Cleaner, LED Display & Illumination Brush $109.99 (RRP $399) Delivered @ Dreame Official AU Amazon",
-          "summary": "Features: FLEXIBLE EXTENSION ROD FOR CLEANING HARDTO REACH PLACES - It bends almost 180°, glides effortlessly under beds and sofas,and also reaches deep places to eliminate the dust that … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 10:43:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
