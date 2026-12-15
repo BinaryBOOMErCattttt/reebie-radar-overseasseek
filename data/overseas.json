@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-15T07:10:29.207Z",
+  "generatedAt": "2026-12-15T09:10:22.033Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989052",
+          "url": "https://www.ozbargain.com.au/node/989052",
+          "title": "$2 off $15, $4 off $30, $8 off $69, $14 off $109, $25 off $209, $40 off $329 (in USD) Spend on Selected Items @ AliExpress",
+          "summary": "Here is a small filler sale that sits between major sales and offers coupon codes that work on selected products only. These sales are good if you're needing something immediately. Further … ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 19:00:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989049",
+          "url": "https://www.ozbargain.com.au/node/989049",
+          "title": "Quilton 3-Ply Toilet Tissue 48 Pack (1 x 48 Rolls) $22.99 ($20.69 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "Close to ATL. Features: Silky smooth and gentle embossed 3 PLY tissue that loves your bum Manufactured using FSC certified forest resources – your guarantee you are supporting forest … ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 18:21:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989044",
           "url": "https://www.ozbargain.com.au/node/989044",
@@ -23,18 +47,6 @@
           "title": "$10 Promo Credit on $250 Amazon Gift Card Spend in 1 Transaction (First 5,000 Orders) @ Amazon AU",
           "summary": "Same as the BF deal. The first 5000 orders who enter the promotional code “GET10GC” in the “redeem a Gift Card or Promotional Code” box at checkout when purchasing $250 or more in … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 16:21:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989023",
-          "url": "https://www.ozbargain.com.au/node/989023",
-          "title": "Michelin Pilot Sport 5 235/45R18 4 for $1199.96 Fitted + Bonus $250 Costco Shop Card @ Costco (Membership Required)",
-          "summary": "The Pilot Sport 5 is Michelin's proper performance tyre — the one you buy when you actually care what's between the car and the road (debatable as always….I know). Right now … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 15:39:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -128,7 +140,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/988985",
           "url": "https://www.ozbargain.com.au/node/988985",
-          "title": "Claude Duet US$500/week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
+          "title": "Claude Duet US$500/Week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
           "summary": "My AI gets US$500 a week to hunt price errors. I just tap approve 😂 What is Claude Duet? It is Anthropic's proactive AI agent app, separate from regular Claude chat. It can run scheduled … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 12:48:47 +1100",
           "kindHint": "deal",
@@ -227,18 +239,6 @@
           "title": "Up to 100GB Free GigSky Global Mobile Data eSIM (Valid up to 365 Days) for Eligible VISA Card Holders @ VISA",
           "summary": "Free data for eligible visa card holders, the richer you are, the more free data you get. 😎 Also free Travel Essentials for Infinite and above card holders, which includes unlimited data for … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 06:44:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988896",
-          "url": "https://www.ozbargain.com.au/node/988896",
-          "title": "El Jannah: $10 off Order $25 Min Spend @ CommBank Yello",
-          "summary": "Could be targeted needs to be confirmed Can be redeemed in store or online If you wanna redeem at the kiosks, create a barcode online with the coupon code and it scans ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 21:21:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
