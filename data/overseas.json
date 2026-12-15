@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:21:48.050Z",
+  "generatedAt": "2026-12-15T05:10:24.805Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -18,11 +18,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989004",
+          "url": "https://www.ozbargain.com.au/node/989004",
+          "title": "[eBay Plus] adidas Performance AU Men Galaxy 7 Running Sneakers $37.50 Delivered @ adidas eBay",
+          "summary": "Available in Size US M7 - US M13. Features Regular fit Lace closure Upper: Textile / Other Materials Lining: Textile Outsole: Other Materials TPU outsole Weight: 319 g (size … ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 14:26:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989002",
           "url": "https://www.ozbargain.com.au/node/989002",
           "title": "High Interest Savings Account 6.55% p.a. Interest on Balance up to $250K for 4 Months (No Hoops, New Customers Only) @ Rabobank",
-          "summary": "Another 0.15% increase from Rabo on 15/12/2026 without any move from RBA. Highest honeymoon rate without hoops in the market atm. If you are not a new customer of Rabobank, you should transfer your … ]]>",
+          "summary": "Another 0.15% increase from Rabo on 15/12/2026 without any move from RBA. Highest honeymoon rate without hoops in the market atm. When you are no longer a new customer after 4 months, you should … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 14:12:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/988999",
+          "url": "https://www.ozbargain.com.au/node/988999",
+          "title": "Tefal Inicio Sandwich Press 4-Slice GC27B8 $49.97 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+          "summary": "Cheapest price on Alexa Price History by far. Down from $99.99. $129 at HN, $144 Spotlight, $129 at JB, $134.25 at Myer (1 day sale). Discover the versatile Inicio, perfect for whipping up tasty … ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 14:00:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "[PC, Steam] Free - Umbra Lumen @ Steam",
           "summary": "Roguelike Deckbuilder meets puzzle gameplay. Collect tarot cards and mystic items as you face unpredictable events, meet memorable characters, and explore the beyond life. Each run is different, and … ]]>",
           "publishedAt": "Mon, 14 Dec 2026 19:48:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988884",
-          "url": "https://www.ozbargain.com.au/node/988884",
-          "title": "LEGO City Fries Food Truck 60488 $17.99, Recycling Truck 60495 $36 & More + Delivery ($0 Prime/$59 Spend) @ Amazon AU / Myer",
-          "summary": "Some more 40% off LEGO's matching Myer. LEGO City Fries Food Truck 60488 $29.99 $17.99 LEGO® City Fries Food Truck 60488 Toy Building Set for Boys and Girls, Food Accessories for Pretend … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 18:00:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988877",
-          "url": "https://www.ozbargain.com.au/node/988877",
-          "title": "½ Price: Cobram Estate Ultra-Premium Olive Oil 500mL $15 + 82 More @ Coles",
-          "summary": "Woolworths is still down so no catalogue that's available yet, I'll update this if it becomes available later. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 December to Thu … ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 17:31:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
