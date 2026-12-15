@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-15T11:10:23.414Z",
+  "generatedAt": "2026-12-15T13:10:22.032Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989075",
+          "url": "https://www.ozbargain.com.au/node/989075",
+          "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
+          "summary": "Amazon has priced matched this deal Limit of 5 per customer. NOTE: Amazon AU will not ship fragrances to most postcodes in Australia, including TAS and NT. More info here. ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 21:57:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989074",
+          "url": "https://www.ozbargain.com.au/node/989074",
+          "title": "Ray-Ban Meta (Gen 1) Glasses with Meta AI, Photo and Video Capture $170.70 Delivered @ Amazon AU",
+          "summary": "$170.70 only for Ray-Ban Meta (Gen 1) glasses headliner style, Arrives after Christmas. ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 21:53:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989072",
+          "url": "https://www.ozbargain.com.au/node/989072",
+          "title": "Tesla Wall Connector Gen 3 $720 + Free Shipping @ ESQ Energy (Price Beat $648 @ Bunnings)",
+          "summary": "Tesla Gen 3 Wall Connector – 7.3m $720 + Free Shipping @ ESQ Energy I just went to Bunnings for price beat for $648 ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 21:39:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989070",
           "url": "https://www.ozbargain.com.au/node/989070",
@@ -59,30 +95,6 @@
           "title": "Quilton 3-Ply Toilet Tissue 48 Pack (1 x 48 Rolls) $22.99 ($20.69 S&S) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
           "summary": "Close to ATL. Features: Silky smooth and gentle embossed 3 PLY tissue that loves your bum Manufactured using FSC certified forest resources – your guarantee you are supporting forest … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 18:21:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989048",
-          "url": "https://www.ozbargain.com.au/node/989048",
-          "title": "6% Cashback on $25, $50, $100, $250 & $500 AmpolCash Digital Gift Cards @ ShopBack",
-          "summary": "AmpolCash Digital gift cards are only accepted in-store at Ampol Foodary, EG Ampol and other participating Ampol service stations. Please refer to the Ampol store locator for a full list of service … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 18:17:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989044",
-          "url": "https://www.ozbargain.com.au/node/989044",
-          "title": "32 Degrees Women's Hydro Soft Sleeveless Dress $9.97 Delivered @ Costco Wholesale (Membership Required)",
-          "summary": "Could be a price error before it is gone. Three colors are available. ##### Description 32 Degrees Women's Hydro Soft Sleeveless Dress A versatile midi dress featuring a classic round … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 17:33:12 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/988970",
-          "url": "https://www.ozbargain.com.au/node/988970",
-          "title": "[Used] Toshiba Portege X30: Intel Core i7-8550U, 16GB RAM, 256GB SSD, FHD Touchscreen, Win11 $239 Delivered & More @ corporatepc",
-          "summary": "Hi, was doing stockcheck and came across these laptops. Will be posted this week. Most of them are graded as A and will have at least 70% battery health. Toshiba Portege X30-E – Intel Core … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 11:24:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/988960",
           "url": "https://www.ozbargain.com.au/node/988960",
           "title": "Jimmy Choo Rose Passion Eau de Parfum 100ml $29.99 (RRP $191) + Delivery ($0 C&C/ in-Store) @ Chemist Warehouse",
@@ -250,6 +250,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/the-sla-math-what-99-9-really-costs-to-deliver-and-who-should-pay-for-it/",
+          "url": "https://lowendbox.com/blog/the-sla-math-what-99-9-really-costs-to-deliver-and-who-should-pay-for-it/",
+          "title": "The SLA Math: What 99.9% Really Costs to Deliver, and Who Should Pay for It",
+          "summary": "Today we're featuring a guest post from Solus, the industry-leading virtualization management platform. They've eloquently expressed many of the views I share on the reality of service level agreements. If you're a provider drafting an SLA or examining the one you have in place, this is a must-read! The post The SLA Math: What 99.9% Really Costs to Deliver, and Who Should Pay for It appeared first on LowEndBox . ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 12:00:54 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
           "url": "https://lowendbox.com/blog/i-heard-a-rumor-about-godlike-host-their-2gb-kvm-vps-for-1-83-month-first-year-offer-is-going-away/",
@@ -477,24 +489,36 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/cyber-monday-we-told-you-this-would-be-good-clouvider-has-dirt-cheap-dedicated-servers-to-get-this-party-started/",
-          "url": "https://lowendbox.com/blog/cyber-monday-we-told-you-this-would-be-good-clouvider-has-dirt-cheap-dedicated-servers-to-get-this-party-started/",
-          "title": "[CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started!",
-          "summary": "Clouvider has a pet octopus and that deep sea beastie is notorious for snatching all their best deals and holding them tight. But this year, somehow - tickling? bribing? who knows - they managed to get deals in 10 cities in North America pried lose. The post [CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 13:00:51 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals.html",
+          "title": "Amazon: 5 Subscribe & Save Deals",
+          "summary": "5 hot Amazon deals live right now, from Pringles at 34 cents a cup to Neutrogena wipes at $2.24 a pack! 🛒 The post Amazon: 5 Subscribe & Save Deals appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 12:23:03 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fuzzy-socks-at-t-mobile-stores-more-today-only.html",
+          "url": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fuzzy-socks-at-t-mobile-stores-more-today-only.html",
+          "title": "T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only)",
+          "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 11:26:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/grown-in-idaho-season-of-giving-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/grown-in-idaho-season-of-giving-sweepstakes.html",
@@ -741,30 +765,6 @@
           "title": "College Football Playoff “VIP Experience” Sweepstakes",
           "summary": "A VIP trip for two to the CFP National Championship in Las Vegas could be yours this January! GOOD LUCK! 🎉🏈 The post College Football Playoff “VIP Experience” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 14 Dec 2026 13:00:24 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-frito-lay-chips-variety-18-pack-only-6-49-2.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-frito-lay-chips-variety-18-pack-only-6-49-2.html",
-          "title": "Amazon: Frito-Lay Chips Variety 18-Pack – Only $6.49",
-          "summary": "Score the Frito-Lay Chips Variety 18-Pack for as low as $5.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🙌 The post Amazon: Frito-Lay Chips Variety 18-Pack – Only $6.49 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 10:53:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-snoopy-beanie-from-burger-king-december-14.html",
-          "url": "https://www.freebieshark.com/2026/12/free-snoopy-beanie-from-burger-king-december-14.html",
-          "title": "FREE Snoopy Beanie from Burger King (December 14)",
-          "summary": "🧢 Burger King is giving away free Snoopy Beanies to the first 100,000 people who upload a December BK receipt or a photo in a BK Crown, starting December 14 at 3 PM Eastern. The post FREE Snoopy Beanie from Burger King (December 14) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 10:00:02 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
