@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-16T09:10:22.324Z",
+  "generatedAt": "2026-12-16T11:10:20.817Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/989212",
-          "url": "https://www.ozbargain.com.au/node/989212",
-          "title": "KitchenAid Covered Casserole 26cm 5.2L $120 (Was $299.95) Delivered @ Myer",
-          "summary": "Cast iron at Kmart money, Myer clearance doing Myer clearance things 🍲 $120 for 26cm / 5.2L Covered Casserole in Onyx Black, Was $299.95, Add to Bag showing Street $195.93 at Dick Smith/Kogan … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 19:27:34 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989225",
+          "url": "https://www.ozbargain.com.au/node/989225",
+          "title": "Lenovo Yoga Slim 7 14IPH11 Aura Edition Laptop: Intel Core Ultra 5, 16GB RAM, 1TB SSD $1346.47 (RRP $2499) Delivered @ Amazon AU",
+          "summary": "About this item Intel Core Ultra processors give the Yoga Slim 7i Aura Edition desktop-class performance in a thin, light chassis made for life on the move Weighing 1.14kg and measuring 13.9mm thin, … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 20:52:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989220",
+          "url": "https://www.ozbargain.com.au/node/989220",
+          "title": "HP OMEN 45L Gaming PC: Intel Core Ultra 7 265K CPU, RTX 5080 16GB GPU, 32GB RAM, 2TB SSD, 2TB HDD $4399 Delivered @ HP eBay",
+          "summary": "HP OMEN 45L gaming desktop for $4,399 delivered from the HP Official Store on eBay using coupon code HPDEC26. Currently listed at $5,399, with a further $1,000 off using the coupon. Specs: - Intel … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 20:10:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989219",
+          "url": "https://www.ozbargain.com.au/node/989219",
+          "title": "[VIC, TAS] Receive $10 off When You Spend $20 or More in One Transaction @ Nando's (PERi Perks Members Only)",
+          "summary": "Went to Nandos and the staff gave me these coupons after my meal. Use coupon code FESTIVEFUN at checkout on the PERi Perks App. Details: PERi Perks members only. Enter promo code in Nando's app … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 20:08:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989213",
+          "url": "https://www.ozbargain.com.au/node/989213",
+          "title": "Apple MacBook Air 15 (2026 M5 Chip, 24GB RAM 1TB SSD, Midnight) $2,652.30 (RRP $3,249) Delivered @ Amazon AU (OW PB $2,519.69)",
+          "summary": "Close to the ATL ($2599 @ Costco previously, although the 16gb/512gb version has been $1950 recently). Decent deal if you need the extra ram and storage. I just got OfficeWorks to PriceBeat this for … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 19:48:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -32,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989198",
           "url": "https://www.ozbargain.com.au/node/989198",
-          "title": "Obsbot Meet 2 $166.25 @ Mobileciti",
+          "title": "Obsbot Meet 2 $166.25 Delivered @ Mobileciti",
           "summary": "My very old (easily over 10 years old) Logitech webcam has been playing up all year but its getting really bad so decided to upgrade so I can start 2027 sharp. Did some research and discovered that … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 17:27:51 +1100",
           "kindHint": "deal",
@@ -47,18 +83,6 @@
           "title": "[VIC] Smoked Salmon Fillets $15.99/kg, MB5+ Oishi Wagyu Porterhouse Portions $57.99/kg @ Tip Top Meats (Laverton North, Eltham)",
           "summary": "Good Afternoon Team, Plenty happening in store this weekend with Christmas just around the corner. Smoked Salmon Fillets $15.99/kg Oishi Wagyu MB5+ Porterhouse Portions $57.99/kg Our Oishi Wagyu … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 17:18:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989190",
-          "url": "https://www.ozbargain.com.au/node/989190",
-          "title": "½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More",
-          "summary": "Woolworths catalogue is now available though their website is still down. Buy Shapes now so you have your snacks ready for Christmas. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 17:04:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
           "summary": "Both Aspyr ports of BioWare's classic Star Wars RPGs are 60% off on the Google Play Store. Game Was Now Star Wars: KOTOR $16.99 $6.80 Star Wars: KOTOR II $24.99 … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 07:06:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989093",
-          "url": "https://www.ozbargain.com.au/node/989093",
-          "title": "Nautica Voyage Eau de Toilette Spray 100ml $19.99 ($17.99 S&S) + Delivery ($0 Prime / $59 Spend) @ Amazon AU (Excl. TAS, NT)",
-          "summary": "Great price esp with S&S. Have one in the gym bag. Features: A bright, fruit-forward scent Top notes are green leaves and apple Heart notes are mimosa and lotus Base notes are … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 23:40:05 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989078",
-          "url": "https://www.ozbargain.com.au/node/989078",
-          "title": "Free Movies with Ads - Misery, Jeepers Creepers 2, The Expendables, Deep Water Horizon & More @ YouTube Movies & TV Channel",
-          "summary": "Youtube have updated their free section into Genres Add it to your favourites because Youtube add and remove movies … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 22:30:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
