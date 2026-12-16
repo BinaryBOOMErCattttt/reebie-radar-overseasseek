@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-16T21:59:38.335Z",
+  "generatedAt": "2026-12-16T23:10:23.432Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989300",
+          "url": "https://www.ozbargain.com.au/node/989300",
+          "title": "Motorola Edge 70 8GB RAM/512GB Storage (Swarovski Edition) $599 Delivered @ JB Hi-Fi",
+          "summary": "This limited edition gives double the storage (512GB) for the same price as the regular 256GB versions which are also $599. Recently they have been $531/$537 at Mobileciti for the regular … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 09:37:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989298",
+          "url": "https://www.ozbargain.com.au/node/989298",
+          "title": "Peugeot Men’s Vintage 14K Gold Plated Watch $33.90 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+          "summary": "Can't afford a Cartier tank for $18k? No problem…this is a cheap alternative. Only the brown leather strap model is discounted. - Quartz Seiko movement with mineral glass and genuine … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 09:35:11 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989275",
+          "url": "https://www.ozbargain.com.au/node/989275",
+          "title": "[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+          "summary": "$12 cheaper than last month's $59 Black Friday deal. Includes: Diablo IV base game, Vessel of Hatred Standard Edition, and Lord of Hatred Standard Edition. Code in box. Diablo IV is the … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 08:06:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989271",
           "url": "https://www.ozbargain.com.au/node/989271",
@@ -35,6 +71,18 @@
           "title": "The Good Guys: 15% Cashback (Uncapped, Many Exclusions Apply) @ ShopBack",
           "summary": "Exclusions You won't get Cashback on: ASKO, Miele, AEG, Neff, Bertazzoni, La Germania, FFalcon, Loewe and Apple Playstation 5, Playstation 5 Digital Edition and Xbox Series X 1TB Nintendo Switch … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 01:19:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989248",
+          "url": "https://www.ozbargain.com.au/node/989248",
+          "title": "Garmin Epix Pro (Gen 2) Sapphire Edition 51mm Carbon Grey DLC Titanium with Black Band $878 + $8 Shipping @ JB Hi-Fi",
+          "summary": "Possibly a good deal for someone looking for a 51mm Garmin with AMOLED screen. Very similar hardware to the Fenix 8, just missing the Dive rating and speaker/microphone, along with not having the … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 01:16:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -90,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989216",
-          "url": "https://www.ozbargain.com.au/node/989216",
-          "title": "Tommy Hilfiger Men's Polo, Blue Crush $38.70 (RRP $129) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "For those that missed out on the Tommy Hilfiger Men's 1985 Slim Polo. Tommy Polo available in all sizes XS to XXL. BLue Crush colour only. Cotton Blend (97% Cotton, 3% Elastane), made in … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 20:01:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989204",
           "url": "https://www.ozbargain.com.au/node/989204",
           "title": "2,000 Bonus Flybuys Points (Worth $10) on $100 & $250 Coles Mastercard Gift Card ($5 & $7 Fees Apply), $100 Google Play @ Coles",
@@ -119,6 +155,18 @@
           "title": "Obsbot Meet 2 $166.25 Delivered @ Mobileciti",
           "summary": "My very old (easily over 10 years old) Logitech webcam has been playing up all year but its getting really bad so decided to upgrade so I can start 2027 sharp. Did some research and discovered that … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 17:27:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989197",
+          "url": "https://www.ozbargain.com.au/node/989197",
+          "title": "$20 off Minimum $50 Spend @ Spotlight (VIP Membership Required)",
+          "summary": "posted back in September. https://www.ozbargain.com.au/node/800994 check your spam folder guys. have to be a member just got this pretty good for low minimum spend. ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:25:44 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "Xiaomi 17T Pro (AU) 5G Smartphone 12GB+256GB $997 (RRP $1,399) Delivered @ Amazon AU",
           "summary": "Looks like sold and shipped by Amazon AU, 2 colours available, Violet gets delivered overnight, Black will be delivered by 29 December ]]>",
           "publishedAt": "Wed, 16 Dec 2026 12:45:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989145",
-          "url": "https://www.ozbargain.com.au/node/989145",
-          "title": "AMD Ryzen 7 5700x AM4 Processor Was $214 Now $244 (RRP $299) Delivered / VIC, SA C&C @ Centre Com",
-          "summary": "The Price is $219 but the coupon it is $214. This is the Cheapest I have seen the 5700x in Australia. Free Shipping except for WA, NT. First time posting a Deal. The Price has gone up to $244 Now. ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 11:42:38 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989144",
-          "url": "https://www.ozbargain.com.au/node/989144",
-          "title": "15% off $50, $70, $100 and $250 Event Cinemas eGift Cards for Cinebuzz Members @ Event Cinemas (Free Membership Required)",
-          "summary": "Must Be A Cinebuzz Member ( Free to sign up ) Applies to $50, $70, $100 & $250 Digital Gift Cards On PROMOTIONAL PAGE ONLY Gift Cards Expire 31st December 2027 For a limited time only Cinebuzz … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 11:39:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989143",
-          "url": "https://www.ozbargain.com.au/node/989143",
-          "title": "Google Pixel 11 Pro XL 256GB $1439 Delivered @ OzMobiles (Price Beat $1367.05 @ Officeworks)",
-          "summary": "I stumbled on ozmobiles Google pixel 11 pro xl and changed the condition to \"New\" and the price came out to be $1439. Took that to Officeworks and got a successful price beat to bring it to … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 11:37:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989141",
-          "url": "https://www.ozbargain.com.au/node/989141",
-          "title": "Acer Aspire 7 15.6-inch i5-13420H, 16GB, 512GB SSD, RTX3050 6GB Gaming Laptop $898 + Delivery ($0 C&C/In-Store) @ Harvey Norman",
-          "summary": "Looks like a good deal in todays market with sky high ram and ssd prices. Performance & Core Hardware • Processor. 13th Gen Intel Core i5-13420H (8 cores: 4 Performance + 4 Efficient, 12 … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 11:32:20 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/top-5-hot-toys-for-holiday-gift-giving-33.html",
+          "url": "https://www.freebieshark.com/2026/12/top-5-hot-toys-for-holiday-gift-giving-33.html",
+          "title": "Top 5 Hot Toys for Holiday Gift Giving",
+          "summary": "In years past, one single toy would stand out. It would be a solitary NEED for children, and parents would […] The post Top 5 Hot Toys for Holiday Gift Giving appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 22:30:23 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/chatterbox-possible-free-arm-hammer-bath-collection-kit.html",
+          "url": "https://www.freebieshark.com/2026/12/chatterbox-possible-free-arm-hammer-bath-collection-kit.html",
+          "title": "Chatterbox: Possible FREE ARM & HAMMER Bath Collection Kit",
+          "summary": "🛁 Ripple Street is giving away free ARM & HAMMER Serenity Time Bath Collection kits to 300 members, and you can choose your scent! The post Chatterbox: Possible FREE ARM & HAMMER Bath Collection Kit appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 22:00:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-230.html",
           "url": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-230.html",
           "title": "Sharky’s Top Five Crazy Amazon Finds",
@@ -741,30 +765,6 @@
           "title": "Air1 “The Debt Before Christmas” Sweepstakes",
           "summary": "Imagine winning $5,000 to clear your debt before Christmas, enter now for your shot! GOOD LUCK! 🎉 The post Air1 “The Debt Before Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 16 Dec 2026 02:16:50 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/udiscover-music-best-of-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/udiscover-music-best-of-sweepstakes.html",
-          "title": "uDiscover Music “Best of” Sweepstakes",
-          "summary": "FreebieSharkers, your shot at 10 incredible vinyl records and box sets is right here, enter once and you could take them all home! GOOD LUCK! 🎉 The post uDiscover Music “Best of” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 00:00:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/reese-specialty-foods-holiday-getaway-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/reese-specialty-foods-holiday-getaway-sweepstakes.html",
-          "title": "Reese Specialty Foods “Holiday Getaway” Sweepstakes",
-          "summary": "Win a gourmet food and travel prize bundle this holiday season for a chance to jet off in style! GOOD LUCK! 🎉✈️ The post Reese Specialty Foods “Holiday Getaway” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 23:00:26 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
