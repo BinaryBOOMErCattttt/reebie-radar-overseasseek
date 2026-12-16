@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-16T07:10:25.896Z",
+  "generatedAt": "2026-12-16T09:10:22.324Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989212",
+          "url": "https://www.ozbargain.com.au/node/989212",
+          "title": "KitchenAid Covered Casserole 26cm 5.2L $120 (Was $299.95) Delivered @ Myer",
+          "summary": "Cast iron at Kmart money, Myer clearance doing Myer clearance things 🍲 $120 for 26cm / 5.2L Covered Casserole in Onyx Black, Was $299.95, Add to Bag showing Street $195.93 at Dick Smith/Kogan … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 19:27:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989204",
+          "url": "https://www.ozbargain.com.au/node/989204",
+          "title": "2,000 Bonus Flybuys Points (Worth $10) on $100 & $250 Coles Mastercard Gift Card ($5 & $7 Fees Apply), $100 Google Play @ Coles",
+          "summary": "Full credit to GCDB Hot 3 day offer at Coles for next week's gift card deal! Limit 5 Gift Cards per Flybuys account. Offer valid from 25/12/26 26/12/26 to 29/12/26 and only available in … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 18:00:11 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989198",
           "url": "https://www.ozbargain.com.au/node/989198",
@@ -18,11 +42,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989180",
-          "url": "https://www.ozbargain.com.au/node/989180",
-          "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
-          "summary": "The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, Apple, Myer, Bunnings, HM and more! The … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 16:35:03 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989196",
+          "url": "https://www.ozbargain.com.au/node/989196",
+          "title": "[VIC] Smoked Salmon Fillets $15.99/kg, MB5+ Oishi Wagyu Porterhouse Portions $57.99/kg @ Tip Top Meats (Laverton North, Eltham)",
+          "summary": "Good Afternoon Team, Plenty happening in store this weekend with Christmas just around the corner. Smoked Salmon Fillets $15.99/kg Oishi Wagyu MB5+ Porterhouse Portions $57.99/kg Our Oishi Wagyu … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:18:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,11 +54,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989174",
-          "url": "https://www.ozbargain.com.au/node/989174",
-          "title": "10% Cashback on HOYTS Gift Cards + [Westpac, StG, BoM, BSA] 10% Bonus Cashback @ ShopBack",
-          "summary": "ShopBack has 10% cashback on HOYTS gift cards ($30, $50 and $100 denominations) and 10% bonus cashback for using a linked Westpac, St.George, Bank of Melbourne or BankSA card. Don't buy the … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 16:16:34 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989190",
+          "url": "https://www.ozbargain.com.au/node/989190",
+          "title": "½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More",
+          "summary": "Woolworths catalogue is now available though their website is still down. Buy Shapes now so you have your snacks ready for Christmas. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:04:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989180",
+          "url": "https://www.ozbargain.com.au/node/989180",
+          "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
+          "summary": "The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, Apple, Myer, Bunnings, HM and more! The … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 16:35:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -68,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989153",
           "url": "https://www.ozbargain.com.au/node/989153",
-          "title": "Gawfolk 49\" Curved 165Hz Gaming Monitor with Speakers $599.67 (RRP $705.49) Delivered @ WinStar Tech via Amazon AU",
+          "title": "Gawfolk 49\" Curved 165Hz Gaming Monitor with Speakers $599.67 Delivered @ WinStar Tech via Amazon AU",
           "summary": "Bargain 49\" 1440p Ultrawide. Extra $10 off with Mastercard & code. Features: 49 inch Curved Monitor with Immersive Ultrawide Format - Immerse yourself in top-of-the-line display … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 13:09:24 +1100",
           "kindHint": "deal",
@@ -203,42 +239,6 @@
           "title": "Free Movies with Ads - Misery, Jeepers Creepers 2, The Expendables, Deep Water Horizon & More @ YouTube Movies & TV Channel",
           "summary": "Youtube have updated their free section into Genres Add it to your favourites because Youtube add and remove movies … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 22:30:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989072",
-          "url": "https://www.ozbargain.com.au/node/989072",
-          "title": "Tesla Wall Connector Gen 3 $720 + Free Shipping @ ESQ Energy (Price Beat $648 @ Bunnings)",
-          "summary": "Tesla Gen 3 Wall Connector – 7.3m $720 + Free Shipping @ ESQ Energy I just went to Bunnings for price beat for $648 ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 21:39:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989070",
-          "url": "https://www.ozbargain.com.au/node/989070",
-          "title": "The Voice of Hind Rajab (2025) - Free to Stream @ SBS On Demand",
-          "summary": "Not sure when this was added to their catalogue, but I've just noticed that The Voice of Hind Rajab (the 2025 Oscar-nominated docudrama about Hind Rajab's final hours in Gaza) is now … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 21:02:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989067",
-          "url": "https://www.ozbargain.com.au/node/989067",
-          "title": "Free 21-Day Credit Check Ban, Extendable to 12 Months @ Experian",
-          "summary": "Given, million of breaches I looked up like the US you can place a credit ban in Australia, we can just you have to manually do it and keep on top of it. They also let other agencies know as … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 20:36:14 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
