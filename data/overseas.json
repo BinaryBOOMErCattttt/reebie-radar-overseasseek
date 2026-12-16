@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:10:23.849Z",
+  "generatedAt": "2026-12-16T15:10:28.716Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -11,18 +11,6 @@
           "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 13) @Hungry Jack's App",
           "summary": "ㅤ Why jump through hoops (pun intended) just to get a free cheeseburger? TL;DR - just give me the damn link for my free NBL cheeseburger voucher. Here's the direct link for those who have … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 23:42:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989237",
-          "url": "https://www.ozbargain.com.au/node/989237",
-          "title": "Microsoft Surface Laptop 13.8\" (8th Gen) X2 Elite 16GB RAM 512GB Storage $1,948 @ Harvey Norman",
-          "summary": "This is ATL according to a quick check on PGrid. I personally have this exact model, am thouroughly impressed with battery life, as well as performance and build quality. At this price I believe it … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 22:20:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -83,6 +71,18 @@
           "title": "Obsbot Meet 2 $166.25 Delivered @ Mobileciti",
           "summary": "My very old (easily over 10 years old) Logitech webcam has been playing up all year but its getting really bad so decided to upgrade so I can start 2027 sharp. Did some research and discovered that … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 17:27:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989197",
+          "url": "https://www.ozbargain.com.au/node/989197",
+          "title": "$20 off Minimum $50 Spend @ Spotlight (VIP Membership Required)",
+          "summary": "posted back in September. https://www.ozbargain.com.au/node/800994 check your spam folder guys. have to be a member just got this pretty good for low minimum spend. ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:25:44 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/ugly-christmas-sweater-sweepstakes-25-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/ugly-christmas-sweater-sweepstakes-25-winners.html",
+          "title": "Ugly Christmas Sweater Sweepstakes (25 Winners)",
+          "summary": "Calling all FreebieSharkers, your shot at ugly sweaters and e-gift cards across 25 daily drawings is here, enter once and you’re in for them all! GOOD LUCK! 🎉🎄 The post Ugly Christmas Sweater Sweepstakes (25 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 15:00:32 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-eos-vanilla-cashmere-shea-better-hand-cream-only-3-37-2.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-eos-vanilla-cashmere-shea-better-hand-cream-only-3-37-2.html",
+          "title": "Amazon: eos Vanilla Cashmere Shea Better Hand Cream – Only $3.37",
+          "summary": "Stock up on soft hands for less: eos Vanilla Cashmere Hand Cream is as low as $2.97 shipped on Amazon right now! 🙌 The post Amazon: eos Vanilla Cashmere Shea Better Hand Cream – Only $3.37 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 14:39:02 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/scooters-coffee-pack-your-baggage-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/scooters-coffee-pack-your-baggage-sweepstakes.html",
+          "title": "Scooter’s Coffee “Pack Your Baggage” Sweepstakes",
+          "summary": "Imagine ringing in the new year on a dream vacation, all covered by a $6,000 travel credit you could win. GOOD LUCK! 🎉✈️ The post Scooter’s Coffee “Pack Your Baggage” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 14:30:47 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/bird-buddy-the-angry-birds-movie-3-sweepstakes-100-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/bird-buddy-the-angry-birds-movie-3-sweepstakes-100-winners.html",
+          "title": "Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners)",
+          "summary": "Imagine winning four Fandango movie tickets to see The Angry Birds Movie 3 in theaters, enter now for your shot! GOOD LUCK! 🎉🎬 The post Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 14:00:32 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/dhl-santa-on-ice-santa-clues-sweepstakes-6-winners.html",
           "url": "https://www.freebieshark.com/2026/12/dhl-santa-on-ice-santa-clues-sweepstakes-6-winners.html",
           "title": "DHL “Santa On Ice Santa Clues” Sweepstakes (6 Winners)",
@@ -717,54 +765,6 @@
           "title": "T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only)",
           "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 15 Dec 2026 11:26:09 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/grown-in-idaho-season-of-giving-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/grown-in-idaho-season-of-giving-sweepstakes.html",
-          "title": "Grown In Idaho “Season of Giving” Sweepstakes",
-          "summary": "The holidays just got crispier with a shot at two air fryers and a year of fries! GOOD LUCK! 🎉🍟 The post Grown In Idaho “Season of Giving” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 02:31:58 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/steve-vai-satchvai-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/steve-vai-satchvai-sweepstakes.html",
-          "title": "Steve Vai “SatchVai” Sweepstakes",
-          "summary": "Imagine hanging that signed Ibanez JEM7VPWH on your wall, one winner gets their shot at this incredible prize. GOOD LUCK! 🎉🎸 The post Steve Vai “SatchVai” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 00:00:05 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/lotus-biscoff-holiday-bundle-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/lotus-biscoff-holiday-bundle-instagram-giveaway.html",
-          "title": "Lotus Biscoff “Holiday Bundle” Instagram Giveaway",
-          "summary": "Imagine winning a Biscoff holiday bundle full of cookies, cookie butter, and merch, enter now for your shot! GOOD LUCK! 🎉 The post Lotus Biscoff “Holiday Bundle” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 23:16:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/nerdwallet-start-their-future-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/nerdwallet-start-their-future-sweepstakes.html",
-          "title": "NerdWallet “Start Their Future” Sweepstakes",
-          "summary": "A $5,000 prize could change everything for your family’s future. GOOD LUCK! 🎉💰 The post NerdWallet “Start Their Future” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 14 Dec 2026 23:00:05 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
