@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:10:26.732Z",
+  "generatedAt": "2026-12-16T19:10:28.457Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -102,6 +102,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989190",
+          "url": "https://www.ozbargain.com.au/node/989190",
+          "title": "½ Price: Arnott’s Shapes Crackers 160-190g $2.00 @ Woolworths + 87 More",
+          "summary": "Woolworths catalogue is now available though their website is still down. Buy Shapes now so you have your snacks ready for Christmas. Catalogue Half-Price Report - 2026-12-16 Valid from Wed 16 … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:04:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989180",
           "url": "https://www.ozbargain.com.au/node/989180",
           "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
@@ -162,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989144",
+          "url": "https://www.ozbargain.com.au/node/989144",
+          "title": "15% off $50, $70, $100 and $250 Event Cinemas eGift Cards for Cinebuzz Members @ Event Cinemas (Free Membership Required)",
+          "summary": "Must Be A Cinebuzz Member ( Free to sign up ) Applies to $50, $70, $100 & $250 Digital Gift Cards On PROMOTIONAL PAGE ONLY Gift Cards Expire 31st December 2027 For a limited time only Cinebuzz … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 11:39:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989143",
           "url": "https://www.ozbargain.com.au/node/989143",
           "title": "Google Pixel 11 Pro XL 256GB $1439 Delivered @ OzMobiles (Price Beat $1367.05 @ Officeworks)",
@@ -215,30 +239,6 @@
           "title": "RENPHO Digital Bathroom Scale for Body Weight $25.99 (RRP $101.58) + Delivery ($0 Prime/$59 Spend) @ Renpho via Amazon AU",
           "summary": "Features: CONSISTENT ACCURACY & PRECISION — Equipped with 4 high-precision sensors, this digital bathroom scale delivers trustworthy measurements with a fine 50g (0.1lb) graduation … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 08:35:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989112",
-          "url": "https://www.ozbargain.com.au/node/989112",
-          "title": "Coles Mobile 35GB (70GB First 3 Recharges) 28-Day Prepaid Starter Pack $10 Delivered or In-Store (Ongoing $30/28-Day) @ Coles",
-          "summary": "Coles Mobile 70GB for 3 Recharges 28 Day Prepaid Starter Pack $10 (was $30) In the current cattledog so in-store as well. Unlimited standard national talk & text. 70GB Data for first 3 … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 07:11:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989111",
-          "url": "https://www.ozbargain.com.au/node/989111",
-          "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
-          "summary": "Both Aspyr ports of BioWare's classic Star Wars RPGs are 60% off on the Google Play Store. Game Was Now Star Wars: KOTOR $16.99 $6.80 Star Wars: KOTOR II $24.99 … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 07:06:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/eddie-merlots-copper-cane-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/eddie-merlots-copper-cane-holiday-sweepstakes.html",
+          "title": "Eddie Merlot’s “Copper Cane Holiday” Sweepstakes",
+          "summary": "One lucky winner will score a $1,000 Eddie Merlot's gift card this holiday season. GOOD LUCK! 🎉🍴 The post Eddie Merlot’s “Copper Cane Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 17:00:05 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/culvers-12-days-of-culvers-sweepstakes-select-states.html",
           "url": "https://www.freebieshark.com/2026/12/culvers-12-days-of-culvers-sweepstakes-select-states.html",
@@ -753,18 +765,6 @@
           "title": "Caraway Home “12 Days” Instagram Giveaway (12 Winners)",
           "summary": "Imagine unboxing Caraway cookware, a LoveSac sofa, and more just in time for the holidays, enter for your shot at one of 12 prize packages! GOOD LUCK! 🎉 The post Caraway Home “12 Days” Instagram Giveaway (12 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 15 Dec 2026 14:40:41 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/breckenridge-distillery-broncos-holiday-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/breckenridge-distillery-broncos-holiday-sweepstakes.html",
-          "title": "Breckenridge Distillery “Broncos Holiday” Sweepstakes",
-          "summary": "Imagine winning an autographed Broncos football, Broncos Bourbon, and a Camp Chef carving set just in time for the holidays! GOOD LUCK! 🎉🏈 The post Breckenridge Distillery “Broncos Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 14:00:12 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
