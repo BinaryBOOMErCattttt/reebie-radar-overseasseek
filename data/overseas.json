@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-16T13:05:17.119Z",
+  "generatedAt": "2026-12-16T13:10:23.849Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989243",
+          "url": "https://www.ozbargain.com.au/node/989243",
+          "title": "Free Hungry Jack's Cheeseburger (in-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 13) @Hungry Jack's App",
+          "summary": "ㅤ Why jump through hoops (pun intended) just to get a free cheeseburger? TL;DR - just give me the damn link for my free NBL cheeseburger voucher. Here's the direct link for those who have … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 23:42:45 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989237",
           "url": "https://www.ozbargain.com.au/node/989237",
@@ -71,18 +83,6 @@
           "title": "Obsbot Meet 2 $166.25 Delivered @ Mobileciti",
           "summary": "My very old (easily over 10 years old) Logitech webcam has been playing up all year but its getting really bad so decided to upgrade so I can start 2027 sharp. Did some research and discovered that … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 17:27:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989197",
-          "url": "https://www.ozbargain.com.au/node/989197",
-          "title": "$20 off Minimum $50 Spend @ Spotlight (VIP Membership Required)",
-          "summary": "posted back in September. https://www.ozbargain.com.au/node/800994 check your spam folder guys. have to be a member just got this pretty good for low minimum spend. ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 17:25:44 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
