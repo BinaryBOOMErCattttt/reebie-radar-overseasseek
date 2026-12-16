@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-16T15:10:28.716Z",
+  "generatedAt": "2026-12-16T17:10:26.732Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989249",
+          "url": "https://www.ozbargain.com.au/node/989249",
+          "title": "The Good Guys: 15% Cashback (Uncapped, Many Exclusions Apply) @ ShopBack",
+          "summary": "Exclusions You won't get Cashback on: ASKO, Miele, AEG, Neff, Bertazzoni, La Germania, FFalcon, Loewe and Apple Playstation 5, Playstation 5 Digital Edition and Xbox Series X 1TB Nintendo Switch … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 01:19:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989243",
           "url": "https://www.ozbargain.com.au/node/989243",
@@ -78,18 +90,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989197",
-          "url": "https://www.ozbargain.com.au/node/989197",
-          "title": "$20 off Minimum $50 Spend @ Spotlight (VIP Membership Required)",
-          "summary": "posted back in September. https://www.ozbargain.com.au/node/800994 check your spam folder guys. have to be a member just got this pretty good for low minimum spend. ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 17:25:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989196",
           "url": "https://www.ozbargain.com.au/node/989196",
           "title": "[VIC] Smoked Salmon Fillets $15.99/kg, MB5+ Oishi Wagyu Porterhouse Portions $57.99/kg @ Tip Top Meats (Laverton North, Eltham)",
@@ -152,8 +152,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989145",
           "url": "https://www.ozbargain.com.au/node/989145",
-          "title": "AMD Ryzen 7 5700X AM4 Processor $214 (RRP $299) Delivered / VIC, SA C&C @ Centre Com",
-          "summary": "The Price is $219 but the coupon it is $214. This is the Cheapest I have seen the 5700x in Australia. Free Shipping except for WA, NT. First time posting a Deal. ]]>",
+          "title": "AMD Ryzen 7 5700x AM4 Processor Was $214 Now $244 (RRP $299) Delivered / VIC, SA C&C @ Centre Com",
+          "summary": "The Price is $219 but the coupon it is $214. This is the Cheapest I have seen the 5700x in Australia. Free Shipping except for WA, NT. First time posting a Deal. The Price has gone up to $244 Now. ]]>",
           "publishedAt": "Wed, 16 Dec 2026 11:42:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/culvers-12-days-of-culvers-sweepstakes-select-states.html",
+          "url": "https://www.freebieshark.com/2026/12/culvers-12-days-of-culvers-sweepstakes-select-states.html",
+          "title": "Culver’s “12 Days of Culver’s” Sweepstakes (Select States)",
+          "summary": "Calling all FreebieSharkers, your shot at cozy Culver’s holiday gear is here with 60 winners total! GOOD LUCK! 🎉🧣 The post Culver’s “12 Days of Culver’s” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 16:00:45 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-artika-142-piece-sewing-kit-only-4-75.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-artika-142-piece-sewing-kit-only-4-75.html",
+          "title": "Amazon: Artika 142-Piece Sewing Kit – Only $4.75",
+          "summary": "This 142-piece travel sewing kit is only $4.75 on Amazon right now, down from $9.99! 🧵 The post Amazon: Artika 142-Piece Sewing Kit – Only $4.75 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 15:39:02 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/foo-fighters-holiday-sweepstakes-25-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/foo-fighters-holiday-sweepstakes-25-winners.html",
+          "title": "Foo Fighters “Holiday” Sweepstakes (25 Winners)",
+          "summary": "A piece of exclusive Foo Fighters merch could be yours this holiday season, with 25 winners total! GOOD LUCK! 🎉🎸 The post Foo Fighters “Holiday” Sweepstakes (25 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 15:30:59 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/ugly-christmas-sweater-sweepstakes-25-winners.html",
           "url": "https://www.freebieshark.com/2026/12/ugly-christmas-sweater-sweepstakes-25-winners.html",
           "title": "Ugly Christmas Sweater Sweepstakes (25 Winners)",
@@ -729,42 +765,6 @@
           "title": "Breckenridge Distillery “Broncos Holiday” Sweepstakes",
           "summary": "Imagine winning an autographed Broncos football, Broncos Bourbon, and a Camp Chef carving set just in time for the holidays! GOOD LUCK! 🎉🏈 The post Breckenridge Distillery “Broncos Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 15 Dec 2026 14:00:12 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/kendra-scott-longhorn-loyalty-sweepstakes-34-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/kendra-scott-longhorn-loyalty-sweepstakes-34-winners.html",
-          "title": "Kendra Scott “Longhorn Loyalty” Sweepstakes (34 Winners)",
-          "summary": "Don’t miss your chance at game tickets, field experiences, and Kendra Scott jewelry across 34 winners! GOOD LUCK! 🎉🏈 The post Kendra Scott “Longhorn Loyalty” Sweepstakes (34 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 13:00:12 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals.html",
-          "title": "Amazon: 5 Subscribe & Save Deals",
-          "summary": "5 hot Amazon deals live right now, from Pringles at 34 cents a cup to Neutrogena wipes at $2.24 a pack! 🛒 The post Amazon: 5 Subscribe & Save Deals appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 12:23:03 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fuzzy-socks-at-t-mobile-stores-more-today-only.html",
-          "url": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fuzzy-socks-at-t-mobile-stores-more-today-only.html",
-          "title": "T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only)",
-          "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: FREE Fuzzy Socks at T-Mobile Stores + More (Today Only) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 11:26:09 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
@@ -1014,6 +1014,21 @@
             "source": "gamerpower",
             "worth": "$4.99",
             "platforms": "PC, DRM-Free"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+          "title": "MOLOKAUST (itch.io) Giveaway",
+          "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+          "publishedAt": "2026-10-28 16:45:37",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$10.00",
+            "platforms": "PC, Itch.io, DRM-Free"
           }
         },
         {
@@ -1359,21 +1374,6 @@
             "source": "gamerpower",
             "worth": "$9.99",
             "platforms": "PC, Steam"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
-          "url": "https://www.gamerpower.com/open/star-trek-online-corruption-gift-pack-key-giveaway",
-          "title": "Star Trek Online: Corruption Gift Pack Key Giveaway",
-          "summary": "Claim your free Star Trek Online: Corruption Gift Pack Key and unlock free in-game items, including 1 Terran Empire Odyssey Outfit, 1 Elite Services Pack, and 1 Small XP Boost. Please note that 5 ARP (Arena Reward Points) are required to claim this key.",
-          "publishedAt": "2026-03-03 12:22:02",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69a718ba231fc.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC"
           }
         }
       ]
