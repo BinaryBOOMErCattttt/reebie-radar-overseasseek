@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-15T23:10:20.463Z",
+  "generatedAt": "2026-12-16T01:10:22.679Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989145",
+          "url": "https://www.ozbargain.com.au/node/989145",
+          "title": "AMD Ryzen 7 5700X AM4 Processor $214 (RRP $299) Delivered @ Centre Com",
+          "summary": "The Price is $219 but the coupon it is $214. This is the Cheapest I have seen the 5700x in Australia. Free Shipping except for WA, NT. First time posting a Deal. ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 11:42:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989128",
+          "url": "https://www.ozbargain.com.au/node/989128",
+          "title": "[PC, Epic] Free - Courier of the Dead @ Epic Games",
+          "summary": "Another free game from Epic Games (not part of the weekly free games), available from Wed 16 Dec 10:00 AM AEDT until Mon 4 Jan 10:00 AM AEDT (Sydney time). Courier of the Dead - Check-out - Store A … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 10:02:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989121",
           "url": "https://www.ozbargain.com.au/node/989121",
-          "title": "RENPHO Digital Bathroom Scale for Body Weight, High Precision in… $25.99 (RRP $101.58) +Delivery ($0 Prime/$59 Spend) @ Renpho W",
+          "title": "RENPHO Digital Bathroom Scale for Body Weight $25.99 (RRP $101.58) + Delivery ($0 Prime/$59 Spend) @ Renpho via Amazon AU",
           "summary": "Features: CONSISTENT ACCURACY & PRECISION — Equipped with 4 high-precision sensors, this digital bathroom scale delivers trustworthy measurements with a fine 50g (0.1lb) graduation … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 08:35:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989115",
+          "url": "https://www.ozbargain.com.au/node/989115",
+          "title": "AMD Ryzen 7 5800X3D CPU $449.20 Delivered / NSW C&C @ Mwave",
+          "summary": "For anyone wanting to max out their existing AM4 platform, here's a great deal, these usually go for around $539 normally. If possible, get it in person to avoid Mwave delivery issues. Cheers! ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 07:54:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -23,6 +59,30 @@
           "title": "Coles Mobile 70GB 28-Day Prepaid Starter Pack (Unlimited Calls & Text 15 Countries) $10 Delivered or In-Store (Was $30) @ Coles",
           "summary": "Coles Mobile 70GB 28 Day Prepaid Starter Pack $10 (was $30) In the current cattledog so in-store as well. Unlimited standard national talk & text. 70GB Data Unlimited talk & text to the … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 07:11:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989111",
+          "url": "https://www.ozbargain.com.au/node/989111",
+          "title": "[Android] Star Wars: KOTOR $6.80 (Was $16.99), KOTOR II $10 (Was $24.99) @ Google Play",
+          "summary": "Both Aspyr ports of BioWare's classic Star Wars RPGs are 60% off on the Google Play Store. Game Was Now Star Wars: KOTOR $16.99 $6.80 Star Wars: KOTOR II $24.99 … ]]>",
+          "publishedAt": "Wed, 16 Dec 2026 07:06:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989078",
+          "url": "https://www.ozbargain.com.au/node/989078",
+          "title": "Free Movies with Ads - Misery, Jeepers Creepers 2, The Expendables, Deep Water Horizon & More @ YouTube Movies & TV Channel",
+          "summary": "Youtube have updated their free section into Genres Add it to your favourites because Youtube add and remove movies … ]]>",
+          "publishedAt": "Tue, 15 Dec 2026 22:30:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -71,18 +131,6 @@
           "title": "Uniqlo Unisex Ultra Stretch Sweat & Active Shorts $19.90 (Was $29.90) + Delivery ($0 C&C/ in-Store/ $75 Order) @ Uniqlo",
           "summary": "Was looking for some new pairs for daily house wear that didnt involve me going to Kmart again. Sweat's are cotton, active is Polyester Sweat Active ]]>",
           "publishedAt": "Tue, 15 Dec 2026 19:58:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989056",
-          "url": "https://www.ozbargain.com.au/node/989056",
-          "title": "[Back Order] Apple Mac Mini M6, 16GB RAM, 256GB SSD $1281.55 Delivered @ Mwave",
-          "summary": "Use code at checkout. I’ve successfully price matched this at Officeworks for $1112.97. Not a bad price compared to last years M4 Mac Mini’s $999 RRP. Update: BOXINGDAY code is not valid on back … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 19:29:58 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "High Interest Savings Account 6.55% p.a. Interest on Balance up to $250K for 4 Months (No Hoops, New Customers Only) @ Rabobank",
           "summary": "Another 0.15% increase from Rabo on 15/12/2026 without any move from RBA. Highest honeymoon rate without hoops in the market atm. When you are no longer a new customer after 4 months, you should … ]]>",
           "publishedAt": "Tue, 15 Dec 2026 14:12:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988998",
-          "url": "https://www.ozbargain.com.au/node/988998",
-          "title": "8 Pieces Wicked Boneless for $8.95 Pickup @ KFC (Online/App Order Required)",
-          "summary": "Repeat of last week's deal, 8 Wicked Boneless for $8.95 for Wicked Wednesday at KFC. Valid for app/online pickup orders until 10pm. ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 13:58:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988988",
-          "url": "https://www.ozbargain.com.au/node/988988",
-          "title": "Gaming PC: Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB RAM, 1TB SSD $1699 + Free RiTONA Hoodie & Stand + $40 Del (VIC C&C) @ Radium PCs",
-          "summary": "Hi all, Gabriel here. I run Radium PCs, so this is a post. This one is built around Palit's RiTONA edition RTX 5060 Ti 8GB, a white two-fan card with a full-colour RiTONA backplate, in our … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 12:59:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988986",
-          "url": "https://www.ozbargain.com.au/node/988986",
-          "title": "Free 'Beach Passport' Training Course + 150 Qantas Points for Completion @ Surf Life Saving Australia",
-          "summary": "This is back for another year Qantas Partners with Surf Life Saving Australia to Promote Beach Safety Qantas has announced an exciting four-year partnership with Surf Life Saving Australia (SLSA), … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 12:48:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/988985",
-          "url": "https://www.ozbargain.com.au/node/988985",
-          "title": "Claude Duet US$500/Week Promotional Credit for Eligible Paid Pro, Max, Ultra & Team Plans Until 8 Jan 2027 @ Claude",
-          "summary": "My AI gets US$500 a week to hunt price errors. I just tap approve 😂 What is Claude Duet? It is Anthropic's proactive AI agent app, separate from regular Claude chat. It can run scheduled … ]]>",
-          "publishedAt": "Tue, 15 Dec 2026 12:48:47 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -776,6 +776,21 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+          "title": "Courier of the Dead (Epic Games) Giveaway",
+          "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+          "publishedAt": "2026-12-15 18:42:05",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$6.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
@@ -1355,21 +1370,6 @@
           "kindHint": "freebie",
           "categoryHint": "game",
           "imageUrl": "https://www.gamerpower.com/offers/1b/69a718ba231fc.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
-          "url": "https://www.gamerpower.com/open/blade-and-soul-neo-anniversary-weapon-skin-key-giveaway",
-          "title": "Blade and Soul NEO Anniversary Weapon Skin Key Giveaway",
-          "summary": "Claim your free Blade and Soul NEO Anniversary Weapon Skin Key to unlock a Hot Pink Illusion Weapon Chest and one Character Alteration Voucher. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
-          "publishedAt": "2026-02-25 12:08:14",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/699f2c7ebf7f6.jpg",
           "raw": {
             "source": "gamerpower",
             "worth": "N/A",
