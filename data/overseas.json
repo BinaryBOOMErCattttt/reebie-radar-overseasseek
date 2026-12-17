@@ -1,10 +1,70 @@
 {
-  "generatedAt": "2026-12-17T03:10:21.354Z",
+  "generatedAt": "2026-12-17T05:10:20.269Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989355",
+          "url": "https://www.ozbargain.com.au/node/989355",
+          "title": "$0.10 Bonus Cashback for Checking in to SharkNinja @ ShopBack App",
+          "summary": "Check in on the Quests page > Just browse, get rewarded. The reward must be manually claimed. ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 15:35:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989353",
+          "url": "https://www.ozbargain.com.au/node/989353",
+          "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon @ LG Education Store",
+          "summary": "Found a decent deal on the 2026 LG C6 77\" OLED directly from LG Australia by stacking the Education Store pricing with the 10% LG 32nd Anniversary Quiz coupon. Price breakdown: RRP: … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 15:18:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989352",
+          "url": "https://www.ozbargain.com.au/node/989352",
+          "title": "[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU",
+          "summary": "Good price. Laphroaig is the world's most richly flavoured Scotch Whisky, providing the most distinctive and rewarding malt whisky experience. Mod Edit: Temporarily out of stock. Available on … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 14:59:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989350",
+          "url": "https://www.ozbargain.com.au/node/989350",
+          "title": "[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam",
+          "summary": "Dark Hill Museum of Death is a journey through a virtual museum where uniquely themed exhibits are unlocked by solving puzzles. Never opened to the public, the museum's secrets are yours to … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 14:39:15 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989340",
+          "url": "https://www.ozbargain.com.au/node/989340",
+          "title": "Nintendo Switch 2 Console $649 Delivered @ Amazon AU (Excl. NT)",
+          "summary": "Was looking for one of these last night for my husband to be able to play the new Tomb Raider game in the new year and saw they were $679 at both Amazon and Officeworks yesterday. Looks like Amazon … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 13:29:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989338",
           "url": "https://www.ozbargain.com.au/node/989338",
@@ -114,30 +174,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989275",
-          "url": "https://www.ozbargain.com.au/node/989275",
-          "title": "[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "$12 cheaper than last month's $59 Black Friday deal. Includes: Diablo IV base game, Vessel of Hatred Standard Edition, and Lord of Hatred Standard Edition. Code in box. Diablo IV is the … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 08:06:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989271",
-          "url": "https://www.ozbargain.com.au/node/989271",
-          "title": "Catan New Energies $29 (RRP $70) + $9 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
-          "summary": "$6 cheaper than the popular $35 deal in September. It’s the 21st Century and Catan is at a crossroads. Long gone is the agrarian society of the island’s Viking ancestors. Today’s Catanians … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 07:36:22 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989259",
           "url": "https://www.ozbargain.com.au/node/989259",
           "title": "Shokz OpenRun Bone Conduction Sport Headphones $129 Delivered @ Shokz",
@@ -186,18 +222,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989226",
-          "url": "https://www.ozbargain.com.au/node/989226",
-          "title": "Final Audio UX 3000 SV Over Ear Noise Canceling Headphones $149 Delivered @ Addicted to Audio AU",
-          "summary": "I got these in my Japan trip. The discounted price at A2A is pretty sweet for these great headphones. They are the V2 of the UX 3000. Considering the audiophile brand, it is obvious the main … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 21:07:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989219",
           "url": "https://www.ozbargain.com.au/node/989219",
           "title": "[VIC, TAS] Receive $10 off When You Spend $20 or More in One Transaction @ Nando's (App Only, PERi Perks Members)",
@@ -215,30 +239,6 @@
           "title": "2,000 Bonus Flybuys Points (Worth $10) on $100 & $250 Coles Mastercard Gift Card ($5 & $7 Fees Apply), $100 Google Play @ Coles",
           "summary": "Full credit to GCDB Hot 3 day offer at Coles for next week's gift card deal! Limit 5 Gift Cards per Flybuys account. Offer valid from 25/12/26 26/12/26 to 29/12/26 and only available in … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 18:00:11 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989198",
-          "url": "https://www.ozbargain.com.au/node/989198",
-          "title": "OBSBOT Meet 2 AI-Powered 4K Webcam - Space Grey $166.25 Delivered @ Mobileciti",
-          "summary": "My very old (easily over 10 years old) Logitech webcam has been playing up all year but its getting really bad so decided to upgrade so I can start 2027 sharp. Did some research and discovered that … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 17:27:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989180",
-          "url": "https://www.ozbargain.com.au/node/989180",
-          "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
-          "summary": "The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, Apple, Myer, Bunnings, HM and more! The … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 16:35:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
