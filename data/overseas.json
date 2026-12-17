@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-17T01:10:22.397Z",
+  "generatedAt": "2026-12-17T02:08:23.271Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989327",
+          "url": "https://www.ozbargain.com.au/node/989327",
+          "title": "HP OmniBook 5 Laptop 14\" 2K OLED Intel 5 320 16GB 512GB SSD $899.20 Delivered @ HP eBay",
+          "summary": "Item specifics Condition Brand New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging … Read moreabout the condition Brand OmniBook Screen Size … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 12:21:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989321",
+          "url": "https://www.ozbargain.com.au/node/989321",
+          "title": "HP Omen Gaming Laptop 14\" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay",
+          "summary": "HP Omen Gaming Laptop 14\" allegedly down from 8,199.00. HP has it for 4,499.00 Intel® Core™ Ultra 9 285H processor Windows 11 Home 14\" diagonal, 3K (2880 x 1800), OLED, 48-120 Hz, 0.2 … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 11:48:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989319",
           "url": "https://www.ozbargain.com.au/node/989319",
           "title": "[NSW, WA] 2 or 4 Free Tickets to Select Matches at The United Cup 2026 + $6 Per Ticket Booking Fee @ Show Film First",
           "summary": "The United Cup returns to Perth & Sydney in 2027! Bringing 18 countries together in a mixed-teams tennis competition, teams will compete in a round-robin format before advancing to finals. Each … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 11:37:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989316",
+          "url": "https://www.ozbargain.com.au/node/989316",
+          "title": "PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi",
+          "summary": "JB has dropped the price of the Sony DualSense controller to $79. As part of the End of Year Madness sale. Some different colours available actually currently 8 of them. Especially good if you have … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 11:29:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -35,18 +71,6 @@
           "title": "Head Radical TEAM15 Raw Carbon Pickleball Paddle $49 + Delivery ($0 C&C/In-Store) @ Kmart",
           "summary": "Spotted the HEAD Radical TEAM15 pickleball paddle on clearance at Kmart for just $49. This is the 2026 Radical TEAM15 featuring: Micro-forged T700 raw carbon hitting surface 15mm polypropylene … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 10:37:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989301",
-          "url": "https://www.ozbargain.com.au/node/989301",
-          "title": "50% off Jayo J1 FilaDryer Set $38.50, Additional Storage Box $20 + Shipping (Free over ~ $78 Ex. WA) @ Jayo",
-          "summary": "Get 50% off the JAYO J1 FilaDryer with code J1FLASH50 Applies to all sub-listings. Make sure to select Australia as your shipping destination. Free shipping on orders of US$50 (approx. A$78) or … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 09:57:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -210,35 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989196",
-          "url": "https://www.ozbargain.com.au/node/989196",
-          "title": "[VIC] Smoked Salmon Fillets $15.99/kg, MB5+ Oishi Wagyu Porterhouse Portions $57.99/kg @ Tip Top Meats (Laverton North, Eltham)",
-          "summary": "Good Afternoon Team, Plenty happening in store this weekend with Christmas just around the corner. Smoked Salmon Fillets $15.99/kg Oishi Wagyu MB5+ Porterhouse Portions $57.99/kg Our Oishi Wagyu … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 17:18:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989180",
           "url": "https://www.ozbargain.com.au/node/989180",
           "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
           "summary": "The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, Apple, Myer, Bunnings, HM and more! The … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 16:35:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989160",
-          "url": "https://www.ozbargain.com.au/node/989160",
-          "title": "Australian VPN 10% off for Life: 3 Months $2.70, 1 Year $10.80 (New Customers) @ VPN Club",
-          "summary": "Associated: I own and run VPN Club. VPN Club is now on the App Store. Our iPhone, iPad, Apple TV and Mac apps went live in November. THE DEAL (new customers, until 3 January, Australian … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 14:44:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
