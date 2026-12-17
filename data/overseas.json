@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-17T21:10:23.104Z",
+  "generatedAt": "2026-12-17T21:42:54.422Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989425",
+          "url": "https://www.ozbargain.com.au/node/989425",
+          "title": "PlayStation 5 DualSense Wireless Controllers $69 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys / $73.99 Del @ Amazon",
+          "summary": "Down to $89 for Boxing Day, click the blue 'Pay Less' bubble then ask for the best price to get it for $69. Repeat of Black Friday price. Beats the $79 JB Boxing Day deal. Price beat … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 06:52:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989422",
           "url": "https://www.ozbargain.com.au/node/989422",
           "title": "[PC, Steam] Free - Train Simulator Classic & The Holiday Express DLC @ Steam",
           "summary": "Claiming the DLC also adds the paid base game to your account. Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 05:40:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989421",
+          "url": "https://www.ozbargain.com.au/node/989421",
+          "title": "[Switch] Boomerang Fu $11.25, Golf Story $2.25, Ys Origin $3, Streets of Rage 4 $7.50, Trine: UC $8.99 @ Nintendo eShop",
+          "summary": "Boomerang Fu Golf Story Ys Origin Streets of Rage 4 Trine: Ultimate Collection ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 05:20:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "PlayStation 5 DualSense Wireless Controllers $79 + Delivery ($0 C&C/In-store) @ JB Hi-Fi",
           "summary": "JB has dropped the price of the Sony DualSense controller to $79. As part of the End of Year Madness sale. Some different colours available actually currently 8 of them. Especially good if you have … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 11:29:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989312",
-          "url": "https://www.ozbargain.com.au/node/989312",
-          "title": "Dell XPS 13 13.4\" Laptop: Intel Core 5, 16GB RAM, 512GB SSD $1249 ($1239 Price Check) + Delivery (C&C/ in-Store) @ The Good Guys",
-          "summary": "15% cashback from SB Eligible Purchase Amount $1,135.45 15% Cashback $170.32 Effective delivered price: $1,075.68 C&C has another $15 discount, but few stores have stock in VIC. The XPS 13 … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 10:37:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989311",
-          "url": "https://www.ozbargain.com.au/node/989311",
-          "title": "Head Radical TEAM15 Raw Carbon Pickleball Paddle $49 + Delivery ($0 C&C/In-Store) @ Kmart",
-          "summary": "Spotted the HEAD Radical TEAM15 pickleball paddle on clearance at Kmart for just $49. This is the 2026 Radical TEAM15 featuring: Micro-forged T700 raw carbon hitting surface 15mm polypropylene … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 10:37:30 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
