@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-17T11:10:24.182Z",
+  "generatedAt": "2026-12-17T13:10:22.293Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989396",
+          "url": "https://www.ozbargain.com.au/node/989396",
+          "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
+          "summary": "Saw Arctel's comment and asked them more about it. Here's the promo advert. Essentially you pay $79.99 per month (if you BYO modem) for the 500/50 plan (FTTP or HFC) or $84.99 per month … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 20:47:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989383",
           "url": "https://www.ozbargain.com.au/node/989383",
@@ -232,24 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989249",
-          "url": "https://www.ozbargain.com.au/node/989249",
-          "title": "The Good Guys: 15% Cashback (Uncapped, Many Exclusions Apply) @ ShopBack",
-          "summary": "Exclusions You won't get Cashback on: ASKO, Miele, AEG, Neff, Bertazzoni, La Germania, FFalcon, Loewe and Apple Playstation 5, Playstation 5 Digital Edition and Xbox Series X 1TB Nintendo Switch … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 01:19:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/i-disagree-with-jarland-from-mxroute/",
+          "url": "https://lowendbox.com/blog/i-disagree-with-jarland-from-mxroute/",
+          "title": "I Disagree with Jarland from MXroute",
+          "summary": "Jar of MXroute wrote a blog post on communicating. I completely disagree with it. The post I Disagree with Jarland from MXroute appeared first on LowEndBox . ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 12:00:44 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
           "url": "https://lowendbox.com/blog/bonus-code-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more-from-racknerd-get-a-1gb-vps-for-only-21-99-year/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/",
-          "url": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/",
-          "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
-          "summary": "RackNerd's amazing offers - and giveaways - from Black Friday are still available. Don't miss out! The post [CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 15:00:13 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-stuffing-mix-only-0-70.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-stuffing-mix-only-0-70.html",
+          "title": "Amazon: Amazon Grocery Stuffing Mix – Only $0.70",
+          "summary": "Grab this Amazon Grocery Turkey Flavor Stuffing Mix for as little as 60¢ shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🛒 The post Amazon: Amazon Grocery Stuffing Mix – Only $0.70 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 11:38:45 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
           "url": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
@@ -753,18 +765,6 @@
           "title": "Scooter’s Coffee “Pack Your Baggage” Sweepstakes",
           "summary": "Imagine ringing in the new year on a dream vacation, all covered by a $6,000 travel credit you could win. GOOD LUCK! 🎉✈️ The post Scooter’s Coffee “Pack Your Baggage” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 16 Dec 2026 14:30:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bird-buddy-the-angry-birds-movie-3-sweepstakes-100-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/bird-buddy-the-angry-birds-movie-3-sweepstakes-100-winners.html",
-          "title": "Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners)",
-          "summary": "Imagine winning four Fandango movie tickets to see The Angry Birds Movie 3 in theaters, enter now for your shot! GOOD LUCK! 🎉🎬 The post Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 14:00:32 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
