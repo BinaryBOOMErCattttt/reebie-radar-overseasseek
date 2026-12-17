@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T02:08:23.271Z",
+  "generatedAt": "2026-12-17T03:10:21.354Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/989327",
-          "url": "https://www.ozbargain.com.au/node/989327",
-          "title": "HP OmniBook 5 Laptop 14\" 2K OLED Intel 5 320 16GB 512GB SSD $899.20 Delivered @ HP eBay",
-          "summary": "Item specifics Condition Brand New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging … Read moreabout the condition Brand OmniBook Screen Size … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 12:21:55 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989338",
+          "url": "https://www.ozbargain.com.au/node/989338",
+          "title": "HP OMEN 35L Gaming Desktop: Intel Ultra 7 270K, 32GB RAM, 2TB SSD, RTX 5080 $4399 Delivered @ HP eBay",
+          "summary": "For those who missed out last time. Not as good as that Ultra 285K/64GB deal, but we can’t all be winners HyperX OMEN 35L Gaming Desktop Intel Ultra 7 270K 32GB 2TB SSD RTX 5080 ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 13:23:45 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -18,11 +18,35 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989321",
-          "url": "https://www.ozbargain.com.au/node/989321",
-          "title": "HP Omen Gaming Laptop 14\" 3K OLED Intel Ultra 9 285H 64GB 1TB SSD RTX 5070 $3499.20 Delivered @ HP eBay",
-          "summary": "HP Omen Gaming Laptop 14\" allegedly down from 8,199.00. HP has it for 4,499.00 Intel® Core™ Ultra 9 285H processor Windows 11 Home 14\" diagonal, 3K (2880 x 1800), OLED, 48-120 Hz, 0.2 … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 11:48:09 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989336",
+          "url": "https://www.ozbargain.com.au/node/989336",
+          "title": "nbn FTTP, HFC, FTTN/C to FTTP 500/50 $69/M for 12 Months | OptiComm 500/50 $73/M for 12 Months (New & Moving Customers) @ Origin",
+          "summary": "For those that prefer 12 month nbn and OptiComm deals. Download/Upload Speed Promo Price Technology 500/50 $69/month for 12 months nbn FTTP, HFC and homes changing from nbn … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 13:15:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989330",
+          "url": "https://www.ozbargain.com.au/node/989330",
+          "title": "[Android] Wreckfest - Demolition Racing $0.15, Titan Quest $0.15, Chicken Police - Paint it RED! $0.15 @ Google Play",
+          "summary": "Wreckfest - Demolition Racing 🏁 Wreckfest is jam-packed with upgrade and customization options. Whether you are preparing for your next demolition derby with reinforced bumpers, roll cages, … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 12:48:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989327",
+          "url": "https://www.ozbargain.com.au/node/989327",
+          "title": "HP OmniBook 5 14\" 2K OLED Laptop: Intel Core 5 320, 16GB RAM, 512GB SSD, Intel iGPU $899.20 Delivered @ HP eBay",
+          "summary": "Item specifics Condition Brand New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging … Read moreabout the condition Brand OmniBook Screen Size … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 12:21:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -90,18 +114,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989299",
-          "url": "https://www.ozbargain.com.au/node/989299",
-          "title": "[PS5] SAROS $44 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU | + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "Amazon https://www.amazon.com.au/dp/B0G62RSTWB JB Hi Fi https://www.jbhifi.com.au/products/playstation-5-saros?s Features: Explore the haunting and ever-changing world of Carcosa as it … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 09:36:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989275",
           "url": "https://www.ozbargain.com.au/node/989275",
           "title": "[Switch 2] Diablo IV: Age of Hatred Collection $47 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
@@ -143,18 +155,6 @@
           "title": "The Good Guys: 15% Cashback (Uncapped, Many Exclusions Apply) @ ShopBack",
           "summary": "Exclusions You won't get Cashback on: ASKO, Miele, AEG, Neff, Bertazzoni, La Germania, FFalcon, Loewe and Apple Playstation 5, Playstation 5 Digital Edition and Xbox Series X 1TB Nintendo Switch … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 01:19:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989248",
-          "url": "https://www.ozbargain.com.au/node/989248",
-          "title": "Garmin Epix Pro (Gen 2) Sapphire Edition 51mm Carbon Grey DLC Titanium with Black Band $878 + $8 Shipping @ JB Hi-Fi",
-          "summary": "Possibly a good deal for someone looking for a 51mm Garmin with AMOLED screen. Very similar hardware to the Fenix 8, just missing the Dive rating and speaker/microphone, along with not having the … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 01:16:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,18 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
+          "url": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
+          "title": "TÖST “America’s Worst Host” Contest",
+          "summary": "Enter once for your shot at a $250 Amazon gift card, bubbly TÖST beverages, and a host redemption kit just in time for the holidays! GOOD LUCK! 🎉🍾 The post TÖST “America’s Worst Host” Contest appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 02:27:58 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/newegg-arcade-instant-win-game-1200-winners.html",
           "url": "https://www.freebieshark.com/2026/12/newegg-arcade-instant-win-game-1200-winners.html",
           "title": "Newegg “Arcade” Instant Win Game (1,200 Winners)",
@@ -753,18 +765,6 @@
           "title": "Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners)",
           "summary": "Imagine winning four Fandango movie tickets to see The Angry Birds Movie 3 in theaters, enter now for your shot! GOOD LUCK! 🎉🎬 The post Bird Buddy “The Angry Birds Movie 3” Sweepstakes (100 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 16 Dec 2026 14:00:32 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/dhl-santa-on-ice-santa-clues-sweepstakes-6-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/dhl-santa-on-ice-santa-clues-sweepstakes-6-winners.html",
-          "title": "DHL “Santa On Ice Santa Clues” Sweepstakes (6 Winners)",
-          "summary": "Win a Nintendo Switch with Mario Kart World or one of 5 DHL miniature bobs this holiday season. GOOD LUCK! 🎉🎮 The post DHL “Santa On Ice Santa Clues” Sweepstakes (6 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 13:00:26 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
