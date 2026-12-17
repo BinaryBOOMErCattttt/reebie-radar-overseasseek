@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-17T07:10:19.368Z",
+  "generatedAt": "2026-12-17T09:10:24.508Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989367",
+          "url": "https://www.ozbargain.com.au/node/989367",
+          "title": "Streetwize 26\" E-Bike Shimano 7 Speed 250W Motor 36V 10.4Ah Battery $599 (Pick-Up Only) @ Autobarn",
+          "summary": "Thought this is decent deal Enjoy effortless commuting and recreational riding with the Streetwize 26\" Electric Mountain Bike, featuring a powerful 250W rear hub motor, 36V 10.4Ah lithium-ion … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 17:13:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989364",
           "url": "https://www.ozbargain.com.au/node/989364",
@@ -227,18 +239,6 @@
           "title": "Free Tradie Breakfast from 7-9am Friday @ Bunnings",
           "summary": "Head into your local Bunnings between 7am and 9am Friday the 18th for a free breakfast bbq. (Get your compensation in food for them losing your data) Merry Christmas all Tiktok ]]>",
           "publishedAt": "Wed, 16 Dec 2026 22:03:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989219",
-          "url": "https://www.ozbargain.com.au/node/989219",
-          "title": "[VIC, TAS] Receive $10 off When You Spend $20 or More in One Transaction @ Nando's (App Only, PERi Perks Members)",
-          "summary": "Went to Nandos and the staff gave me these coupons after my meal. Use coupon code FESTIVEFUN at checkout on the PERi Perks App. Details: PERi Perks members only. Enter promo code in Nando's app … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 20:08:36 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
