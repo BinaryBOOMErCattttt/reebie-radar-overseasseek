@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-17T05:10:20.269Z",
+  "generatedAt": "2026-12-17T07:10:19.368Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989364",
+          "url": "https://www.ozbargain.com.au/node/989364",
+          "title": "$25 off $100+ Prezzee Groceries or Fuel Swap Gift Cards When Paying with PayPal @ Prezzee",
+          "summary": "Credit to @Gav Targeted & unique code. Check your email for your code. Spend $100 or more on Grocery and Fuel gift cards and get $25 off with code at checkout. The choice is yours to Pay now … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 16:30:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989360",
+          "url": "https://www.ozbargain.com.au/node/989360",
+          "title": "Tommy Hilfiger Men's Classic Baseball Cap (Multiple Colours) $23.99 (RRP $59.95) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
+          "summary": "Solid last minute gift for a few more guests coming for Christmas. Have gifted the hats before and personally wouldn’t pay the original RRP. Few options in navy, white and black too. ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 16:08:15 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989355",
           "url": "https://www.ozbargain.com.au/node/989355",
@@ -18,11 +42,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989353",
-          "url": "https://www.ozbargain.com.au/node/989353",
-          "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon @ LG Education Store",
-          "summary": "Found a decent deal on the 2026 LG C6 77\" OLED directly from LG Australia by stacking the Education Store pricing with the 10% LG 32nd Anniversary Quiz coupon. Price breakdown: RRP: … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:18:22 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989354",
+          "url": "https://www.ozbargain.com.au/node/989354",
+          "title": "TCL 85\" C8L Premium UHD SQD-Mini LED 4K Google TV $2887 + Delivery ($0 C&C/In-Store) @ Domanye",
+          "summary": "“The TCL C8L delivers a major jump in brightness, dimming precision, HDR impact, and premium audio. It's designed for buyers who want serious home theater performance, top-tier gaming, and … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 15:29:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,11 +54,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989352",
-          "url": "https://www.ozbargain.com.au/node/989352",
-          "title": "[Back Order] Laphroaig 10 Year Old Islay Single Malt Scotch Whiskey 700ml $79.99 Delivered @ Amazon AU",
-          "summary": "Good price. Laphroaig is the world's most richly flavoured Scotch Whisky, providing the most distinctive and rewarding malt whisky experience. Mod Edit: Temporarily out of stock. Available on … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 14:59:30 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989353",
+          "url": "https://www.ozbargain.com.au/node/989353",
+          "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon @ LG Education Store",
+          "summary": "Found a decent deal on the 2026 LG C6 77\" OLED directly from LG Australia by stacking the Education Store pricing with the 10% LG 32nd Anniversary Quiz coupon. Price breakdown: RRP: … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 15:18:22 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -186,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989249",
-          "url": "https://www.ozbargain.com.au/node/989249",
-          "title": "The Good Guys: 15% Cashback (Uncapped, Many Exclusions Apply) @ ShopBack",
-          "summary": "Exclusions You won't get Cashback on: ASKO, Miele, AEG, Neff, Bertazzoni, La Germania, FFalcon, Loewe and Apple Playstation 5, Playstation 5 Digital Edition and Xbox Series X 1TB Nintendo Switch … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 01:19:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989243",
           "url": "https://www.ozbargain.com.au/node/989243",
           "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 13) @ Hungry Jack's",
@@ -227,18 +239,6 @@
           "title": "[VIC, TAS] Receive $10 off When You Spend $20 or More in One Transaction @ Nando's (App Only, PERi Perks Members)",
           "summary": "Went to Nandos and the staff gave me these coupons after my meal. Use coupon code FESTIVEFUN at checkout on the PERi Perks App. Details: PERi Perks members only. Enter promo code in Nando's app … ]]>",
           "publishedAt": "Wed, 16 Dec 2026 20:08:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989204",
-          "url": "https://www.ozbargain.com.au/node/989204",
-          "title": "2,000 Bonus Flybuys Points (Worth $10) on $100 & $250 Coles Mastercard Gift Card ($5 & $7 Fees Apply), $100 Google Play @ Coles",
-          "summary": "Full credit to GCDB Hot 3 day offer at Coles for next week's gift card deal! Limit 5 Gift Cards per Flybuys account. Offer valid from 25/12/26 26/12/26 to 29/12/26 and only available in … ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 18:00:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
