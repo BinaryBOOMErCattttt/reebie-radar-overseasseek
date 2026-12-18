@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:10:30.521Z",
+  "generatedAt": "2026-12-18T20:16:35.845Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -30,6 +30,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989558",
+          "url": "https://www.ozbargain.com.au/node/989558",
+          "title": "[Westpac, StG, BoM, BSA] 3% Bonus Cashback on Amazon (+2% Upsized) & Coles (+3% Upsized from 8am AEDT) Gift Cards @ ShopBack",
+          "summary": "Amazon — $100, $200, $250 and $500 denominations only. Coles — This gift card can only be used in-store. Bonus cashback is calculated based on the amount paid with your linked eligible … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 00:10:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989552",
           "url": "https://www.ozbargain.com.au/node/989552",
           "title": "Gildan T-Shirt 3-Pack (White) $4, A-Shirt Tank Top 10-Pack $5, Regular Leg Boxers 10-Pack $5 + $10 Delivery @ Gildan Brands eBay",
@@ -47,6 +59,18 @@
           "title": "China Eastern Return to China: SYD-Beijing $581, MEL-Nanjing/Xi'an $594, BNE-Shanghai $675, ADL-Qingdao/Wuhan $856 & More @ BTF",
           "summary": "Price drop!! Seeing drops from the last time I posted this, and so here they are! Other cities as well. China Eastern airline guide: China Eastern is a Shanghai-based full-service airline with a … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 22:24:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989542",
+          "url": "https://www.ozbargain.com.au/node/989542",
+          "title": "[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical",
+          "summary": "Get Breathedge for FREE! We’re giving back to our Fanatical fans this festive season! Get a copy of Breathedge FREE as part of GameSpot’s 12 Days of Giftmas. You’ll have to be fast, as … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 21:59:48 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989493",
+          "url": "https://www.ozbargain.com.au/node/989493",
+          "title": "Nothing Phone (4b), White 8GB/128GB $425.52 Delivered @ Amazon UK via AU",
+          "summary": "Features: Capture Every Moment with AI Photography: Capture every moment with confidence using the 50MP main camera featuring Optical Image Stabilisation (OIS) for sharper photos and … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 13:49:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989478",
           "url": "https://www.ozbargain.com.au/node/989478",
           "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
@@ -203,42 +239,6 @@
           "title": "[PC, Steam] Yakuza Kiwami 2 $2.49 @ Steam",
           "summary": "ATL for Yakuza Kiwami 2. Part of the sale on Yakuza series. The first one (Yakuza Kiwami) is an ATL as well. Enjoy ]]>",
           "publishedAt": "Fri, 18 Dec 2026 09:33:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989446",
-          "url": "https://www.ozbargain.com.au/node/989446",
-          "title": "Buy a $100 Gift Card In-Store, Get a Bonus $20 Gift Card (Free Anaconda Club Membership Required) @ Anaconda",
-          "summary": "Bonus $20 Gift Card Offer at Anaconda for club members. Free membership, and maybe a free data breach too From the T&Cs, it looks like you can buy $300 and get $60. T&Cs Offer Valid from … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 08:54:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989445",
-          "url": "https://www.ozbargain.com.au/node/989445",
-          "title": "[eBook] Free - The Bound and The Broken Series by Ryan Cahill @ Amazon AU & US",
-          "summary": "The Bound and the Broken series (4 main books) by author Ryan Cahill is currently available in eBook format for free on Amazon AU and US. Make sure to grab the short story and the three novellas as … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 08:53:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989437",
-          "url": "https://www.ozbargain.com.au/node/989437",
-          "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
-          "summary": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 08:13:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/nba-id-all-star-voting-sweepstakes-2.html",
+          "url": "https://www.freebieshark.com/2026/12/nba-id-all-star-voting-sweepstakes-2.html",
+          "title": "NBA ID “All-Star Voting” Sweepstakes",
+          "summary": "Your shot at a 5-night trip for 2 to the 2027 NBA All-Star Game in Phoenix starts now! GOOD LUCK! 🎉🏀 The post NBA ID “All-Star Voting” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 20:00:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/kohls-free-kohls-cash-for-the-first-100-shoppers-dec-19-20.html",
+          "url": "https://www.freebieshark.com/2026/12/kohls-free-kohls-cash-for-the-first-100-shoppers-dec-19-20.html",
+          "title": "Kohl’s: FREE Kohl’s Cash for the First 100 Shoppers (Dec 19-20)",
+          "summary": "🛍️ Kohl's is handing out up to $100 in free Kohl's Cash to the first 100 shoppers in store this Saturday and Sunday, December 19-20, but you have to spend it the same day. The post Kohl’s: FREE Kohl’s Cash for the First 100 Shoppers (Dec 19-20) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 19:23:34 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
           "title": "Disney+ Perks “WWE Royal Rumble” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "Kathy Kuo “Maison Kuo Holiday” Sweepstakes (10 Winners)",
           "summary": "10 winners will score luxury prizes including a $5,000 home furnishings gift card, diamond jewelry, and more! GOOD LUCK! 🎉✨ The post Kathy Kuo “Maison Kuo Holiday” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 17 Dec 2026 18:00:59 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/netflic-holiday-catalog-sweepstakes-3500-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/netflic-holiday-catalog-sweepstakes-3500-winners.html",
-          "title": "Netflix “Holiday Catalog” Sweepstakes (3,500 Winners)",
-          "summary": "Don’t miss your chance at one of 3,500 wild Netflix-themed holiday collectibles! GOOD LUCK! 🎉🎁 The post Netflix “Holiday Catalog” Sweepstakes (3,500 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 17:40:03 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/corona-non-alcoholic-mail-club-sweepstakes-500-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/corona-non-alcoholic-mail-club-sweepstakes-500-winners.html",
-          "title": "Corona Non-Alcoholic “Mail Club” Sweepstakes (500 Winners)",
-          "summary": "The season of going dry just got more exciting with 500 chances to score a Corona Non-Alcoholic mail club membership and a $25 gift card. GOOD LUCK! 🎉✉️ The post Corona Non-Alcoholic “Mail Club” Sweepstakes (500 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 17:00:41 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
