@@ -1,10 +1,70 @@
 {
-  "generatedAt": "2026-12-18T05:10:26.864Z",
+  "generatedAt": "2026-12-18T07:10:25.584Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989517",
+          "url": "https://www.ozbargain.com.au/node/989517",
+          "title": "[PC, Steam] Command & Conquer Remastered Collection $2.99, Command & Conquer The Ultimate Collection $11.28 @ Steam",
+          "summary": "Command & Conquer Remastered Collection Command & Conquer and Red Alert defined the RTS genre 25 years ago and are now both fully remastered in 4K by the former Westwood Studios team … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 17:27:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989514",
+          "url": "https://www.ozbargain.com.au/node/989514",
+          "title": "SHiFT Code for Borderlands 4 - \"Bad Augury\" Weapon Skin @ Gearbox Software",
+          "summary": "This Mercenary Day we're going on a Slay Ride! Expect all new ECHO Logs, region-themed Weapon Skin giveaways (like this one!) and of course some Golden Keys as we celebrate the … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 17:09:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989513",
+          "url": "https://www.ozbargain.com.au/node/989513",
+          "title": "[NSW] Whole Charcoal Chicken $9.99 (Take Away Only) @ Hawa Charcoal Chicken (Granville)",
+          "summary": "$10 whole charcoal chicken takeaway only 18-20 Dec only.. does not come with garlic sauce. 43-45 South St, Granville NSW 2142 P: 02 9637 3111 ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:45:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989509",
+          "url": "https://www.ozbargain.com.au/node/989509",
+          "title": "[NSW, VIC, QLD, WA] Free First Car Wash via SMS @ IMO Car Wash (Participating Locations)",
+          "summary": "IMO is offering a free first car wash by SMS. Use Claim now under Have your first wash on us on the Australian homepage. There's a separate $5 app offer further down the page. Check the … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:07:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989505",
+          "url": "https://www.ozbargain.com.au/node/989505",
+          "title": "[VIC] 60-Minute Cruise $25 Per Adult, up to 6 Kids Free (Geelong & Portarlington) @ Port Phillip Ferries",
+          "summary": "I selected one adult and six kids aged 4–16 for the 1.30pm Boxing Day cruise from Geelong. The booking page showed $25 total including GST for all seven. Select the adult ticket first to unlock … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 15:34:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/964195",
           "url": "https://www.ozbargain.com.au/node/964195",
@@ -42,35 +102,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989481",
-          "url": "https://www.ozbargain.com.au/node/989481",
-          "title": "KitchenAid Semi Automatic Espresso Machine with Burr Grinder in Stainless Steel 5KES6551ASX $299 Delivered @ MYER",
-          "summary": "KitchenAid Semi Automatic Espresso Machine with Burr Grinder was $799 now $299 delivered at Myer ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 12:30:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989478",
           "url": "https://www.ozbargain.com.au/node/989478",
           "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
           "summary": "Seems like a good deal on fly repellent for christmas bbq. usually see something like this for $9.99. USB C Rechargeable Assorted colours: Black, White, Wood ]]>",
           "publishedAt": "Fri, 18 Dec 2026 12:06:54 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989474",
-          "url": "https://www.ozbargain.com.au/node/989474",
-          "title": "[Switch 2] Red Dead Redemption: Nintendo Switch 2 Edition $29.98 @ Nintendo eShop",
-          "summary": "This product entitles you to download the digital Nintendo Switch™ 2 version of this game. Experience the epic Western adventures that defined a generation. When federal agents threaten his … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 11:55:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -138,18 +174,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989429",
-          "url": "https://www.ozbargain.com.au/node/989429",
-          "title": "SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-          "summary": "Hopefully the last code for the year… SHiFT code for loot keys in Wonderlands and the Borderlands looter shooters: ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR Redeem in-game or at shift.gearbox.com. … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 07:30:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989425",
           "url": "https://www.ozbargain.com.au/node/989425",
           "title": "PlayStation 5 DualSense Wireless Controllers $69 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys / $73.99 Del @ Amazon",
@@ -188,7 +212,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989417",
           "url": "https://www.ozbargain.com.au/node/989417",
-          "title": "[Android, iOS, Epic] Free - The Dark Meadow @ Epic Games",
+          "title": "[Android, Epic] Free - The Dark Meadow @ Epic Games",
           "summary": "A dark fairytale of intrigue and mystery, where the sins of the past must be paid for… So sets the stage for The Dark Meadow — a visually stunning world of deep exploration, gripping story, and … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 02:12:24 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
           "summary": "Saw Arctel's comment and asked them more about it. Here's the promo advert. Essentially you pay $79.99 per month (if you BYO modem) for the 500/50 plan (FTTP or HFC) or $84.99 per month … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 20:47:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989386",
-          "url": "https://www.ozbargain.com.au/node/989386",
-          "title": "Work Lamp $14.99 (RRP $49.99) @ IKEA",
-          "summary": "Get it for free if you spend $25 on Food inside IKEA restaurant as it will give you $15 voucher to spend in store the same day that you can use to buy this lamp for free. . See if you like any of the … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 19:46:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989383",
-          "url": "https://www.ozbargain.com.au/node/989383",
-          "title": "[VIC, SA] $9 All Day Weekday Parking (Prepay via App Only) @ Wilson Parking",
-          "summary": "Melbourne, enjoy $9* all day parking this summer The summer forecast? Sunny days and great parking deals! Prepay with the Wilson Parking App for affordable weekday parking at participating … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 19:31:01 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
