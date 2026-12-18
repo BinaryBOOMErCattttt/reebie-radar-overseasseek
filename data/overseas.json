@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:10:25.482Z",
+  "generatedAt": "2026-12-18T19:10:30.521Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -138,6 +138,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989505",
+          "url": "https://www.ozbargain.com.au/node/989505",
+          "title": "[VIC] 60-Minute Cruise $25 Per Adult, up to 6 Kids Free (Geelong & Portarlington) @ Port Phillip Ferries",
+          "summary": "I selected one adult and six kids aged 4–16 for the 1.30pm Boxing Day cruise from Geelong. The booking page showed $25 total including GST for all seven. Select the adult ticket first to unlock … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 15:34:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989499",
           "url": "https://www.ozbargain.com.au/node/989499",
           "title": "Boost $300 12-Month Prepaid Plan $238, Optus $350 12-Month Prepaid Plan $199 Delivered @ Auditech",
@@ -155,6 +167,18 @@
           "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
           "summary": "Seems like a good deal on fly repellent for christmas bbq. usually see something like this for $9.99. USB C Rechargeable Assorted colours: Black, White, Wood ]]>",
           "publishedAt": "Fri, 18 Dec 2026 12:06:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989474",
+          "url": "https://www.ozbargain.com.au/node/989474",
+          "title": "[Switch 2] Red Dead Redemption: Nintendo Switch 2 Edition $29.98 @ Nintendo eShop",
+          "summary": "This product entitles you to download the digital Nintendo Switch™ 2 version of this game. Experience the epic Western adventures that defined a generation. When federal agents threaten his … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 11:55:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
           "summary": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:13:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989429",
-          "url": "https://www.ozbargain.com.au/node/989429",
-          "title": "SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-          "summary": "Hopefully the last code for the year… SHiFT code for loot keys in Wonderlands and the Borderlands looter shooters: ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR Redeem in-game or at shift.gearbox.com. … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 07:30:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989425",
-          "url": "https://www.ozbargain.com.au/node/989425",
-          "title": "PlayStation 5 DualSense Wireless Controllers $69 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys / $73.99 Del @ Amazon",
-          "summary": "Down to $89 for Boxing Day, click the blue 'Pay Less' bubble then ask for the best price to get it for $69. Repeat of Black Friday price. Beats the $79 JB Boxing Day deal. Price beat … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 06:52:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,78 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
+          "title": "Disney+ Perks “WWE Royal Rumble” Sweepstakes",
+          "summary": "Enter daily for your shot at a 2-night WWE Royal Rumble trip to Phoenix, AZ! GOOD LUCK! 🎉🌟 The post Disney+ Perks “WWE Royal Rumble” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 19:00:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/organic-girl-holiday-gift-guide-instagram-giveaway.html",
+          "url": "https://www.freebieshark.com/2026/12/organic-girl-holiday-gift-guide-instagram-giveaway.html",
+          "title": "Organic Girl “Holiday Gift Guide” Instagram Giveaway",
+          "summary": "One lucky winner will score a glass Ninja Air Fryer just in time for Christmas! GOOD LUCK! 🎉🍳 The post Organic Girl “Holiday Gift Guide” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 18:22:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/kerastase-top-10-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/kerastase-top-10-sweepstakes.html",
+          "title": "Kérastase “Top 10” Sweepstakes",
+          "summary": "The new year kicks off with a $500 Kérastase hair care prize up for grabs. GOOD LUCK! 🎉✨ The post Kérastase “Top 10” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 18:00:59 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/cousins-maine-lobster-holiday-instagram-giveaway.html",
+          "url": "https://www.freebieshark.com/2026/12/cousins-maine-lobster-holiday-instagram-giveaway.html",
+          "title": "Cousins Maine Lobster “Holiday” Instagram Giveaway",
+          "summary": "A full Cousins Maine Lobster feast, complete with a lobster roll kit, bisque, grilled cheese, whoopie pies, and swag, could be yours! GOOD LUCK! 🎉🦞 The post Cousins Maine Lobster “Holiday” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 17:22:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/avon-your-year-your-glow-sweepstakes-4-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/avon-your-year-your-glow-sweepstakes-4-winners.html",
+          "title": "Avon “Your Year, Your Glow” Sweepstakes (4 Winners)",
+          "summary": "Your shot at a gorgeous Avon beauty and jewelry haul starts now, with 4 winners each taking home a prize package worth over $500! GOOD LUCK! 🎉✨ The post Avon “Your Year, Your Glow” Sweepstakes (4 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 17:00:11 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/a24-the-debut-advent-calendar-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/a24-the-debut-advent-calendar-sweepstakes.html",
+          "title": "A24 “The Debut Advent Calendar” Sweepstakes",
+          "summary": "A custom The Debut Advent Calendar could be yours just in time for Christmas. GOOD LUCK! 🎉🎁 The post A24 “The Debut Advent Calendar” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:34:28 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/krispy-kreme-free-doughnut-when-you-wear-a-holiday-sweater-today-only.html",
           "url": "https://www.freebieshark.com/2026/12/krispy-kreme-free-doughnut-when-you-wear-a-holiday-sweater-today-only.html",
           "title": "Krispy Kreme: FREE Doughnut When You Wear a Holiday Sweater (Today Only)",
@@ -698,84 +770,42 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/garrett-popcorn-holiday-instagram-giveaway-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/garrett-popcorn-holiday-instagram-giveaway-3-winners.html",
-          "title": "Garrett Popcorn “Holiday” Instagram Giveaway (3 Winners)",
-          "summary": "With 3 winners, the odds are pretty sweet, a tin of Garrett Popcorn and Frango chocolates could be yours just in time for Christmas! GOOD LUCK! 🎉 The post Garrett Popcorn “Holiday” Instagram Giveaway (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 16:41:07 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/kelloggs-cereal-ratings-reviews-sweepstakes-4-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/kelloggs-cereal-ratings-reviews-sweepstakes-4-winners.html",
-          "title": "Kellogg’s “Cereal Ratings & Reviews” Sweepstakes (4 Winners)",
-          "summary": "Imagine winning a $500 Visa gift card just for reviewing your favorite cereal! Enter for your shot at one of 4 prizes. GOOD LUCK! 🎉🍣 The post Kellogg’s “Cereal Ratings & Reviews” Sweepstakes (4 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 16:00:43 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/walgreens-free-5-4x6-photo-prints-2.html",
-          "url": "https://www.freebieshark.com/2026/12/walgreens-free-5-4x6-photo-prints-2.html",
-          "title": "Walgreens: FREE 5 4×6″ Photo Prints",
-          "summary": "🖨️ Grab 5 FREE 4x6\" photo prints at Walgreens when you use promo code FIVE46 and choose free in-store pickup, valid through December 8th only! The post Walgreens: FREE 5 4×6″ Photo Prints appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:16:19 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/insp-stash-of-cash-sweepstakes-3.html",
-          "url": "https://www.freebieshark.com/2026/12/insp-stash-of-cash-sweepstakes-3.html",
-          "title": "INSP “Stash of Cash” Sweepstakes",
-          "summary": "A crisp $500 Visa Gift Card could be yours just in time for the new year, enter daily for your shot! GOOD LUCK! 🎉💳 The post INSP “Stash of Cash” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:00:43 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/clos-du-bois-us-open-sweepstakes-27-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/clos-du-bois-us-open-sweepstakes-27-winners.html",
-          "title": "Clos du Bois “US Open” Sweepstakes (27 Winners)",
-          "summary": "With 27 winners, your odds are looking good for a chance at courtside seats at the 2027 US Open! GOOD LUCK! 🎉🎾 The post Clos du Bois “US Open” Sweepstakes (27 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 14:00:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/everything-hockey-12-days-of-hockey-sweepstakes-24-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/everything-hockey-12-days-of-hockey-sweepstakes-24-winners.html",
-          "title": "Everything Hockey “12 Days of Hockey” Sweepstakes (24 Winners)",
-          "summary": "A cozy Everything Hockey hoodie with free shipping could be yours, and 24 winners will score one! GOOD LUCK! 🎉🏒 The post Everything Hockey “12 Days of Hockey” Sweepstakes (24 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 13:00:59 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
+          "url": "https://www.gamerpower.com/open/hitman-woa-the-undying-pack-steam-giveaway",
+          "title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
+          "summary": "Agent 47 has a new contract, and it costs nothing. The Undying Pack (DLC) for HITMAN World of Assassination is free to keep on Steam until December 19. Unlock cosmetics inspired by The Undying Elusive Target and permanent access to The Oroborous, a three-level Arcade contract. Base game required.",
+          "publishedAt": "2026-12-18 13:07:39",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2575b8896ee.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$4.99",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+          "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+          "title": "Vampire Party (Steam) Giveaway",
+          "summary": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+          "publishedAt": "2026-12-18 12:18:18",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$1.99",
+            "platforms": "PC, Steam"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
@@ -1344,36 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
-          "url": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
-          "title": "007 First Light: Ops Radiant Outfit Key Giveaway",
-          "summary": "Redeem the 007 First Light: Ops Radiant Outfit Key to unlock the Ops Radiant outfit for 007. Please note this giveaway requires 5 ARP (Alienware Rewards Points) to claim a key. Fortunately, you can earn ARP daily for free.",
-          "publishedAt": "2026-05-27 12:27:07",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
-          "url": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
-          "title": "World of Tanks Blitz - Welcome Bundle (Steam) Giveaway",
-          "summary": "Claim your free World of Tanks Blitz - Welcome Bundle DLC via Steam until June 15 and unlock 500,000 credits, 1 Thunder and Lightning Rare camo certificate, plus 3 days of premium account.",
-          "publishedAt": "2026-05-10 08:14:42",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6a0076b2a84f1.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Steam"
           }
         }
       ]
