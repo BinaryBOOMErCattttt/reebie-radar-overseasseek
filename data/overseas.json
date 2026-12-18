@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-18T07:39:53.108Z",
+  "generatedAt": "2026-12-18T09:10:45.173Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989520",
+          "url": "https://www.ozbargain.com.au/node/989520",
+          "title": "[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop",
+          "summary": "Hollow Knight GRIS The Messenger Loop Hero Immortals Fenyx Rising ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 18:02:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989517",
           "url": "https://www.ozbargain.com.au/node/989517",
@@ -90,18 +102,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989493",
-          "url": "https://www.ozbargain.com.au/node/989493",
-          "title": "Nothing Phone (4b), White 8GB/128GB $425.52 Delivered @ Amazon UK via AU",
-          "summary": "Features: Capture Every Moment with AI Photography: Capture every moment with confidence using the 50MP main camera featuring Optical Image Stabilisation (OIS) for sharper photos and … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 13:49:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989478",
           "url": "https://www.ozbargain.com.au/node/989478",
           "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
@@ -140,7 +140,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989446",
           "url": "https://www.ozbargain.com.au/node/989446",
-          "title": "Anaconda Club Offer: Buy a $100 Gift Card In-Store, Get a Bonus $20 Gift Card @ Anaconda",
+          "title": "Buy a $100 Gift Card In-Store, Get a Bonus $20 Gift Card (Free Anaconda Club Membership Required) @ Anaconda",
           "summary": "Bonus $20 Gift Card Offer at Anaconda for club members. Free membership, and maybe a free data breach too From the T&Cs, it looks like you can buy $300 and get $60. T&Cs Offer Valid from … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:54:56 +1100",
           "kindHint": "deal",
@@ -167,6 +167,18 @@
           "title": "Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU (Excludes WA, NT)",
           "summary": "As far as I know this is an all time high cashback? Ends midnight Other rates are basically standard; only electricity is a bargain. For those with low energy consumption, Dodo for me was half the … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:35:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989437",
+          "url": "https://www.ozbargain.com.au/node/989437",
+          "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
+          "summary": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 08:13:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[PC, Epic] Free - My Time at Sandrock @ Epic Games",
           "summary": "Next freebie from Epic games. As usual, available from 2am AEST and free for 24 hours only. Checkout https://store.epicgames.com/purchase?offers=1-e65d8864e0e84d… ]]>",
           "publishedAt": "Fri, 18 Dec 2026 02:05:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989396",
-          "url": "https://www.ozbargain.com.au/node/989396",
-          "title": "nbn FTTP/HFC 500/50 $79.99/M for 24-M, 50% off for 2-Months, 750/50 Until 31/1 (Existing Exetel & Superloop Customers) @ Arctel",
-          "summary": "Saw Arctel's comment and asked them more about it. Here's the promo advert. Essentially you pay $79.99 per month (if you BYO modem) for the 500/50 plan (FTTP or HFC) or $84.99 per month … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 20:47:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
