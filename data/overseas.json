@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-18T14:37:33.908Z",
+  "generatedAt": "2026-12-18T15:10:25.973Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989560",
+          "url": "https://www.ozbargain.com.au/node/989560",
+          "title": "[PC] Free - Circle Empires @ GOG",
+          "summary": "Another freebie from GOG to add to your PC game collection. The Circle Empires universe is made of interconnected circles, each containing loot to plunder and foes to defeat. You are the god-like … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 01:02:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989552",
           "url": "https://www.ozbargain.com.au/node/989552",
@@ -95,18 +107,6 @@
           "title": "[NSW] Whole Charcoal Chicken $9.99 18-20 Dec (Takeaway Only) @ Hawa Charcoal Chicken (Granville)",
           "summary": "$10 whole charcoal chicken takeaway only 18-20 Dec only.. does not come with garlic sauce. 43-45 South St, Granville NSW 2142 P: 02 9637 3111 ]]>",
           "publishedAt": "Fri, 18 Dec 2026 16:45:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/964195",
-          "url": "https://www.ozbargain.com.au/node/964195",
-          "title": "nbn FTTP or HFC / Opticomm 500/50 $56/Month, 1000/100 $72 Month for 6 Months (New Customers) @ Purple Connect",
-          "summary": "Heard from affiliated staff of Elgas this offer available to new residential internet customers who sign up directly with Purple Connect to an eligible nbn® or fibre broadband plan (opticomm). Not … ]]>",
-          "publishedAt": "Fri, 19 Jun 2026 14:34:10 +1000",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
