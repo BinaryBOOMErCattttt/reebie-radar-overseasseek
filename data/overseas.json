@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-18T15:10:25.973Z",
+  "generatedAt": "2026-12-18T17:10:25.482Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989562",
+          "url": "https://www.ozbargain.com.au/node/989562",
+          "title": "[PC, Epic] Free - PlateUp! @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-7d0ad96b326943… ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 02:03:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989560",
           "url": "https://www.ozbargain.com.au/node/989560",
@@ -114,6 +126,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989509",
+          "url": "https://www.ozbargain.com.au/node/989509",
+          "title": "[NSW, VIC, QLD, WA] Free First Car Wash via SMS @ IMO Car Wash (Participating Locations)",
+          "summary": "IMO is offering a free first car wash by SMS. Use Claim now under Have your first wash on us on the Australian homepage. There's a separate $5 app offer further down the page. Check the … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:07:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989499",
           "url": "https://www.ozbargain.com.au/node/989499",
           "title": "Boost $300 12-Month Prepaid Plan $238, Optus $350 12-Month Prepaid Plan $199 Delivered @ Auditech",
@@ -215,30 +239,6 @@
           "title": "PlayStation 5 DualSense Wireless Controllers $69 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys / $73.99 Del @ Amazon",
           "summary": "Down to $89 for Boxing Day, click the blue 'Pay Less' bubble then ask for the best price to get it for $69. Repeat of Black Friday price. Beats the $79 JB Boxing Day deal. Price beat … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 06:52:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989422",
-          "url": "https://www.ozbargain.com.au/node/989422",
-          "title": "[PC, Steam] Free - Train Simulator Classic & The Holiday Express DLC @ Steam",
-          "summary": "Claiming the DLC also adds the paid base game to your account. Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 05:40:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989421",
-          "url": "https://www.ozbargain.com.au/node/989421",
-          "title": "[Switch] Boomerang Fu $11.25, Golf Story $2.25, Ys Origin $3, Streets of Rage 4 $7.50, Trine: UC $8.99 @ Nintendo eShop",
-          "summary": "Boomerang Fu Golf Story Ys Origin Streets of Rage 4 Trine: Ultimate Collection ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 05:20:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/krispy-kreme-free-doughnut-when-you-wear-a-holiday-sweater-today-only.html",
+          "url": "https://www.freebieshark.com/2026/12/krispy-kreme-free-doughnut-when-you-wear-a-holiday-sweater-today-only.html",
+          "title": "Krispy Kreme: FREE Doughnut When You Wear a Holiday Sweater (Today Only)",
+          "summary": "🍩 Wear a holiday sweater to a participating Krispy Kreme today (Dec. 18) and get a FREE Original Glazed or Classic Assorted Ring Doughnut, no purchase necessary! The post Krispy Kreme: FREE Doughnut When You Wear a Holiday Sweater (Today Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:18:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/ledo-pizza-holiday-sweepstakes-3.html",
+          "url": "https://www.freebieshark.com/2026/12/ledo-pizza-holiday-sweepstakes-3.html",
+          "title": "Ledo Pizza “Holiday” Sweepstakes",
+          "summary": "A Legend of Zelda 40th Anniversary Nintendo Switch 2 bundle could be yours this holiday season, enter now for your shot! GOOD LUCK! 🎉 The post Ledo Pizza “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 16:00:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/sony-music-nashville-10-days-of-giveaways-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/sony-music-nashville-10-days-of-giveaways-sweepstakes.html",
+          "title": "Sony Music Nashville “10 Days of Giveaways” Sweepstakes",
+          "summary": "Don’t miss your chance at a Victrola record player, TurtleBox speaker, vinyl, and a whole lot more this Christmas! GOOD LUCK! 🎉🎁 The post Sony Music Nashville “10 Days of Giveaways” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 15:00:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/uber-eats-luther-burden-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/uber-eats-luther-burden-sweepstakes.html",
           "title": "Uber Eats “Luther Burden” Sweepstakes",
@@ -734,48 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-stuffing-mix-only-0-70.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-stuffing-mix-only-0-70.html",
-          "title": "Amazon: Amazon Grocery Stuffing Mix – Only $0.70",
-          "summary": "Grab this Amazon Grocery Turkey Flavor Stuffing Mix for as little as 60¢ shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🛒 The post Amazon: Amazon Grocery Stuffing Mix – Only $0.70 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 11:38:45 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
-          "url": "https://www.freebieshark.com/2026/12/tost-americas-worst-host-contest.html",
-          "title": "TÖST “America’s Worst Host” Contest",
-          "summary": "Enter once for your shot at a $250 Amazon gift card, bubbly TÖST beverages, and a host redemption kit just in time for the holidays! GOOD LUCK! 🎉🍾 The post TÖST “America’s Worst Host” Contest appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 02:27:58 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/newegg-arcade-instant-win-game-1200-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/newegg-arcade-instant-win-game-1200-winners.html",
-          "title": "Newegg “Arcade” Instant Win Game (1,200 Winners)",
-          "summary": "Win Newegg gift cards instantly with up to 1,200 prizes available this week! GOOD LUCK! 🎉🎮 The post Newegg “Arcade” Instant Win Game (1,200 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 00:00:32 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+          "title": "PlateUp! (Epic Games) Giveaway",
+          "summary": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
+          "publishedAt": "2026-12-18 11:04:07",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$19.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
           "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
@@ -863,21 +878,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "N/A",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-          "title": "My Time at Sandrock (Epic Games) Giveaway",
-          "summary": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the locals, and defend Sandrock from monsters and sandstorms in this cozy life-sim RPG.",
-          "publishedAt": "2026-12-17 11:06:42",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$39.99",
             "platforms": "PC, Epic Games Store"
           }
         },
