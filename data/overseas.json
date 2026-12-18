@@ -1,10 +1,70 @@
 {
-  "generatedAt": "2026-12-18T01:10:26.371Z",
+  "generatedAt": "2026-12-18T03:10:18.703Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989491",
+          "url": "https://www.ozbargain.com.au/node/989491",
+          "title": "[Refurb] Lenovo ThinkCentre M70q Tiny PC (i5-10400t, 16GB RAM, 256GB NVMe SSD, Win 11 Pro) $240 Delivered @ Bufferstock",
+          "summary": "Second Lot of these tinies now available now Specifications: Intel Core i5-10400T Processor (10th Gen, 6 Cores) 16GB DDR4 RAM 256GB NVMe SSD Windows 11 Pro (Activated) Lenovo ThinkCentre M70q Micro … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 13:41:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989481",
+          "url": "https://www.ozbargain.com.au/node/989481",
+          "title": "KitchenAid Semi Automatic Espresso Machine with Burr Grinder in Stainless Steel 5KES6551ASX $299 Delivered @ MYER",
+          "summary": "KitchenAid Semi Automatic Espresso Machine with Burr Grinder was $799 now $299 delivered at Myer ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 12:30:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989478",
+          "url": "https://www.ozbargain.com.au/node/989478",
+          "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
+          "summary": "Seems like a good deal on fly repellent for christmas bbq. usually see something like this for $9.99. USB C Rechargeable Assorted colours: Black, White, Wood ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 12:06:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989474",
+          "url": "https://www.ozbargain.com.au/node/989474",
+          "title": "[Switch 2] Red Dead Redemption: Nintendo Switch 2 Edition $29.98 @ Nintendo eShop",
+          "summary": "This product entitles you to download the digital Nintendo Switch™ 2 version of this game. Experience the epic Western adventures that defined a generation. When federal agents threaten his … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 11:55:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989469",
+          "url": "https://www.ozbargain.com.au/node/989469",
+          "title": "$10 Chrissy Credit via SMS for Club Members (Activation Required) @ BCF",
+          "summary": "Received a SMS from BCF stating there is $10 credit waiting for me via activation. It seemed a bit scammy with the link in the message but after going to the website direct it's legit. $10 … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 11:33:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989452",
           "url": "https://www.ozbargain.com.au/node/989452",
@@ -44,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989445",
           "url": "https://www.ozbargain.com.au/node/989445",
-          "title": "[eBook] Free - The Bound and the Broken series by Ryan Cahill @ Amazon AU & US",
+          "title": "[eBook] Free - The Bound and The Broken Series by Ryan Cahill @ Amazon AU & US",
           "summary": "The Bound and the Broken series (4 main books) by author Ryan Cahill is currently available in eBook format for free on Amazon AU and US. Make sure to grab the short story and the three novellas as … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:53:17 +1100",
           "kindHint": "deal",
@@ -59,18 +119,6 @@
           "title": "Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU",
           "summary": "As far as I know this is an all time high cashback? Ends midnight Other rates are basically standard; only electricity is a bargain. For those with low energy consumption, Dodo for me was half the … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:35:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989437",
-          "url": "https://www.ozbargain.com.au/node/989437",
-          "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
-          "summary": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 08:13:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "$25 off $100+ Prezzee Groceries or Fuel Swap Gift Cards When Paying with PayPal @ Prezzee",
           "summary": "Credit to @Gav Targeted & unique code. Check your email for your code. Spend $100 or more on Grocery and Fuel gift cards and get $25 off with code at checkout. The choice is yours to Pay now … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 16:30:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989355",
-          "url": "https://www.ozbargain.com.au/node/989355",
-          "title": "$0.10 Bonus Cashback for Checking in to SharkNinja @ ShopBack App",
-          "summary": "Check in on the Quests page > Just browse, get rewarded. The reward must be manually claimed. ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:35:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989354",
-          "url": "https://www.ozbargain.com.au/node/989354",
-          "title": "TCL 85\" C8L Premium UHD SQD-Mini LED 4K Google TV $2887 + Delivery ($0 C&C/In-Store) @ Domanye",
-          "summary": "“The TCL C8L delivers a major jump in brightness, dimming precision, HDR impact, and premium audio. It's designed for buyers who want serious home theater performance, top-tier gaming, and … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:29:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989353",
-          "url": "https://www.ozbargain.com.au/node/989353",
-          "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon @ LG Education Store",
-          "summary": "Found a decent deal on the 2026 LG C6 77\" OLED directly from LG Australia by stacking the Education Store pricing with the 10% LG 32nd Anniversary Quiz coupon. Price breakdown: RRP: … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 15:18:22 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989350",
-          "url": "https://www.ozbargain.com.au/node/989350",
-          "title": "[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam",
-          "summary": "Dark Hill Museum of Death is a journey through a virtual museum where uniquely themed exhibits are unlocked by solving puzzles. Never opened to the public, the museum's secrets are yours to … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 14:39:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/dole-happy-dole-idays-instagram-giveaway-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/dole-happy-dole-idays-instagram-giveaway-5-winners.html",
+          "title": "Dole “Happy Dole-idays” Instagram Giveaway (5 Winners)",
+          "summary": "Enter once for your shot at a Dole mystery box full of fun holiday goodies! GOOD LUCK! 🎉🍍 The post Dole “Happy Dole-idays” Instagram Giveaway (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 02:27:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
@@ -753,18 +765,6 @@
           "title": "Chatterbox: Possible FREE ARM & HAMMER Bath Collection Kit",
           "summary": "🛁 Ripple Street is giving away free ARM & HAMMER Serenity Time Bath Collection kits to 300 members, and you can choose your scent! The post Chatterbox: Possible FREE ARM & HAMMER Bath Collection Kit appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 16 Dec 2026 22:00:56 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-230.html",
-          "url": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-230.html",
-          "title": "Sharky’s Top Five Crazy Amazon Finds",
-          "summary": "Amazon is awesome! You can load up on diapers, cereal, Swiffer refills, and toothpaste. Add some new seasonal decor or […] The post Sharky’s Top Five Crazy Amazon Finds appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 21:30:10 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
