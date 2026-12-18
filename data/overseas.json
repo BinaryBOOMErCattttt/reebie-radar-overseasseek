@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:16:35.845Z",
+  "generatedAt": "2026-12-18T21:10:27.321Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -126,6 +126,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989516",
+          "url": "https://www.ozbargain.com.au/node/989516",
+          "title": "10x Flybuys Points (~5% of Value) on Bunnings Gift Cards In-Store (Max $500 Spend) @ Flybuys (Activation Required)",
+          "summary": "Targeted Flybuys offer showed up in my account – check the Flybuys app/website under Offers to see if you have it too. Earn 10x points (10 bonus points per $1) on selected Bunnings Gift Cards … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 17:20:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989514",
           "url": "https://www.ozbargain.com.au/node/989514",
           "title": "SHiFT Code for Borderlands 4 - \"Bad Augury\" Weapon Skin @ Gearbox Software",
@@ -227,18 +239,6 @@
           "title": "$10 Store Credit via SMS for Club Members (Activation Required) @ BCF",
           "summary": "Received a SMS from BCF stating there is $10 credit waiting for me via activation. It seemed a bit scammy with the link in the message but after going to the website direct it's legit. $10 … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 11:33:39 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989452",
-          "url": "https://www.ozbargain.com.au/node/989452",
-          "title": "[PC, Steam] Yakuza Kiwami 2 $2.49 @ Steam",
-          "summary": "ATL for Yakuza Kiwami 2. Part of the sale on Yakuza series. The first one (Yakuza Kiwami) is an ATL as well. Enjoy ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 09:33:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/arey-haircare-12-days-of-gifts-sweepstakes-12-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/arey-haircare-12-days-of-gifts-sweepstakes-12-winners.html",
+          "title": "Arey Haircare “12 Days of Gifts” Sweepstakes (12 Winners)",
+          "summary": "Enter daily for your shot at book subscriptions, skincare, travel accessories, kitchen appliances, and more across 12 winners! GOOD LUCK! 🎉🎁 The post Arey Haircare “12 Days of Gifts” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 21:00:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/carls-jr-monster-energy-gaming-instagram-giveaway-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/carls-jr-monster-energy-gaming-instagram-giveaway-10-winners.html",
+          "title": "Carl’s Jr. “Monster Energy Gaming” Instagram Giveaway (10 Winners)",
+          "summary": "10 winners will score a Monster Energy gaming chair, keyboard, mouse, backpack, and $100 Carl's Jr. gift card! GOOD LUCK! 🎉🎮 The post Carl’s Jr. “Monster Energy Gaming” Instagram Giveaway (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 20:22:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/nba-id-all-star-voting-sweepstakes-2.html",
           "url": "https://www.freebieshark.com/2026/12/nba-id-all-star-voting-sweepstakes-2.html",
           "title": "NBA ID “All-Star Voting” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "Cheez-It “Free Cheez-It For A Year” Sweepstakes (18 Winners)",
           "summary": "With 18 winners scoring a year’s worth of Cheez-It crackers, your odds are looking pretty tasty! GOOD LUCK! 🎉🥨 The post Cheez-It “Free Cheez-It For A Year” Sweepstakes (18 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 17 Dec 2026 20:00:10 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/tgl-golf-clear-shot-sweepstakes-6-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/tgl-golf-clear-shot-sweepstakes-6-winners.html",
-          "title": "TGL Golf “Clear Shot” Sweepstakes (6 Winners)",
-          "summary": "A 3-night trip for 4 to watch live TGL Golf in Palm Beach Gardens could be yours, plus swag pack prizes for 5 more winners! GOOD LUCK! 🎉⛳ The post TGL Golf “Clear Shot” Sweepstakes (6 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 19:00:02 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/kathy-kuo-maison-kuo-holiday-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/kathy-kuo-maison-kuo-holiday-sweepstakes-10-winners.html",
-          "title": "Kathy Kuo “Maison Kuo Holiday” Sweepstakes (10 Winners)",
-          "summary": "10 winners will score luxury prizes including a $5,000 home furnishings gift card, diamond jewelry, and more! GOOD LUCK! 🎉✨ The post Kathy Kuo “Maison Kuo Holiday” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 18:00:59 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
