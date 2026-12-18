@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-17T23:10:29.209Z",
+  "generatedAt": "2026-12-18T01:10:04.305Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989452",
+          "url": "https://www.ozbargain.com.au/node/989452",
+          "title": "[PC, Steam] Yakuza Kiwami 2 $2.49 @ Steam",
+          "summary": "ATL for Yakuza Kiwami 2. Part of the sale on Yakuza series. The first one (Yakuza Kiwami) is an ATL as well. Enjoy ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 09:33:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989448",
           "url": "https://www.ozbargain.com.au/node/989448",
-          "title": "[Switch 2] Middle-earth: Shadow Bundle $26.25 ATL @ Nintendo eShop",
+          "title": "[Switch 2] Middle-earth: Shadow Bundle $26.25 @ Nintendo eShop",
           "summary": "Bundle appears to rarely go on sale: Experience the Award-Winning Middle-earth saga and the Nemesis System on Nintendo Switch™ 2 Experience an epic open world brought to life by the award-winning … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:58:22 +1100",
           "kindHint": "deal",
@@ -20,7 +32,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989446",
           "url": "https://www.ozbargain.com.au/node/989446",
-          "title": "[Club Offer] Bonus $20 Gift Card with $100 Gift Card Purchased In-Store @ Anaconda",
+          "title": "Anaconda Club Offer: Buy a $100 Gift Card In-Store, Get a Bonus $20 Gift Card @ Anaconda",
           "summary": "Bonus $20 Gift Card Offer at Anaconda for club members. Free membership, and maybe a free data breach too From the T&Cs, it looks like you can buy $300 and get $60. T&Cs Offer Valid from … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:54:56 +1100",
           "kindHint": "deal",
@@ -47,6 +59,18 @@
           "title": "Switch with Econnex (Stay Connected 45 Days) for Cashback: $220 Electricity @ TopCashback AU",
           "summary": "As far as I know this is an all time high cashback? Ends midnight Other rates are basically standard; only electricity is a bargain. For those with low energy consumption, Dodo for me was half the … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 08:35:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989437",
+          "url": "https://www.ozbargain.com.au/node/989437",
+          "title": "[Steam] Free - 3 Steam Stickers for Going Through Your Steam Discovery Queue (Steam Winter Sale 2026) @ Steam",
+          "summary": "Free item Quest: Steam Discovery Queue Dec 18, 2026 - Jan 5, 2027 Go through your Steam Discovery Queue to earn free stickers. You can find the queue on the homepage, or any tag or genre page. … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 08:13:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -90,6 +114,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989417",
+          "url": "https://www.ozbargain.com.au/node/989417",
+          "title": "[Android, iOS, Epic] Free - The Dark Meadow @ Epic Games",
+          "summary": "A dark fairytale of intrigue and mystery, where the sins of the past must be paid for… So sets the stage for The Dark Meadow — a visually stunning world of deep exploration, gripping story, and … ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 02:12:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989416",
           "url": "https://www.ozbargain.com.au/node/989416",
           "title": "[PC, Epic] Free - My Time at Sandrock @ Epic Games",
@@ -114,9 +150,21 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989386",
+          "url": "https://www.ozbargain.com.au/node/989386",
+          "title": "Work Lamp $14.99 (RRP $49.99) @ IKEA",
+          "summary": "Get it for free if you spend $25 on Food inside IKEA restaurant as it will give you $15 voucher to spend in store the same day that you can use to buy this lamp for free. . See if you like any of the … ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 19:46:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989383",
           "url": "https://www.ozbargain.com.au/node/989383",
-          "title": "[VIC] $9 All Day Weekday Parking (Prepay via App Only) @ Wilson Parking",
+          "title": "[VIC, SA] $9 All Day Weekday Parking (Prepay via App Only) @ Wilson Parking",
           "summary": "Melbourne, enjoy $9* all day parking this summer The summer forecast? Sunny days and great parking deals! Prepay with the Wilson Parking App for affordable weekday parking at participating … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 19:31:01 +1100",
           "kindHint": "deal",
@@ -143,18 +191,6 @@
           "title": "$25 off $100+ Prezzee Groceries or Fuel Swap Gift Cards When Paying with PayPal @ Prezzee",
           "summary": "Credit to @Gav Targeted & unique code. Check your email for your code. Spend $100 or more on Grocery and Fuel gift cards and get $25 off with code at checkout. The choice is yours to Pay now … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 16:30:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989360",
-          "url": "https://www.ozbargain.com.au/node/989360",
-          "title": "Tommy Hilfiger Men's Classic Baseball Cap (Multiple Colours) $23.99 (RRP $59.95) + Delivery ($0 Prime/ $59 Spend) @ Amazon AU",
-          "summary": "Solid last minute gift for a few more guests coming for Christmas. Have gifted the hats before and personally wouldn’t pay the original RRP. Few options in navy, white and black too. ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 16:08:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "[PC, Linux, Steam] Free - Dark Hill Museum of Death @ Steam",
           "summary": "Dark Hill Museum of Death is a journey through a virtual museum where uniquely themed exhibits are unlocked by solving puzzles. Never opened to the public, the museum's secrets are yours to … ]]>",
           "publishedAt": "Thu, 17 Dec 2026 14:39:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989340",
-          "url": "https://www.ozbargain.com.au/node/989340",
-          "title": "Nintendo Switch 2 Console $649 Delivered @ Amazon AU (Excl. NT)",
-          "summary": "Was looking for one of these last night for my husband to be able to play the new Tomb Raider game in the new year and saw they were $679 at both Amazon and Officeworks yesterday. Looks like Amazon … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 13:29:38 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989330",
-          "url": "https://www.ozbargain.com.au/node/989330",
-          "title": "[Android] Wreckfest - Demolition Racing $0.15, Titan Quest $0.15, Chicken Police - Paint it RED! $0.15 @ Google Play",
-          "summary": "Wreckfest - Demolition Racing 🏁 Wreckfest is jam-packed with upgrade and customization options. Whether you are preparing for your next demolition derby with reinforced bumpers, roll cages, … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 12:48:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989327",
-          "url": "https://www.ozbargain.com.au/node/989327",
-          "title": "HP OmniBook 5 14\" 2K OLED Laptop: Intel Core 5 320, 16GB RAM, 512GB SSD, Intel iGPU $899.20 Delivered @ HP eBay",
-          "summary": "Item specifics Condition Brand New: A brand-new, unused, unopened, undamaged item in its original packaging (where packaging … Read moreabout the condition Brand OmniBook Screen Size … ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 12:21:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
+          "title": "Honda x Progressive “Bring Home the Braap” Sweepstakes",
+          "summary": "I would love to see a FreebieSharker ride home on a brand-new 2027 Honda CRF450R! GOOD LUCK! 🎉🏍 The post Honda x Progressive “Bring Home the Braap” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/dostuff-media-merry-country-christmas-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/dostuff-media-merry-country-christmas-sweepstakes.html",
+          "title": "DoStuff Media “Merry Country Christmas” Sweepstakes",
+          "summary": "One lucky winner scores all nine country vinyl records just in time for Christmas GOOD LUCK! 🎉🎵 The post DoStuff Media “Merry Country Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 17 Dec 2026 23:00:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/corona-baywatch-sweepstakes-51-winners.html",
           "url": "https://www.freebieshark.com/2026/12/corona-baywatch-sweepstakes-51-winners.html",
           "title": "Corona “Baywatch” Sweepstakes (51 Winners)",
@@ -741,30 +765,6 @@
           "title": "Sharky’s Top Five Crazy Amazon Finds",
           "summary": "Amazon is awesome! You can load up on diapers, cereal, Swiffer refills, and toothpaste. Add some new seasonal decor or […] The post Sharky’s Top Five Crazy Amazon Finds appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 16 Dec 2026 21:30:10 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/nyx-professional-makeup-holiday-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/nyx-professional-makeup-holiday-sweepstakes-10-winners.html",
-          "title": "NYX Professional Makeup “Holiday” Sweepstakes (10 Winners)",
-          "summary": "Your shot at a NYX holiday makeup kit starts now, enter for a chance to be one of 10 winners! GOOD LUCK! 🎉✨ The post NYX Professional Makeup “Holiday” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 21:00:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-2027-defend-the-flock-calendar.html",
-          "url": "https://www.freebieshark.com/2026/12/free-2027-defend-the-flock-calendar.html",
-          "title": "FREE 2027 Defend The Flock Calendar",
-          "summary": "The United States Department of Agriculture is offering FREE 2027 Defend The Flock Calendars! Just locate the listing, add it […] The post FREE 2027 Defend The Flock Calendar appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 16 Dec 2026 20:45:25 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
