@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-19T07:19:57.434Z",
+  "generatedAt": "2026-12-19T09:10:31.079Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989652",
+          "url": "https://www.ozbargain.com.au/node/989652",
+          "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 Delivered / C&C / In-Store (Was $600) @ BCF",
+          "summary": "🎒 Big pack energy without the big pack bill 😄 $220 clearance at BCF, down from $290 at BCF in July and well under the $600 was price Macpac lists its Cascade 75L at $559.99 member price … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 18:47:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989626",
           "url": "https://www.ozbargain.com.au/node/989626",
@@ -104,7 +116,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989586",
           "url": "https://www.ozbargain.com.au/node/989586",
-          "title": "10% off Sitewide (Free Membership Required) + Delivery ($0 C&C) @ Dan Murphy's Online & App (Excl. SA, NT)",
+          "title": "10% off Sitewide (Free Membership Required) + Delivery ($0 C&C/ $199 Order) @ Dan Murphy's Online & App (Excl. SA, NT)",
           "summary": "Another day, another Dan's discount! Only 10%, but looks like no minimum spend. Good for stocking up for Christmas. Offer ends Sunday. Not available to residents of South Australia. Offer … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 10:18:19 +1100",
           "kindHint": "deal",
@@ -155,18 +167,6 @@
           "title": "[PC, Steam] Free - Vampire Party @ Steam",
           "summary": "Remember those 4-player party games from 30 years ago? What do you mean you were barely born?! Learn something old, come play Vampire Party! Playing Vampire Party is easy: Grab a rock and throw it … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 04:02:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989563",
-          "url": "https://www.ozbargain.com.au/node/989563",
-          "title": "Nintendo Switch 2 $649 Delivered / C&C @ Target / + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
-          "summary": "Target have dropped price of the Nintendo Switch 2 Console to $649 with Free delivery or pick up in store. Not sure if the $10 off $50 spend at Target works on this. Also Available at Officeworks … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 02:20:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
