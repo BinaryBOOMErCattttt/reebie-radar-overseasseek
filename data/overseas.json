@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-19T05:10:23.671Z",
+  "generatedAt": "2026-12-19T07:10:39.762Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989625",
+          "url": "https://www.ozbargain.com.au/node/989625",
+          "title": "4% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
+          "summary": "The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ retail brands including Coles, Amazon, Harvey Norman, JB Hi-Fi, Apple, Myer, Bunnings, HM and more! The … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 16:33:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989622",
+          "url": "https://www.ozbargain.com.au/node/989622",
+          "title": "Dragonpass Airport Lounge Pass (1,400+ Lounges Worldwide) $48.99 Per Entry @ Wise",
+          "summary": "I just discovered that additional Amex platinum card holders don't get Priority pass access anymore :( I have been browsing alternatives, but luckily I have 2 free passes with mycard. Anyway I … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 16:08:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989602",
           "url": "https://www.ozbargain.com.au/node/989602",
@@ -78,18 +102,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989577",
-          "url": "https://www.ozbargain.com.au/node/989577",
-          "title": "20% Cashback on HOYTS and Event Cinemas eGift Cards @ ShopBack",
-          "summary": "20% cashback on gift cards so you can watch Doomsday and Dune I guess or gift it to someone else so they can suffer through it instead Boosted cashback on Event Cinemas gift cards expires 19 Dec … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 08:46:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989573",
           "url": "https://www.ozbargain.com.au/node/989573",
           "title": "Full Boar 70 Pc Impact Bit Set $24 + Shipping ($0 with One Pass) @ Bunnings Warehouse",
@@ -140,7 +152,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989563",
           "url": "https://www.ozbargain.com.au/node/989563",
-          "title": "Nintendo Switch 2 $649 Delivered @ Target & Officeworks",
+          "title": "Nintendo Switch 2 $649 Delivered / C&C @ Target / + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
           "summary": "Target have dropped price of the Nintendo Switch 2 Console to $649 with Free delivery or pick up in store. Not sure if the $10 off $50 spend at Target works on this. Also Available at Officeworks … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 02:20:21 +1100",
           "kindHint": "deal",
@@ -227,18 +239,6 @@
           "title": "[Kogan First] Gildan T-Shirt 3-Pack $4, A-Shirt Tank 10-Pack $7, Boxer Briefs 10-Pack $9.99 Delivered @ Gildan Brands via Kogan",
           "summary": "Gildan Select Men's Cotton Stretch Crew Neck T-Shirt 3 Pack $4 Gildan Men's Crew Neck Tag-Free Short Sleeve Undershirt T-Shirt - 10 Pack $7 Gildan Men's A-Shirt Tank 10 Pack $7 Gildan … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 20:10:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989533",
-          "url": "https://www.ozbargain.com.au/node/989533",
-          "title": "[PC, Steam] Banishers: Ghosts of New Eden Complete Edition $6.69 (92% off) @ Steam",
-          "summary": "Looks like the old accidental double application of the discount on a bundle, because the base game is $19.98 at 75% off, so don't expect this to last until the end of the sale. ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 20:02:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
