@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-18T23:10:22.152Z",
+  "generatedAt": "2026-12-19T00:59:02.205Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989586",
+          "url": "https://www.ozbargain.com.au/node/989586",
+          "title": "10% off Sitewide (Free Membership Required) + Delivery ($0 C&C) @ Dan Murphy's Online & App (Excl. SA, NT)",
+          "summary": "Another day, another Dan's discount! Only 10%, but looks like no minimum spend. Good for stocking up for Christmas. Offer ends Sunday. Not available to residents of South Australia. Offer … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 10:18:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989573",
           "url": "https://www.ozbargain.com.au/node/989573",
           "title": "Full Boar 70 Pc Impact Bit Set $24 @ Bunnings Warehouse",
           "summary": "$24 is a exceptional price, I believe it is priced to clear, I did see $35 on the website earlier but I believe it would have been more expensive since than that full price to due to the amount of … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 08:27:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989570",
+          "url": "https://www.ozbargain.com.au/node/989570",
+          "title": "HP OmniDesk Desktop AMD Ryzen 5 8500G, 1x16GB DDR5, 256GB SSD $639.20 Delivered @ HP eBay",
+          "summary": "Possibly the cheapest Omnidesk I've seen during the BFCM or holiday period. AMD Ryzen 5 8500G (up to 5.0 GHz max boost clock, 16 MB L3 cache, 6 cores, 12 threads) Motherboard: AMD B650 1 x 16 … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 07:49:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989566",
+          "url": "https://www.ozbargain.com.au/node/989566",
+          "title": "[PC, Mac, Steam] Free DLC: HITMAN WOA - The Undying Pack (Base Game Required) @ Steam",
+          "summary": "The paid base game is required to claim. Unlock a series of cosmetics inspired by The Undying Elusive Target mission and gain permanent access to The Oroborous - A three-level Arcade contract … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 05:06:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -83,18 +119,6 @@
           "title": "China Eastern Return to China: SYD-Beijing $581, MEL-Nanjing/Xi'an $594, BNE-Shanghai $675, ADL-Qingdao/Wuhan $856 & More @ BTF",
           "summary": "Price drop!! Seeing drops from the last time I posted this, and so here they are! Other cities as well. China Eastern airline guide: China Eastern is a Shanghai-based full-service airline with a … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 22:24:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989542",
-          "url": "https://www.ozbargain.com.au/node/989542",
-          "title": "[PC, Steam] Free - Breathedge (Newsletter Subscription & Unlimited Steam Account Required) @ Fanatical",
-          "summary": "Get Breathedge for FREE! We’re giving back to our Fanatical fans this festive season! Get a copy of Breathedge FREE as part of GameSpot’s 12 Days of Giftmas. You’ll have to be fast, as … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 21:59:48 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Boost $300 12-Month Prepaid Plan $238, Optus $350 12-Month Prepaid Plan $199 Delivered @ Auditech",
           "summary": "Boost $300 Prepaid SIM Starter Kit $238 delivered. Free eParcel with transit cover and signature on delivery included (a paid service at other sellers). Receive 300GB data if activate by … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 14:45:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989493",
-          "url": "https://www.ozbargain.com.au/node/989493",
-          "title": "Nothing Phone (4b), White 8GB/128GB $425.52 Delivered @ Amazon UK via AU",
-          "summary": "Features: Capture Every Moment with AI Photography: Capture every moment with confidence using the 50MP main camera featuring Optical Image Stabilisation (OIS) for sharper photos and … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 13:49:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989478",
-          "url": "https://www.ozbargain.com.au/node/989478",
-          "title": "Adventuridge Fly Repellent Fans $5.99 @ ALDI",
-          "summary": "Seems like a good deal on fly repellent for christmas bbq. usually see something like this for $9.99. USB C Rechargeable Assorted colours: Black, White, Wood ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 12:06:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/taylor-farms-holiday-instagram-giveaway.html",
+          "url": "https://www.freebieshark.com/2026/12/taylor-farms-holiday-instagram-giveaway.html",
+          "title": "Taylor Farms “Holiday” Instagram Giveaway",
+          "summary": "I would love to see some FreebieSharkers win this cozy holiday bundle! GOOD LUCK! 🎉🎁 The post Taylor Farms “Holiday” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 00:22:33 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/crunch-pak-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/crunch-pak-holiday-sweepstakes.html",
+          "title": "Crunch Pak “Holiday” Sweepstakes",
+          "summary": "1 winner will score a $500 Disney gift card plus Crunch Pak coupons this Christmas! GOOD LUCK! 🎉🎠 The post Crunch Pak “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 00:00:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/monica-andy-10-doors-of-december-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/monica-andy-10-doors-of-december-sweepstakes-10-winners.html",
+          "title": "Monica + Andy “10 Doors of December” Sweepstakes (10 Winners)",
+          "summary": "Up for grabs: 10 x $500 Monica + Andy gift cards, one behind each door! Enter for your shot at one. GOOD LUCK! 🎉🎁 The post Monica + Andy “10 Doors of December” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 18 Dec 2026 23:22:33 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/pepsico-the-perfect-match-sweepstakes-4-winners.html",
           "url": "https://www.freebieshark.com/2026/12/pepsico-the-perfect-match-sweepstakes-4-winners.html",
           "title": "PepsiCo “The Perfect Match” Sweepstakes (4 Winners)",
@@ -729,42 +765,6 @@
           "title": "Dole “Happy Dole-idays” Instagram Giveaway (5 Winners)",
           "summary": "Enter once for your shot at a Dole mystery box full of fun holiday goodies! GOOD LUCK! 🎉🍍 The post Dole “Happy Dole-idays” Instagram Giveaway (5 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 18 Dec 2026 02:27:09 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/honda-x-progressive-bring-home-the-braap-sweepstakes.html",
-          "title": "Honda x Progressive “Bring Home the Braap” Sweepstakes",
-          "summary": "I would love to see a FreebieSharker ride home on a brand-new 2027 Honda CRF450R! GOOD LUCK! 🎉🏍 The post Honda x Progressive “Bring Home the Braap” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 00:00:04 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/dostuff-media-merry-country-christmas-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/dostuff-media-merry-country-christmas-sweepstakes.html",
-          "title": "DoStuff Media “Merry Country Christmas” Sweepstakes",
-          "summary": "One lucky winner scores all nine country vinyl records just in time for Christmas GOOD LUCK! 🎉🎵 The post DoStuff Media “Merry Country Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 23:00:04 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/corona-baywatch-sweepstakes-51-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/corona-baywatch-sweepstakes-51-winners.html",
-          "title": "Corona “Baywatch” Sweepstakes (51 Winners)",
-          "summary": "Win a Corona x Baywatch branded bundle, with 51 chances to score! GOOD LUCK! 🎉🏖 The post Corona “Baywatch” Sweepstakes (51 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 17 Dec 2026 22:00:41 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
