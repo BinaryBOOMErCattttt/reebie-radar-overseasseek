@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-19T13:10:22.751Z",
+  "generatedAt": "2026-12-19T13:46:21.490Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989681",
+          "url": "https://www.ozbargain.com.au/node/989681",
+          "title": "[NSW, ACT] 50% off 1-Year Roadside Assistance - Everyday Care $69.50, Complete Care $124.50, Ultimate Care $154.50 @ NRMA",
+          "summary": "Nrma 50% off Roadside Assistance Everyday Care $69.50 (usually $139.00) Complete Care $124.50 (usually $249.00) Ultimate Care $154.50 (usually $309.00) Offer is 50% discount on Roadside assistance … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 23:11:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989679",
           "url": "https://www.ozbargain.com.au/node/989679",
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Free - Vampire Party @ Steam",
           "summary": "Remember those 4-player party games from 30 years ago? What do you mean you were barely born?! Learn something old, come play Vampire Party! Playing Vampire Party is easy: Grab a rock and throw it … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 04:02:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989563",
-          "url": "https://www.ozbargain.com.au/node/989563",
-          "title": "Nintendo Switch 2 $649 Delivered / C&C @ Target / + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
-          "summary": "Target have dropped price of the Nintendo Switch 2 Console to $649 with Free delivery or pick up in store. Not sure if the $10 off $50 spend at Target works on this. Also Available at Officeworks … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 02:20:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/primals-bora-bora-sweepstakes-3-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/primals-bora-bora-sweepstakes-3-winners.html",
+          "title": "Primals “Bora Bora” Sweepstakes (3 Winners)",
+          "summary": "Enter per entry period for your shot at a dreamy Bora Bora getaway for two at the St. Regis! GOOD LUCK! 🎉🌊 The post Primals “Bora Bora” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 13:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/wyld-gron-mega-trip-sweepstakes-select-states.html",
           "url": "https://www.freebieshark.com/2026/12/wyld-gron-mega-trip-sweepstakes-select-states.html",
@@ -753,18 +765,6 @@
           "title": "Disney+ Perks “Season Sailing” Sweepstakes",
           "summary": "One lucky winner will score a four-night Disney Cruise Line voyage aboard the Disney Believe for up to four guests! GOOD LUCK! 🎉⚓ The post Disney+ Perks “Season Sailing” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 18 Dec 2026 13:00:10 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/target-free-plaid-gift-bag-more-december-19.html",
-          "url": "https://www.freebieshark.com/2026/12/target-free-plaid-gift-bag-more-december-19.html",
-          "title": "Target: FREE Plaid Gift Bag + More (December 19)",
-          "summary": "Head to Target this Saturday, December 19 from 12–4pm to demo the L'Oreal Paris Volume Liberte Mascara and snag a FREE plaid gift bag while supplies last! The post Target: FREE Plaid Gift Bag + More (December 19) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 12:24:52 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
