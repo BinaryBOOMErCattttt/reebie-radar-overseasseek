@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-19T21:10:23.375Z",
+  "generatedAt": "2026-12-19T22:43:19.911Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989694",
+          "url": "https://www.ozbargain.com.au/node/989694",
+          "title": "Full Boar 40% Off: 9pc Recip Blades $24, 10pc Multi-Tool $45, 25pk 125mm Metal Discs $29.98 @ Bunnings",
+          "summary": "Spotted 40% off a few handy Full Boar consumables at Bunnings, thanks to PriceHipster: ​1. Full Boar 230mm Reciprocation Saw Blades Assorted Set - 9 Piece ($24.00, was $39.98) ​Bunnings: … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 07:40:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989692",
           "url": "https://www.ozbargain.com.au/node/989692",
@@ -47,6 +59,18 @@
           "title": "[NSW, ACT] 50% off 1-Year Roadside Assistance - Everyday Care $69.50, Complete Care $124.50, Ultimate Care $154.50 @ NRMA",
           "summary": "Nrma 50% off Roadside Assistance Everyday Care $69.50 (usually $139.00) Complete Care $124.50 (usually $249.00) Ultimate Care $154.50 (usually $309.00) Offer is 50% discount on Roadside assistance … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 23:11:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989679",
+          "url": "https://www.ozbargain.com.au/node/989679",
+          "title": "[VIC, Short Dated] 2kg Chicken Bites $1 @ Patties Factory Outlet, Pakenham",
+          "summary": "2kg bags of frozen crumbed chicken nuggets for $1. They got heaps. Location: 28-46 Bald Hill Rd, Pakenham. And If you're willing to take the train, the shop is only 5-10 minutes' walk … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 22:52:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989601",
+          "url": "https://www.ozbargain.com.au/node/989601",
+          "title": "[PC, Steam] Assassin's Creed Valhalla 90% Off: Complete Ed. $20.99, Ragnarök Ed. $14.99, Deluxe Ed. $11.99, Base $8.99 @ Steam",
+          "summary": "So many different versions of this game and then two season passes but \"complete\" has to mean complete… right? ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 13:18:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989599",
           "url": "https://www.ozbargain.com.au/node/989599",
           "title": "Ubiquiti UniFi UDR7 Dream Router 7 $479 (Was $519) + Shipping ($0 C&C) @ Umart / MSY",
@@ -203,42 +239,6 @@
           "title": "[QLD] 25% off @ Brisbane Airport Parking",
           "summary": "Found this promo code today and confirmed it works across multiple domestic parking options, including bookings over Christmas. Promo code: 25FRF Example prices for 8 days (22–30 … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 12:22:22 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989588",
-          "url": "https://www.ozbargain.com.au/node/989588",
-          "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
-          "summary": "Follow Faith, a daring free runner, as she fights for freedom in the city of Glass. What appears to be an elegant, high-tech city on the outside, has a terrible secret hidden within. Explore every … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 10:29:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989587",
-          "url": "https://www.ozbargain.com.au/node/989587",
-          "title": "ASICS Novablast 6 $175 Delivered @ Shoe Grab",
-          "summary": "Seems like a good price for the latest ASICS Novablast running shoe. Retail price is $260 on the ASICS website, $259 on Rebel Sport and $240 on The Iconic. Highly rated on the Run Repeat … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 10:28:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989586",
-          "url": "https://www.ozbargain.com.au/node/989586",
-          "title": "10% off Sitewide (Free Membership Required) + Delivery ($0 C&C/ $199 Order) @ Dan Murphy's Online & App (Excl. SA, NT)",
-          "summary": "Another day, another Dan's discount! Only 10%, but looks like no minimum spend. Good for stocking up for Christmas. Offer ends Sunday. Not available to residents of South Australia. Offer … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 10:18:19 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/805-beer-pipeline-surfboard-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/805-beer-pipeline-surfboard-sweepstakes.html",
+          "title": "805 Beer “Pipeline Surfboard” Sweepstakes",
+          "summary": "One lucky winner will score a custom 805 x Joe Yee surfboard. GOOD LUCK! 🎉🏄 The post 805 Beer “Pipeline Surfboard” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 22:00:24 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/holla-x-gilson-limited-edition-snowboard-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/holla-x-gilson-limited-edition-snowboard-sweepstakes.html",
@@ -753,18 +765,6 @@
           "title": "Kohl’s: FREE Kohl’s Cash for the First 100 Shoppers (Dec 19-20)",
           "summary": "🛍️ Kohl's is handing out up to $100 in free Kohl's Cash to the first 100 shoppers in store this Saturday and Sunday, December 19-20, but you have to spend it the same day. The post Kohl’s: FREE Kohl’s Cash for the First 100 Shoppers (Dec 19-20) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 18 Dec 2026 19:23:34 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/disney-perks-wwe-royal-rumble-sweepstakes.html",
-          "title": "Disney+ Perks “WWE Royal Rumble” Sweepstakes",
-          "summary": "Enter daily for your shot at a 2-night WWE Royal Rumble trip to Phoenix, AZ! GOOD LUCK! 🎉🌟 The post Disney+ Perks “WWE Royal Rumble” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 19:00:51 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
