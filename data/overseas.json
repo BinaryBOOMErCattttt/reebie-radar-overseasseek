@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-19T07:10:39.762Z",
+  "generatedAt": "2026-12-19T07:19:57.434Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989626",
+          "url": "https://www.ozbargain.com.au/node/989626",
+          "title": "Acer Aspire Lite 14 Ryzen-3 8GB 256GB Laptop $444 (Price Check Button) / $429 (Price Check + Store Pickup) @ The Good Guys",
+          "summary": "How to order: Select the store for pickup that actually has stock. On their website, click on PRICE CHECK which brings down the price to $444 then go to checkout which takes off another $20 for … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 16:36:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989625",
           "url": "https://www.ozbargain.com.au/node/989625",
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Baldur's Gate 3 $58.46 (35% off) @ Steam",
           "summary": "Official Description: Gather your party and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival, and the lure of absolute power. Mysterious abilities … ]]>",
           "publishedAt": "Fri, 18 Dec 2026 22:15:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989534",
-          "url": "https://www.ozbargain.com.au/node/989534",
-          "title": "[Kogan First] Gildan T-Shirt 3-Pack $4, A-Shirt Tank 10-Pack $7, Boxer Briefs 10-Pack $9.99 Delivered @ Gildan Brands via Kogan",
-          "summary": "Gildan Select Men's Cotton Stretch Crew Neck T-Shirt 3 Pack $4 Gildan Men's Crew Neck Tag-Free Short Sleeve Undershirt T-Shirt - 10 Pack $7 Gildan Men's A-Shirt Tank 10 Pack $7 Gildan … ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 20:10:58 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
