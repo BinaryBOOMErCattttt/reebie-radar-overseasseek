@@ -1,16 +1,28 @@
 {
-  "generatedAt": "2026-12-20T07:10:42.813Z",
+  "generatedAt": "2026-12-20T09:10:24.330Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/989753",
-          "url": "https://www.ozbargain.com.au/node/989753",
-          "title": "Thermaltake TH240 V2 ARGB 240mm AIO CPU Cooler $25 + $10.95 Delivery / Free C&C or In-Store @ Mwave",
-          "summary": "Cheapest new water cooler by a large margin for those who want it. Once again at Mwave, In-stock is a lot less risky than At supplier orders. Take caution, and ignore if you don't want to take … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 17:38:16 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989744",
+          "url": "https://www.ozbargain.com.au/node/989744",
+          "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 & Under Free (Adelaide Oval) @ Cricket Australia Ticketek",
+          "summary": "$10 tickets Tickets for Day 5 of the NRMA Insurance Christmas Test are available via Ticketek or at the Adelaide Oval ticket booth tomorrow! Entry will be $10, while tickets for children … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 17:15:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989738",
+          "url": "https://www.ozbargain.com.au/node/989738",
+          "title": "Etihad Business Class One Way Sydney to Munich $3,850 (27, 29, 31 Dec) @ Etihad",
+          "summary": "Etihad has Sydney to Munich in business class for $3,850 one way, with one stop in Abu Dhabi and a 2 hour connection. Google Flights rates this price as low, about $1,130 below the usual price for … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 16:47:18 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -20,7 +32,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989732",
           "url": "https://www.ozbargain.com.au/node/989732",
-          "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 SYD C&C) @ UMKLOGIX",
+          "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
           "summary": "Hello OzBargain! An early Boxing Day deal! We have put together something we hope will hit the sweet spot between performance and value for those who are looking for a mid-range rig. Stock is a bit … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 16:26:09 +1100",
           "kindHint": "deal",
@@ -44,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989727",
           "url": "https://www.ozbargain.com.au/node/989727",
-          "title": "Free Express Shipping on Orders over $49 @ Wild Earth",
+          "title": "Free \"WExpress\" Express Shipping on Orders over $49 @ Wild Earth",
           "summary": "Use code FREEEXPRESS at checkout for free WExpress shipping. Pairs well with items on sale this holiday season. I got 2x Toaks Titanium 3-Piece Cutlery Set, was $37.95 now $35.95 (free std delivery) … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 15:30:59 +1100",
           "kindHint": "deal",
@@ -227,18 +239,6 @@
           "title": "[VIC, Short Dated] 2kg Chicken Bites $1 @ Patties Factory Outlet, Pakenham",
           "summary": "2kg bags of frozen crumbed chicken nuggets for $1. They got heaps. Location: 28-46 Bald Hill Rd, Pakenham. And If you're willing to take the train, the shop is only 5-10 minutes' walk … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 22:52:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989671",
-          "url": "https://www.ozbargain.com.au/node/989671",
-          "title": "[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet",
-          "summary": "About This Game In the late 13th century, the Mongol empire has laid waste to entire nations along their campaign to conquer the East. Tsushima Island is all that stands between mainland Japan and a … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 21:41:32 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
