@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:10:38.898Z",
+  "generatedAt": "2026-12-20T13:10:31.117Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -47,6 +47,18 @@
           "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
           "summary": "Everyone's favourite bowling simulator, back down to the same price as the Black Friday deal. If you play this while looking through a mirror, you can turn your copy of GTA IV into VI ]]>",
           "publishedAt": "Sun, 20 Dec 2026 20:33:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989758",
+          "url": "https://www.ozbargain.com.au/node/989758",
+          "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
+          "summary": "SKU MFEA4X/A Order by midnight Tuesday 22 December and we'll upgrade you to express shipping, on us. No minimum spend. If you don't want the headset, you may try price matching at … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 18:52:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[PC, Epic] Free - 1000xRESIST @ Epic Games",
           "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-ada7b5750a1e45… ]]>",
           "publishedAt": "Sun, 20 Dec 2026 02:07:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989687",
-          "url": "https://www.ozbargain.com.au/node/989687",
-          "title": "50% Off Blind Boxes + Delivery ($0 C&C / In-Store) @ EB Games",
-          "summary": "Plenty of blind boxes, some popmart ones and some pretty good deals :) ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 01:03:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
