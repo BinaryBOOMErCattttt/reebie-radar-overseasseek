@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-20T05:10:24.536Z",
+  "generatedAt": "2026-12-20T07:10:42.813Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989753",
+          "url": "https://www.ozbargain.com.au/node/989753",
+          "title": "Thermaltake TH240 V2 ARGB 240mm AIO CPU Cooler $25 + $10.95 Delivery / Free C&C or In-Store @ Mwave",
+          "summary": "Cheapest new water cooler by a large margin for those who want it. Once again at Mwave, In-stock is a lot less risky than At supplier orders. Take caution, and ignore if you don't want to take … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 17:38:16 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989732",
+          "url": "https://www.ozbargain.com.au/node/989732",
+          "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 SYD C&C) @ UMKLOGIX",
+          "summary": "Hello OzBargain! An early Boxing Day deal! We have put together something we hope will hit the sweet spot between performance and value for those who are looking for a mid-range rig. Stock is a bit … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 16:26:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989729",
+          "url": "https://www.ozbargain.com.au/node/989729",
+          "title": "[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop",
+          "summary": "Nintendo eShop (Nintendo Switch, Nintendo Switch 2) Microsoft Store (Xbox One, Xbox Series S|X, PC) Epic Games Store - $1.43 Not currently on sale on the PlayStation Store for PS4 or PS5. Crossover … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 15:56:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989727",
           "url": "https://www.ozbargain.com.au/node/989727",
@@ -47,18 +83,6 @@
           "title": "[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox",
           "summary": "The stars brought them. Now it's up to you to stop them. An alien force of mischievous, relentless beboks has invaded Earth — and you're humanity's last hope. Grab your blaster, … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 13:41:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989714",
-          "url": "https://www.ozbargain.com.au/node/989714",
-          "title": "[PC, Steam] Humble Choice 12 Months Subscription $163.18 @ Humble Bundle",
-          "summary": "Same as black friday, Humble Bundle have $40US off the price of an annual subscription. Same $AU price as BF too at $163.18. Regular price is $219.95. Runs until 11:59pm on 25th Dec PT. ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 13:11:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet",
           "summary": "About This Game In the late 13th century, the Mongol empire has laid waste to entire nations along their campaign to conquer the East. Tsushima Island is all that stands between mainland Japan and a … ]]>",
           "publishedAt": "Sat, 19 Dec 2026 21:41:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989652",
-          "url": "https://www.ozbargain.com.au/node/989652",
-          "title": "Macpac Cascade AzTec V2 75L Hiking Pack $220 (Was $600) Delivered / C&C / in Limited Stores @ BCF",
-          "summary": "🎒 Big pack energy without the big pack bill 😄 $220 clearance at BCF, down from $290 at BCF in July and well under the $600 was price Macpac lists its Cascade 75L at $559.99 member price … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 18:47:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989651",
-          "url": "https://www.ozbargain.com.au/node/989651",
-          "title": "Scorpion EXO-491 Matt Black Helmet Size S/2XL $104.90 (RRP $299.94) Delivered @ Peter Stevens",
-          "summary": "Currently on sale for what seems like a decent price. With many sizes available. Edit- S and 2XL left only. EXO-391 also on sale with many sizes, no drop-down sun visor. Listed in the Winter24 … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 18:24:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
