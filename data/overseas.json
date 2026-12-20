@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-20T19:45:01.234Z",
+  "generatedAt": "2026-12-20T21:10:23.622Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989803",
+          "url": "https://www.ozbargain.com.au/node/989803",
+          "title": "Back to the Future trilogy $7.99 @ Apple TV",
+          "summary": "Three films for $7.99. Doesn’t take a sports almanac to recognise the value in this one. ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 06:15:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989798",
           "url": "https://www.ozbargain.com.au/node/989798",
@@ -227,18 +239,6 @@
           "title": "Bulknews EU Usenet Blocks 6TB €14.99 (~A$24.77), 12TB €30 (~A$49.53) @ Bulknews",
           "summary": "Pretty decent deal for non expiring Usenet blocks EU server, I'm getting good speeds up to 40mb/s+ on a 500/50 connection Official code for 6TB is bf251 but that brings it to €18 so in true … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 10:10:09 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989699",
-          "url": "https://www.ozbargain.com.au/node/989699",
-          "title": "20% off Tropical Pink & Wild Rose YETI Tumblers & Drink Bottles (Member's Price) + $12 Delivery ($0 with $100 Spend) @ Macpac",
-          "summary": "Looks like the YETI hype has finally cooled off. Turns out even overpriced drinkware can't stay hot forever. 20% discount just on Tropical Pink and Wild Rose items. Note - can be used with the … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 09:42:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-neutrogena-original-facial-cleansing-bar-only-1-08.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-neutrogena-original-facial-cleansing-bar-only-1-08.html",
+          "title": "Amazon: Neutrogena Original Facial Cleansing Bar – Only $1.08",
+          "summary": "This Neutrogena Facial Cleansing Bar drops to as low as 88 cents on Amazon after stacking a digital coupon with Subscribe & Save! 🧼 The post Amazon: Neutrogena Original Facial Cleansing Bar – Only $1.08 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 20:14:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/landmark-event-co-dream-wedding-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/landmark-event-co-dream-wedding-sweepstakes.html",
+          "title": "Landmark Event Co. “Dream Wedding” Sweepstakes",
+          "summary": "A full dream wedding for up to 100 guests at the Fremont Foundry in Seattle could be yours! GOOD LUCK! 🎉✨ The post Landmark Event Co. “Dream Wedding” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 20:00:29 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/ab-eagles-recycle-rewards-instant-win-game-12-winners.html",
           "url": "https://www.freebieshark.com/2026/12/ab-eagles-recycle-rewards-instant-win-game-12-winners.html",
           "title": "AB Eagles “Recycle Rewards” Instant Win Game (12 Winners)",
@@ -741,30 +765,6 @@
           "title": "Amazon: Welch’s Fruit Snacks 60-Pack – Only $8.79",
           "summary": "Grab a 60-pack of Welch's Fruit Snacks on Amazon for as low as $7.99 shipped when you stack the digital coupon with Subscribe & Save! 🍇 The post Amazon: Welch’s Fruit Snacks 60-Pack – Only $8.79 appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 14:18:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/demain-paris-for-two-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/demain-paris-for-two-sweepstakes.html",
-          "title": "Demain “Paris for Two” Sweepstakes",
-          "summary": "Three nights in a four-star Paris hotel plus a diamond necklace could be yours this winter! GOOD LUCK! 🎉✨ The post Demain “Paris for Two” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 14:00:39 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/primals-bora-bora-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/primals-bora-bora-sweepstakes-3-winners.html",
-          "title": "Primals “Bora Bora” Sweepstakes (3 Winners)",
-          "summary": "Enter per entry period for your shot at a dreamy Bora Bora getaway for two at the St. Regis! GOOD LUCK! 🎉🌊 The post Primals “Bora Bora” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 13:00:26 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
