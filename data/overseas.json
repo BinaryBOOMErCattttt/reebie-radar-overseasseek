@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-20T15:30:18.628Z",
+  "generatedAt": "2026-12-20T17:10:22.071Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989798",
+          "url": "https://www.ozbargain.com.au/node/989798",
+          "title": "[PC, Epic] Free - Graveyard Keeper @ Epic Games",
+          "summary": "Weekly free games from Epic Games, available from Mon 21 Dec 3:00 AM AEDT until Tue 22 Dec 3:00 AM AEDT (Sydney time). Graveyard Keeper - Check-out - Store Graveyard Keeper Check-out All (Must be … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 02:08:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989795",
+          "url": "https://www.ozbargain.com.au/node/989795",
+          "title": "25% off RRP Storewide, 50% off Selected Penrite Engine Oils (e.g. Full Synthetic 5W-30 6L $45.49) @ Supercheap Auto",
+          "summary": "25% off sitewide sale using the code SUPER. Two days only. 50% off Penrite engine oils. E.g. Penrite Full Synthetic Everyday Engine Oil 5W-30 6 Litre $45.49. Excludes Blahst, Quad Lock, Tyres, … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 01:19:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989776",
           "url": "https://www.ozbargain.com.au/node/989776",
@@ -54,35 +78,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989758",
-          "url": "https://www.ozbargain.com.au/node/989758",
-          "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
-          "summary": "SKU MFEA4X/A Order by midnight Tuesday 22 December and we'll upgrade you to express shipping, on us. No minimum spend. If you don't want the headset, you may try price matching at … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 18:52:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989744",
           "url": "https://www.ozbargain.com.au/node/989744",
           "title": "[SA] Australia vs New Zealand Test Day 5 $10 Tickets, Children Aged 15 & Under Free (Adelaide Oval) @ Cricket Australia Ticketek",
           "summary": "$10 tickets Tickets for Day 5 of the NRMA Insurance Christmas Test are available via Ticketek or at the Adelaide Oval ticket booth tomorrow! Entry will be $10, while tickets for children … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 17:15:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989732",
-          "url": "https://www.ozbargain.com.au/node/989732",
-          "title": "Gaming PC: AMD 9600X, Asus RTX 5060 Ti 16GB, B650M, 32GB RAM, 1TB SSD $2543 | RX 9060XT 16GB $2127 + Del ($0 NSW C&C) @ UMKLOGIX",
-          "summary": "Hello OzBargain! An early Boxing Day deal! We have put together something we hope will hit the sweet spot between performance and value for those who are looking for a mid-range rig. Stock is a bit … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 16:26:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,18 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/buffalo-jackson-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/buffalo-jackson-holiday-sweepstakes.html",
+          "title": "Buffalo Jackson “Holiday” Sweepstakes",
+          "summary": "One winner scores up to $1,000 in rugged leather gear just in time for Christmas. GOOD LUCK! 🎉🏞️ The post Buffalo Jackson “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 16:00:23 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/dutch-bros-coffee-dutch-run-rewind-instagram-giveaway-10-winners.html",
           "url": "https://www.freebieshark.com/2026/12/dutch-bros-coffee-dutch-run-rewind-instagram-giveaway-10-winners.html",
           "title": "Dutch Bros Coffee “Dutch Run Rewind” Instagram Giveaway (10 Winners)",
@@ -758,24 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/monica-andy-10-doors-of-december-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/monica-andy-10-doors-of-december-sweepstakes-10-winners.html",
-          "title": "Monica + Andy “10 Doors of December” Sweepstakes (10 Winners)",
-          "summary": "Up for grabs: 10 x $500 Monica + Andy gift cards, one behind each door! Enter for your shot at one. GOOD LUCK! 🎉🎁 The post Monica + Andy “10 Doors of December” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 18 Dec 2026 23:22:33 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+          "title": "Graveyard Keeper (Epic Games) Giveaway",
+          "summary": "Running a medieval graveyard sounds peaceful until the bodies start piling up. Graveyard Keeper is free on the Epic Games Store for 24 hours, and it's a management sim where you build up your cemetery, gather resources, craft items and explore dungeons. Don´t miss it!",
+          "publishedAt": "2026-12-20 11:04:38",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$19.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
           "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
@@ -792,36 +807,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-          "title": "1000xRESIST (Epic Games) Giveaway",
-          "summary": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
-          "publishedAt": "2026-12-19 11:06:03",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$19.99",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-          "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-          "title": "Vampire Party (Steam) Giveaway",
-          "summary": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-          "publishedAt": "2026-12-18 12:18:18",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$1.99",
-            "platforms": "PC, Steam"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
           "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
           "title": "Circle Empires (GOG) Giveaway",
@@ -834,21 +819,6 @@
             "source": "gamerpower",
             "worth": "$8.99",
             "platforms": "PC, GOG"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-          "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-          "title": "Nightholme Playtest (Steam) Key Giveaway",
-          "summary": "Wraithford is calling, Grimrunners! Nightholme playtest keys are free on Alienware Arena while keys last, giving you access to the first closed playtest running December 17-20. Hunt alone or in duos in this 12-player third-person PvEvP extraction game from Studio Ellipsis.",
-          "publishedAt": "2026-12-17 22:08:41",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Steam"
           }
         },
         {
@@ -1107,21 +1077,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-          "title": "MOLOKAUST (itch.io) Giveaway",
-          "summary": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-          "publishedAt": "2026-10-28 16:45:37",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$10.00",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
           "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
           "title": "ANCIENT EVIL (IndieGala) Giveaway",
@@ -1374,6 +1329,51 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
+          "url": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
+          "title": "World of Tanks Blitz - Welcome Bundle (Steam) Giveaway",
+          "summary": "Claim your free World of Tanks Blitz - Welcome Bundle DLC via Steam until June 15 and unlock 500,000 credits, 1 Thunder and Lightning Rare camo certificate, plus 3 days of premium account.",
+          "publishedAt": "2026-05-10 08:14:42",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6a0076b2a84f1.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
+          "url": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
+          "title": "Without a Hitch UFO Hat Key Giveaway",
+          "summary": "Grab your free Without a Hitch UFO hat and show off your extraterrestrial style!",
+          "publishedAt": "2026-05-05 13:07:38",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69fa23daacfcb.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "title": "Arknights: Endfield Gift Pack Key Giveaway",
+          "summary": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-04-17 11:51:50",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Android, iOS"
           }
         }
       ]
