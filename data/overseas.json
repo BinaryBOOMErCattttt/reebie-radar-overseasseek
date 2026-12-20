@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-20T23:00:14.406Z",
+  "generatedAt": "2026-12-20T23:10:32.103Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989815",
+          "url": "https://www.ozbargain.com.au/node/989815",
+          "title": "Free Fast Delivery On Orders Above $30 (Some Exclusions), 1/2 Price Cancer Council, Hamilton SPF @ Chemist Warehouse",
+          "summary": "Chemist Warehouse is offering free fast delivery for orders above $30 for the next few days. Good to stack with 1/2 price Cancer Council and 1/2 price Hamilton sunscreens. Check out my previous posts … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 09:44:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989810",
           "url": "https://www.ozbargain.com.au/node/989810",
@@ -119,18 +131,6 @@
           "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
           "summary": "Everyone's favourite bowling simulator, back down to the same price as the Black Friday deal. If you play this while looking through a mirror, you can turn your copy of GTA IV into VI ]]>",
           "publishedAt": "Sun, 20 Dec 2026 20:33:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989758",
-          "url": "https://www.ozbargain.com.au/node/989758",
-          "title": "Apple AirTag 4-Pack (2nd Gen) + Bonus HyperX Cloud Mini Headset $119 Delivered @ Hub by Triforce",
-          "summary": "SKU MFEA4X/A Order by midnight Tuesday 22 December and we'll upgrade you to express shipping, on us. No minimum spend. If you don't want the headset, you may try price matching at … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 18:52:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,18 +496,6 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.freebieshark.com/2026/12/cool-material-great-escape-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/cool-material-great-escape-sweepstakes.html",
-          "title": "Cool Material “Great Escape” Sweepstakes",
-          "summary": "Imagine winning a luxury Mexico getaway for two, plus gear from Nixon and Huckberry! Enter now for your shot. GOOD LUCK! 🎉✈️ The post Cool Material “Great Escape” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 22:00:43 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
           "externalId": "https://www.freebieshark.com/2026/12/pure-flix-christmas-ornaments-sweepstakes-7-winners.html",
           "url": "https://www.freebieshark.com/2026/12/pure-flix-christmas-ornaments-sweepstakes-7-winners.html",
           "title": "Pure Flix “Christmas Ornaments” Sweepstakes (7 Winners)",
@@ -765,6 +753,18 @@
           "title": "Tylers Coffees “12 Days of Christmas” Sweepstakes (12 Winners)",
           "summary": "Enter once for your shot at a Jura ENA 4 coffee machine or one of 11 mystery gift packages from Tylers Coffees! GOOD LUCK! 🎉☕ The post Tylers Coffees “12 Days of Christmas” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 16:00:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/guitar-center-wish-list-sweepstakes-10-winners-2.html",
+          "url": "https://www.freebieshark.com/2026/12/guitar-center-wish-list-sweepstakes-10-winners-2.html",
+          "title": "Guitar Center “Wish List” Sweepstakes (10 Winners)",
+          "summary": "Up for grabs: a $500 Guitar Center gift card for 10 winners, log in and create a Wish List for your shot! GOOD LUCK! 🎉🎸 The post Guitar Center “Wish List” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 15:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
