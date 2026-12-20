@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-20T03:15:26.247Z",
+  "generatedAt": "2026-12-20T05:10:24.536Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989727",
+          "url": "https://www.ozbargain.com.au/node/989727",
+          "title": "Free Express Shipping on Orders over $49 @ Wild Earth",
+          "summary": "Use code FREEEXPRESS at checkout for free WExpress shipping. Pairs well with items on sale this holiday season. I got 2x Toaks Titanium 3-Piece Cutlery Set, was $37.95 now $35.95 (free std delivery) … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 15:30:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989720",
+          "url": "https://www.ozbargain.com.au/node/989720",
+          "title": "[PC, Mac, Linux, Steam] Free - Tulpa @ Steam",
+          "summary": "Tulpa is now free. If you would like to support us, the Tulpa Supporter Pack has Red Aura's soundtrack in full, wallpapers of the four worlds and an artbook. Two beings entwined by fate: a girl … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 14:42:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989717",
+          "url": "https://www.ozbargain.com.au/node/989717",
+          "title": "50% off HOYTS Regular Combo $11.30 @ NAB Goodies (NAB Payment & App Required)",
+          "summary": "Claim the 50% off a regular combo offer only Visit the NAB Goodies HOYTS partner page Click on the food and drink tab and select your discounted HOYTS Regular Combo(s) Purchase online using your … ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 13:48:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989716",
           "url": "https://www.ozbargain.com.au/node/989716",
-          "title": "[PC, Xbox One, Series S/X] Free Game: Bebok Invasion @ Xbox",
+          "title": "[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox",
           "summary": "The stars brought them. Now it's up to you to stop them. An alien force of mischievous, relentless beboks has invaded Earth — and you're humanity's last hope. Grab your blaster, … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 13:41:45 +1100",
           "kindHint": "deal",
@@ -32,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989713",
           "url": "https://www.ozbargain.com.au/node/989713",
-          "title": "10% off $100 Uber, $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa, + Eats Gift Cards (1 Per Customer) @ Afterpay App",
+          "title": "10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App",
           "summary": "How to use Uber gift cards to pay for past Uber and Uber Eats purchases Gift Card Where is this gift card accepted? (Information sourced from the Ultimate gift card website.) Ultimate … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 12:52:58 +1100",
           "kindHint": "deal",
@@ -198,47 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989644",
-          "url": "https://www.ozbargain.com.au/node/989644",
-          "title": "Oral-B iO Series 3 Clean & Gum Protect Electric Toothbrush, Ice Blue $69.90 ($62.91 with uBank, RRP $199) Delivered @ Amazon AU",
-          "summary": "not ATL but close, but 10% off from ubank makes it ATL i think. many said series 3 is the sweet spot unless you want bluetooth and other blings Features: For healthier gums in just 1 week … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 17:30:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989627",
-          "url": "https://www.ozbargain.com.au/node/989627",
-          "title": "La Roche-Posay 40% off + $9.95 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Member Order) @ Priceline",
-          "summary": "La Roche-posay 40% off @ Priceline Pharmacy and Topcashback has upsized 7% cashback Good price for Anthelios Wet Skin Sunscreen SPF 50+ 200mL $28.79 which fwiw was recommended by Choice and tested … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 17:01:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989626",
-          "url": "https://www.ozbargain.com.au/node/989626",
-          "title": "Acer Aspire Lite 14 Ryzen-3 8GB 256GB Laptop $444 (Price Check Button) + Del ($429 C&C until 24/12) @ The Good Guys",
-          "summary": "How to order: Select the store for pickup that actually has stock. On their website, click on PRICE CHECK which brings down the price to $444 then go to checkout which takes off another $20 for … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 16:36:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989622",
-          "url": "https://www.ozbargain.com.au/node/989622",
-          "title": "Dragonpass Airport Lounge Pass (1,400+ Lounges Worldwide) $48.99 Per Entry @ Wise",
-          "summary": "I just discovered that additional Amex platinum card holders don't get Priority pass access anymore :( I have been browsing alternatives, but luckily I have 2 free passes with mycard. Anyway I … ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 16:08:26 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/989651",
+          "url": "https://www.ozbargain.com.au/node/989651",
+          "title": "Scorpion EXO-491 Matt Black Helmet Size S/2XL $104.90 (RRP $299.94) Delivered @ Peter Stevens",
+          "summary": "Currently on sale for what seems like a decent price. With many sizes available. Edit- S and 2XL left only. EXO-391 also on sale with many sizes, no drop-down sun visor. Listed in the Winter24 … ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 18:24:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
