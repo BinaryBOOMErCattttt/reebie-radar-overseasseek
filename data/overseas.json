@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-20T21:10:23.622Z",
+  "generatedAt": "2026-12-20T23:00:14.406Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989810",
+          "url": "https://www.ozbargain.com.au/node/989810",
+          "title": "In Store $30 Voucher via SMS (Min $200 Spend) @ The Good Guys",
+          "summary": "Received the following text just now: From The Good Guys Just for you! Here's a Boxing Day Sale $30 voucher to use IN STORE ONLY from now on an eligible purchase over $200. 1 offer per person. … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 09:09:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989808",
+          "url": "https://www.ozbargain.com.au/node/989808",
+          "title": "Autoglym Fully Loaded Clean & Gleam Detailing Kit $74.99 (Was $99.99) + Delivery ($0 C&C from Limited Stores) @ Supercheap Auto",
+          "summary": "Exclusive Supercheap Auto kit containing full-size Autoglym products plus accessories. Official promotions list the kit at RRP $99.99 with a total individual product value of $226. The Autoglym … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 08:40:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989806",
+          "url": "https://www.ozbargain.com.au/node/989806",
+          "title": "10% off UberEATS Gift Card (Max Gift Card Value $200), App Required, 1 Redemption Only @ UberEATS",
+          "summary": "Found this morning in the app as a banner. Uber eats Gift card, 10% off. Send as a \"gift\". Seems to be a $200 Max. Can only be redeemed one time. ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 08:21:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989803",
           "url": "https://www.ozbargain.com.au/node/989803",
-          "title": "Back to the Future trilogy $7.99 @ Apple TV",
+          "title": "Back to The Future Trilogy $7.99 @ Apple TV",
           "summary": "Three films for $7.99. Doesn’t take a sports almanac to recognise the value in this one. ]]>",
           "publishedAt": "Mon, 21 Dec 2026 06:15:50 +1100",
           "kindHint": "deal",
@@ -21,7 +57,7 @@
           "externalId": "https://www.ozbargain.com.au/node/989798",
           "url": "https://www.ozbargain.com.au/node/989798",
           "title": "[PC, Epic] Free - Graveyard Keeper @ Epic Games",
-          "summary": "Free game from Epic Games, available from Mon 21 Dec 3:00 AM AEDT until Tue 22 Dec 3:00 AM AEDT (Sydney time). Graveyard Keeper - Check-out - Store Graveyard Keeper Check-out All (Must be logged in … ]]>",
+          "summary": "Free game from Epic Games, available from Mon 21 Dec 3:00 AM AEDT until Tue 22 Dec 3:00 AM AEDT (Sydney time). Graveyard Keeper - Check-out ]]>",
           "publishedAt": "Mon, 21 Dec 2026 02:08:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -44,7 +80,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989776",
           "url": "https://www.ozbargain.com.au/node/989776",
-          "title": "[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+          "title": "[PS5, XBX] The Blood of Dawnwalker Day One Edition $64 (Was $99) + Delivery ($0 C&C / In-Store) @ JB Hi-Fi",
           "summary": "The Blood of Dawnwalker day one steelbook edition is on sale again, down to $64 from $99. The game recently won the RPG of the year award at the game awards and IGN for 2026. If you have an upbank … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 21:28:27 +1100",
           "kindHint": "deal",
@@ -56,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989768",
           "url": "https://www.ozbargain.com.au/node/989768",
-          "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco",
+          "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco (Membership Required)",
           "summary": "A great little globe table fan, very powerful, highly recommended. Price valid from 21/12/2026 to 17/01/2027. ]]>",
           "publishedAt": "Sun, 20 Dec 2026 21:01:52 +1100",
           "kindHint": "deal",
@@ -174,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989716",
-          "url": "https://www.ozbargain.com.au/node/989716",
-          "title": "[PC, XB1, XSX] Free Game: Bebok Invasion @ Xbox",
-          "summary": "The stars brought them. Now it's up to you to stop them. An alien force of mischievous, relentless beboks has invaded Earth — and you're humanity's last hope. Grab your blaster, … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 13:41:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989713",
           "url": "https://www.ozbargain.com.au/node/989713",
           "title": "10% off Gift Cards: $100 Uber, UberEats / $50 Ultimate Students, Her, Baby & Mum, Beauty & Spa (Max 1 Per Brand) @ Afterpay App",
@@ -215,30 +239,6 @@
           "title": "[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop",
           "summary": "Hogwarts Legacy for Nintendo Switch down to $8.99 (inc. GST), normally $89.95. 90% off! https://ec.nintendo.com/AU/en/titles/70010000062277 Digital download. Switch 2 compatible. Downloadable … ]]>",
           "publishedAt": "Sun, 20 Dec 2026 12:04:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989710",
-          "url": "https://www.ozbargain.com.au/node/989710",
-          "title": "ToolPRO Christmas Advent Calendar 2026 Tool Kit $29 (Was $58.99) + Delivery ($0 C&C / in-Store) @ Supercheap Auto",
-          "summary": "Countdown is almost over, Advent calender on clearance, great way to get a good deal on a ratchet set perfect for the car etc… Inside are a 3/8 inch drive 72-tooth ratchet handle, metric … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 11:50:15 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989703",
-          "url": "https://www.ozbargain.com.au/node/989703",
-          "title": "Bulknews EU Usenet Blocks 6TB €14.99 (~A$24.77), 12TB €30 (~A$49.53) @ Bulknews",
-          "summary": "Pretty decent deal for non expiring Usenet blocks EU server, I'm getting good speeds up to 40mb/s+ on a 500/50 connection Official code for 6TB is bf251 but that brings it to €18 so in true … ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 10:10:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/cool-material-great-escape-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/cool-material-great-escape-sweepstakes.html",
+          "title": "Cool Material “Great Escape” Sweepstakes",
+          "summary": "Imagine winning a luxury Mexico getaway for two, plus gear from Nixon and Huckberry! Enter now for your shot. GOOD LUCK! 🎉✈️ The post Cool Material “Great Escape” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 22:00:43 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/pure-flix-christmas-ornaments-sweepstakes-7-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/pure-flix-christmas-ornaments-sweepstakes-7-winners.html",
+          "title": "Pure Flix “Christmas Ornaments” Sweepstakes (7 Winners)",
+          "summary": "Up for grabs: 7 sets of 17 collectible Great American Christmas movie ornaments! Enter for your chance to win. GOOD LUCK! 🎉🎄 The post Pure Flix “Christmas Ornaments” Sweepstakes (7 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 21:00:29 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/amazon-neutrogena-original-facial-cleansing-bar-only-1-08.html",
           "url": "https://www.freebieshark.com/2026/12/amazon-neutrogena-original-facial-cleansing-bar-only-1-08.html",
           "title": "Amazon: Neutrogena Original Facial Cleansing Bar – Only $1.08",
@@ -741,30 +765,6 @@
           "title": "Tylers Coffees “12 Days of Christmas” Sweepstakes (12 Winners)",
           "summary": "Enter once for your shot at a Jura ENA 4 coffee machine or one of 11 mystery gift packages from Tylers Coffees! GOOD LUCK! 🎉☕ The post Tylers Coffees “12 Days of Christmas” Sweepstakes (12 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 16:00:04 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/guitar-center-wish-list-sweepstakes-10-winners-2.html",
-          "url": "https://www.freebieshark.com/2026/12/guitar-center-wish-list-sweepstakes-10-winners-2.html",
-          "title": "Guitar Center “Wish List” Sweepstakes (10 Winners)",
-          "summary": "Up for grabs: a $500 Guitar Center gift card for 10 winners, log in and create a Wish List for your shot! GOOD LUCK! 🎉🎸 The post Guitar Center “Wish List” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 15:00:22 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-welchs-fruit-snacks-60-pack-only-8-79.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-welchs-fruit-snacks-60-pack-only-8-79.html",
-          "title": "Amazon: Welch’s Fruit Snacks 60-Pack – Only $8.79",
-          "summary": "Grab a 60-pack of Welch's Fruit Snacks on Amazon for as low as $7.99 shipped when you stack the digital coupon with Subscribe & Save! 🍇 The post Amazon: Welch’s Fruit Snacks 60-Pack – Only $8.79 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 14:18:47 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
