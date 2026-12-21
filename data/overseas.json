@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-21T20:42:17.988Z",
+  "generatedAt": "2026-12-21T21:10:26.080Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989943",
+          "url": "https://www.ozbargain.com.au/node/989943",
+          "title": "The Godfather Trilogy $7.99 @ Apple TV",
+          "summary": "All two films plus a third one I guess for $7.99. You don’t need an AppleTV+ sub to buy these. You can stream at 4k or download a permanent, unrevokable copy to play on Apple devices at 1080p; for … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 06:13:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989926",
+          "url": "https://www.ozbargain.com.au/node/989926",
+          "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (WNBL27 Round 10) @ Hungry Jack's",
+          "summary": "1) Massive shoutout to new2onlineshopping for feeding us NBL cheeseburgers for so many weeks now, you da real MVP. 2) The CODE WORD is: SPARKLE —- just follow the link, enter your details that … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 22:58:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989917",
           "url": "https://www.ozbargain.com.au/node/989917",
@@ -215,30 +239,6 @@
           "title": "40% off All Travel eSIMs (Bali, Japan, NZ, USA, Europe & More) from $3.54 @ E.Tel",
           "summary": "Hey OzBargainers! 👋 Our Boxing Day sale is on: a flat 40% off every E.Tel Travel eSIM. No tiers, no minimum spend. Bali/Indonesia, Japan, New Zealand, the USA, Europe and 200+ more destinations. … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 10:18:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989819",
-          "url": "https://www.ozbargain.com.au/node/989819",
-          "title": "Samsung 77\" OLED S90H 4K TV (2026) $3,024.45 + Bonus 27\" FHD Monitor + $49 Delivery @ Samsung Education Store",
-          "summary": "$3,024.45 is probably the ATL tag price, get the further discount as following: 5% First time purchase: Most likely automatically applied during checkout, tested both on web and app 5% Loyalty … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 09:53:09 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989815",
-          "url": "https://www.ozbargain.com.au/node/989815",
-          "title": "Free Fast Delivery On Orders Above $30 (Some Exclusions), 1/2 Price Cancer Council, Hamilton SPF @ Chemist Warehouse",
-          "summary": "Chemist Warehouse is offering free fast delivery for orders above $30 for the next few days. Good to stack with 1/2 price Cancer Council and 1/2 price Hamilton sunscreens. Check out my previous posts … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 09:44:01 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
