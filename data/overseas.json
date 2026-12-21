@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:10:28.112Z",
+  "generatedAt": "2026-12-21T19:10:23.663Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -23,6 +23,18 @@
           "title": "10% off Google Play eGift Cards (1 Order Per Customer Per Day, Max $2,500 Order) @ Giftcards.com.au",
           "summary": "Terms and Conditions apply. 10% off Google Play gift code. Offer available 21/12/2026 from 9am AEDT to 23/12/2026 5pm AEDT. Limited Time Only. No rainchecks. Offer only available from … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 18:52:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989897",
+          "url": "https://www.ozbargain.com.au/node/989897",
+          "title": "40% off Sitewide + $9.99 Delivery ($0 with $129 Order) @ Under Armour",
+          "summary": "Under Armour's Boxing Day sale is now live! Get 40% off sitewide across Under Armour Australia's online store. 40% off sitewide (prices as marked) No coupon code required. $9.99 … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 18:10:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "10% off UberEATS Gift Card (Max Gift Card Value $200), App Required, 1 Redemption Only @ UberEATS",
           "summary": "Found this morning in the app as a banner. Uber eats Gift card, 10% off. Send as a \"gift\". Seems to be a $200 Max. Can only be redeemed one time. ]]>",
           "publishedAt": "Mon, 21 Dec 2026 08:21:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989803",
-          "url": "https://www.ozbargain.com.au/node/989803",
-          "title": "Back to The Future Trilogy $7.99 @ Apple TV",
-          "summary": "Three films for $7.99. Doesn’t take a sports almanac to recognise the value in this one. ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 06:15:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/tourradar-win-a-trip-for-two-in-egypt-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/tourradar-win-a-trip-for-two-in-egypt-sweepstakes.html",
+          "title": "TourRadar “Win a Trip for Two in Egypt” Sweepstakes",
+          "summary": "One lucky winner will score a 9-day Egypt tour for two this holiday season. GOOD LUCK! 🎉✈️ The post TourRadar “Win a Trip for Two in Egypt” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 18:00:37 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/free-pendulum-movie-ticket-on-fandango.html",
+          "url": "https://www.freebieshark.com/2026/12/free-pendulum-movie-ticket-on-fandango.html",
+          "title": "FREE Pendulum Movie Ticket on Fandango",
+          "summary": "🎬 Grab a free ticket to see Pendulum in theaters by using promo code HEAL on Fandango, valid for showings December 31 through January 3. The post FREE Pendulum Movie Ticket on Fandango appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 17:50:44 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/taxslayer-slay-your-refund-sweepstakes-15-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/taxslayer-slay-your-refund-sweepstakes-15-winners.html",
+          "title": "TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners)",
+          "summary": "Up for grabs: $3,804 cash for each of 15 winners! Enter for your shot at the prize. GOOD LUCK! 🎉💰 The post TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 17:00:37 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/target-free-laundry-bag-giveaway-more-december-27.html",
           "url": "https://www.freebieshark.com/2026/12/target-free-laundry-bag-giveaway-more-december-27.html",
           "title": "Target: FREE Laundry Bag Giveaway + More (December 27)",
@@ -734,48 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/lego-store-free-mini-ferrari-event-january-24.html",
-          "url": "https://www.freebieshark.com/2026/12/lego-store-free-mini-ferrari-event-january-24.html",
-          "title": "LEGO Store: FREE Mini Ferrari Event (January 24)",
-          "summary": "LEGO stores are hosting a FREE Mini Ferrari F80 Make & Take event on January 24, 2027 from 12-2 PM for adults 18+! The post LEGO Store: FREE Mini Ferrari Event (January 24) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 00:00:13 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/penguin-random-house-banned-book-bundle-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/penguin-random-house-banned-book-bundle-sweepstakes.html",
-          "title": "Penguin Random House “Banned Book Bundle” Sweepstakes",
-          "summary": "One lucky winner could score a 25-book Banned Book Bundle this holiday season. GOOD LUCK! 🎉📚 The post Penguin Random House “Banned Book Bundle” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 23:00:04 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/805-beer-pipeline-surfboard-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/805-beer-pipeline-surfboard-sweepstakes.html",
-          "title": "805 Beer “Pipeline Surfboard” Sweepstakes",
-          "summary": "One lucky winner will score a custom 805 x Joe Yee surfboard. GOOD LUCK! 🎉🏄 The post 805 Beer “Pipeline Surfboard” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 22:00:24 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+          "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+          "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+          "summary": "A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.",
+          "publishedAt": "2026-12-21 12:39:16",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$6.99",
+            "platforms": "PC, Steam"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
@@ -1359,21 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
-          "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
-          "title": "Arknights: Endfield Gift Pack Key Giveaway",
-          "summary": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
-          "publishedAt": "2026-04-17 11:51:50",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Android, iOS"
           }
         }
       ]
