@@ -1,26 +1,14 @@
 {
-  "generatedAt": "2026-12-21T13:10:41.087Z",
+  "generatedAt": "2026-12-21T15:10:27.533Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/989926",
-          "url": "https://www.ozbargain.com.au/node/989926",
-          "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (WNBL27 Round 10) @ Hungry Jack's",
-          "summary": "1) Massive shoutout to new2onlineshopping for feeding us NBL cheeseburgers for so many weeks now, you da real MVP. 2) The CODE WORD is: SPARKLE —- just follow the link, enter your details that … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 22:58:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989917",
           "url": "https://www.ozbargain.com.au/node/989917",
-          "title": "Motorola Moto Buds 2 Plus ANC Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
+          "title": "Motorola Moto Buds 2 Plus ANC (BOSE Tuned) Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
           "summary": "JB is selling it for $199 Supposedly the successor to the popular Motorola Moto Buds Plus True Wireless Earbuds. Amazon is also selling it for $199 ]]>",
           "publishedAt": "Mon, 21 Dec 2026 22:06:17 +1100",
           "kindHint": "deal",
@@ -35,6 +23,18 @@
           "title": "10% off Google Play eGift Cards (1 Order Per Customer Per Day, Max $2,500 Order) @ Giftcards.com.au",
           "summary": "Terms and Conditions apply. 10% off Google Play gift code. Offer available 21/12/2026 from 9am AEDT to 23/12/2026 5pm AEDT. Limited Time Only. No rainchecks. Offer only available from … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 18:52:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989897",
+          "url": "https://www.ozbargain.com.au/node/989897",
+          "title": "40% off Sitewide + $9.99 Delivery ($0 with $129 Order) @ Under Armour",
+          "summary": "Under Armour's Boxing Day sale is now live! Get 40% off sitewide across Under Armour Australia's online store. 40% off sitewide (prices as marked) No coupon code required. $9.99 … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 18:10:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -59,6 +59,18 @@
           "title": "[PC, Steam] Free - World of Football @ Steam",
           "summary": "World of Football is a multiplayer football game where you control a single player on the pitch. Physics determines where the ball goes with every touch. Getting started is easy, but mastering the … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 17:42:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989883",
+          "url": "https://www.ozbargain.com.au/node/989883",
+          "title": "Alienware 39\" 5K OLED Gaming Monitor - AW3926QW $1497 (RRP $1999) Delivered @ Amazon AU",
+          "summary": "If anyone missed out on the previous deal, it is now available again. Dell declined my price match request, so this is the best deal available if you missed the previous one. Expect delivery after … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Back to The Future Trilogy $7.99 @ Apple TV",
           "summary": "Three films for $7.99. Doesn’t take a sports almanac to recognise the value in this one. ]]>",
           "publishedAt": "Mon, 21 Dec 2026 06:15:50 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989798",
-          "url": "https://www.ozbargain.com.au/node/989798",
-          "title": "[PC, Epic] Free - Graveyard Keeper @ Epic Games",
-          "summary": "Free game from Epic Games, available from Mon 21 Dec 3:00 AM AEDT until Tue 22 Dec 3:00 AM AEDT (Sydney time). Graveyard Keeper - Check-out ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 02:08:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/erath-culinary-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/erath-culinary-sweepstakes.html",
+          "title": "Erath “Culinary” Sweepstakes",
+          "summary": "Stock up on culinary essentials with a $300 gift card if you snag this prize! GOOD LUCK! 🎉🍴 The post Erath “Culinary” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 13:00:47 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/amazon-vaseline-lip-balm-holiday-5-pack-only-9-89.html",
           "url": "https://www.freebieshark.com/2026/12/amazon-vaseline-lip-balm-holiday-5-pack-only-9-89.html",
@@ -753,18 +765,6 @@
           "title": "Tryazon: Possible FREE CircuitMess STEM-Tastic Party Kit",
           "summary": "🎉 Apply to host a FREE CircuitMess STEM-Tastic Party Kit valued at $150, only 50 spots available! The post Tryazon: Possible FREE CircuitMess STEM-Tastic Party Kit appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 19:00:36 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/hachette-book-group-blumenhaus-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/hachette-book-group-blumenhaus-sweepstakes-10-winners.html",
-          "title": "Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners)",
-          "summary": "A botanical prize bundle packed with books, stickers, and more is waiting for 10 lucky winners. GOOD LUCK! 🎉🌿 The post Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 18:00:41 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
