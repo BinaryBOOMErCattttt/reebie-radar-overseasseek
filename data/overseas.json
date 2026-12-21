@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-21T07:10:19.607Z",
+  "generatedAt": "2026-12-21T09:10:36.584Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/989891",
+          "url": "https://www.ozbargain.com.au/node/989891",
+          "title": "$2 off $18, $4 off $35, $6 off $59, $10 off $99, $15 off $139, $30 off $269 (in USD) Spend on Selected Items @ AliExpress",
+          "summary": "Here we have is a small sale on selected items which means it doesn't apply on everything site wide. Starts at 7pm AEDT Stack with Afterpay for A$15 off A$120, A$30 off A$200 Spend Each coupon … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 17:45:08 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989890",
           "url": "https://www.ozbargain.com.au/node/989890",
           "title": "[PC, Steam] Free - World of Football @ Steam",
           "summary": "World of Football is a multiplayer football game where you control a single player on the pitch. Physics determines where the ball goes with every touch. Getting started is easy, but mastering the … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 17:42:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989883",
+          "url": "https://www.ozbargain.com.au/node/989883",
+          "title": "Alienware 39\" 5K OLED Gaming Monitor - AW3926QW $1497 (RRP $1999) Delivered @ Amazon AU",
+          "summary": "If anyone missed out on the previous deal, it is now available again. Dell declined my price match request, so this is the best deal available if you missed the previous one. Expect delivery after … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 17:08:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -35,18 +59,6 @@
           "title": "MYER: $10 Cashback When You Spend $100 or More in One Transaction at Myer @ NAB Goodies (Activation Required)",
           "summary": "Repeat of the regular NAB Goodies offer for Myer, $10 cashback on one spend of $100 or more. When I haven’t had any goods to purchase I have previously purchased Coles Myer Gift Cards which has … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 15:49:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989865",
-          "url": "https://www.ozbargain.com.au/node/989865",
-          "title": "Klook: 25% Cashback on Hotels, Attractions & Shows, Car Rentals, Experiences, Insurance, Tours & Sightseeing @ TopCashback AU",
-          "summary": "Cashback is ineligible on pay-later or partial-payment bookings. You must choose the pay-now option at time of booking to be eligible for cashback. Cashback is ineligible on any Japan … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 15:29:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989808",
+          "url": "https://www.ozbargain.com.au/node/989808",
+          "title": "Autoglym Fully Loaded Clean & Gleam Detailing Kit $74.99 (Was $99.99) + Delivery ($0 C&C from Limited Stores) @ Supercheap Auto",
+          "summary": "Exclusive Supercheap Auto kit containing full-size Autoglym products plus accessories. Official promotions list the kit at RRP $99.99 with a total individual product value of $226. The Autoglym … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 08:40:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989806",
           "url": "https://www.ozbargain.com.au/node/989806",
           "title": "10% off UberEATS Gift Card (Max Gift Card Value $200), App Required, 1 Redemption Only @ UberEATS",
@@ -215,30 +239,6 @@
           "title": "25% off Storewide, 50% off Selected Penrite Engine Oils (e.g. Full Synthetic 5W-30 6L $45.49) @ Supercheap Auto",
           "summary": "25% off sitewide sale using the code SUPER. Two days only. 50% off Penrite engine oils. E.g. Penrite Full Synthetic Everyday Engine Oil 5W-30 6 Litre $45.49. Offer available from 12:01am AEST … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 01:19:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989768",
-          "url": "https://www.ozbargain.com.au/node/989768",
-          "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco (Membership Required)",
-          "summary": "A great little globe table fan, very powerful, highly recommended. Price valid from 21/12/2026 to 17/01/2027. ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 21:01:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989765",
-          "url": "https://www.ozbargain.com.au/node/989765",
-          "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
-          "summary": "Everyone's favourite bowling simulator, back down to the same price as the Black Friday deal. If you play this while looking through a mirror, you can turn your copy of GTA IV into VI ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 20:33:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
