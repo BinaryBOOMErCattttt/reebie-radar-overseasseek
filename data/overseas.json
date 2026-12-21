@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-21T09:10:36.584Z",
+  "generatedAt": "2026-12-21T11:10:29.244Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989901",
+          "url": "https://www.ozbargain.com.au/node/989901",
+          "title": "10% off Google Play eGift Cards (1 Order Per Customer Per Day, Max $2,500 Order) @ Giftcards.com.au",
+          "summary": "Terms and Conditions apply. 10% off Google Play gift code. Offer available 21/12/2026 from 9am AEDT to 23/12/2026 5pm AEDT. Limited Time Only. No rainchecks. Offer only available from … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 18:52:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989891",
           "url": "https://www.ozbargain.com.au/node/989891",
@@ -30,18 +42,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989883",
-          "url": "https://www.ozbargain.com.au/node/989883",
-          "title": "Alienware 39\" 5K OLED Gaming Monitor - AW3926QW $1497 (RRP $1999) Delivered @ Amazon AU",
-          "summary": "If anyone missed out on the previous deal, it is now available again. Dell declined my price match request, so this is the best deal available if you missed the previous one. Expect delivery after … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 17:08:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989873",
           "url": "https://www.ozbargain.com.au/node/989873",
           "title": "Melbourne to Osaka via Shenzhen $677 Return on Shenzhen Airlines with Bags & Meals @ IWantThatFlight",
@@ -56,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989867",
           "url": "https://www.ozbargain.com.au/node/989867",
-          "title": "MYER: $10 Cashback When You Spend $100 or More in One Transaction at Myer @ NAB Goodies (Activation Required)",
+          "title": "MYER: $10 Cashback When You Spend $100 or More in One Transaction @ NAB Goodies (Activation Required)",
           "summary": "Repeat of the regular NAB Goodies offer for Myer, $10 cashback on one spend of $100 or more. When I haven’t had any goods to purchase I have previously purchased Coles Myer Gift Cards which has … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 15:49:13 +1100",
           "kindHint": "deal",
@@ -580,18 +580,6 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/simon-schuster-holiday-books-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/simon-schuster-holiday-books-sweepstakes-3-winners.html",
-          "title": "Simon & Schuster “Holiday Books” Sweepstakes (3 Winners)",
-          "summary": "Christmas came early with a shot at a 14-book holiday reading collection from Simon & Schuster! GOOD LUCK! 🎉📚 The post Simon & Schuster “Holiday Books” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 20 Dec 2026 18:00:29 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
           "externalId": "https://www.freebieshark.com/2026/12/visit-pa-winter-getaway-sweepstakes-3-winners.html",
           "url": "https://www.freebieshark.com/2026/12/visit-pa-winter-getaway-sweepstakes-3-winners.html",
           "title": "Visit PA “Winter Getaway” Sweepstakes (3 Winners)",
@@ -765,6 +753,18 @@
           "title": "Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners)",
           "summary": "A botanical prize bundle packed with books, stickers, and more is waiting for 10 lucky winners. GOOD LUCK! 🎉🌿 The post Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 18:00:41 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/petes-market-new-lenox-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/petes-market-new-lenox-sweepstakes-10-winners.html",
+          "title": "Pete’s Market “New Lenox” Sweepstakes (10 Winners)",
+          "summary": "Up for grabs: free groceries for a year (plus TVs, ovens, and more) for 10 winners! Enter daily for your shot at this haul. GOOD LUCK! 🎉🛒 The post Pete’s Market “New Lenox” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 19 Dec 2026 17:00:41 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
