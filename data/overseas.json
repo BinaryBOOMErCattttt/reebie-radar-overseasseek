@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-21T11:26:58.687Z",
+  "generatedAt": "2026-12-21T13:10:41.087Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989926",
+          "url": "https://www.ozbargain.com.au/node/989926",
+          "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (WNBL27 Round 10) @ Hungry Jack's",
+          "summary": "1) Massive shoutout to new2onlineshopping for feeding us NBL cheeseburgers for so many weeks now, you da real MVP. 2) The CODE WORD is: SPARKLE —- just follow the link, enter your details that … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 22:58:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989917",
+          "url": "https://www.ozbargain.com.au/node/989917",
+          "title": "Motorola Moto Buds 2 Plus ANC Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
+          "summary": "JB is selling it for $199 Supposedly the successor to the popular Motorola Moto Buds Plus True Wireless Earbuds. Amazon is also selling it for $199 ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 22:06:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/989901",
           "url": "https://www.ozbargain.com.au/node/989901",
@@ -126,18 +150,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989826",
-          "url": "https://www.ozbargain.com.au/node/989826",
-          "title": "[NSW, ACT, VIC, SA] Buy 1 Whole Chicken Get Another Free @ El Jannah via App",
-          "summary": "From email: DAY 6: BUY ONE GET ONE FREE WHOLE CHICKEN – TODAY ONLY!* HOW TO GET IT: In-restaurant or drive-thru: scan your voucher in the app at checkout App or web (pickup or … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 10:41:43 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989824",
           "url": "https://www.ozbargain.com.au/node/989824",
           "title": "HP Omnipad Tablet + Keyboard, 12\", Snapdragon 6 Gen 3 8GB RAM Wi-Fi, 256GB or 128GB $399.20 / $359.20 Delivered @ HP eBay",
@@ -232,24 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989795",
-          "url": "https://www.ozbargain.com.au/node/989795",
-          "title": "25% off Storewide, 50% off Selected Penrite Engine Oils (e.g. Full Synthetic 5W-30 6L $45.49) @ Supercheap Auto",
-          "summary": "25% off sitewide sale using the code SUPER. Two days only. 50% off Penrite engine oils. E.g. Penrite Full Synthetic Everyday Engine Oil 5W-30 6 Litre $45.49. Offer available from 12:01am AEST … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 01:19:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/ive-been-playing-dd-since-1979-heres-why-i-like-safety-tools-for-online-play/",
+          "url": "https://lowendbox.com/blog/ive-been-playing-dd-since-1979-heres-why-i-like-safety-tools-for-online-play/",
+          "title": "I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play",
+          "summary": "Mention tabletop gaming safety tools and you'll hear opinions like \"Oooooh, someone's feelings are hurt because we have guns and swords in games and our characters use them! How do these people make it through their day if the smallest things trigger them into a fetal position?\" Is that the right view? Not in my opinion. The post I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play appeared first on LowEndBox . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 12:00:39 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/backup-the-world-an-interview-with-isaac-viera-of-stored-an-innovative-backup-and-storage-company-that-was-a-black-friday-star/",
           "url": "https://lowendbox.com/blog/backup-the-world-an-interview-with-isaac-viera-of-stored-an-innovative-backup-and-storage-company-that-was-a-black-friday-star/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer/",
-          "url": "https://lowendbox.com/blog/cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer/",
-          "title": "[CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For How Much Longer?!?",
-          "summary": "CloudServer is digging deep to offer great value this Black Friday! Get a 1GB VPS for only $11.99/year on annual contract! 2GB and 4GB are also available...spoiler alert: they're also dirt cheap! The post [CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For How Much Longer?!? appeared first on LowEndBox . ]]>",
-          "publishedAt": "Mon, 30 Nov 2026 20:00:57 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-vaseline-lip-balm-holiday-5-pack-only-9-89.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-vaseline-lip-balm-holiday-5-pack-only-9-89.html",
+          "title": "Amazon: Vaseline Lip Balm Holiday 5-Pack – Only $9.89",
+          "summary": "This Vaseline Lip Balm Holiday 5-Pack drops to as low as $8.10 on Amazon when you stack the coupon and Subscribe & Save! 💄 The post Amazon: Vaseline Lip Balm Holiday 5-Pack – Only $9.89 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 11:35:50 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/rold-gold-hockey-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/rold-gold-hockey-instagram-giveaway.html",
@@ -753,18 +765,6 @@
           "title": "Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners)",
           "summary": "A botanical prize bundle packed with books, stickers, and more is waiting for 10 lucky winners. GOOD LUCK! 🎉🌿 The post Hachette Book Group “Blumenhaus” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 19 Dec 2026 18:00:41 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/petes-market-new-lenox-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/petes-market-new-lenox-sweepstakes-10-winners.html",
-          "title": "Pete’s Market “New Lenox” Sweepstakes (10 Winners)",
-          "summary": "Up for grabs: free groceries for a year (plus TVs, ovens, and more) for 10 winners! Enter daily for your shot at this haul. GOOD LUCK! 🎉🛒 The post Pete’s Market “New Lenox” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 19 Dec 2026 17:00:41 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
