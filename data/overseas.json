@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-22T21:10:23.122Z",
+  "generatedAt": "2026-12-22T23:10:39.303Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990080",
+          "url": "https://www.ozbargain.com.au/node/990080",
+          "title": "48 Hour Flash Sale Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas",
+          "summary": "Must Be A Cinebuzz Member ( Free to sign up ) eVouchers Expire 30th June 2027 For 48 Hours ONLY choose from (or get both) Original Vouchers for $12.50 (Save up to 56% Off the RRP) Gold Class … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 07:27:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990079",
+          "url": "https://www.ozbargain.com.au/node/990079",
+          "title": "OMO Professional Laundry Liquid 4.2L $17.25 (in Store Only) @ Bunnings",
+          "summary": "$4.11/L. Down from $30, original price $36. Thanks to Bargain Radar. OMO is the #1 brand recommended by leading machine manufacturers Suitable for both Front & top Loader Machines … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 07:24:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990077",
           "url": "https://www.ozbargain.com.au/node/990077",
@@ -54,11 +78,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990045",
-          "url": "https://www.ozbargain.com.au/node/990045",
-          "title": "[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam",
-          "summary": "Heavy Rain Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 19:59:23 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990053",
+          "url": "https://www.ozbargain.com.au/node/990053",
+          "title": "M-VAVE SK15 FM-1 Synthesizer Purple US$44.77 (~A$70) Delivered @ HaiDun Music Store AliExpress",
+          "summary": "Currently AU$69.19, with the BDAU04 code currently it is about $70 AUD delivered includes GST. Link; https://www.aliexpress.com/item/1005012499001058.html HaiDun Music Store Purple/pink only at that … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 21:25:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -220,30 +244,6 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989963",
-          "url": "https://www.ozbargain.com.au/node/989963",
-          "title": "Free Carrot & 1kg Carrots $1 @ Coles",
-          "summary": "Spotted the free carrot deal on 7 News website. From today until Sunday, December 24, Coles shoppers nationwide can collect a free “reindeer carrot” for Santa’s loyal companions. … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 10:32:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989962",
-          "url": "https://www.ozbargain.com.au/node/989962",
-          "title": "SHiFT Code for Borderlands 4 - \"Wave Collapse\" Weapon Skin @ Gearbox Software",
-          "summary": "Twas a few nights before Mercenary Day and not a creature was stirring, not even a…wait a sec… …the Wave Collapse Weapon skin is stirring some mayhem fresh outta Carcadia … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 10:07:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
@@ -268,6 +268,18 @@
           "title": "I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play",
           "summary": "Mention tabletop gaming safety tools and you'll hear opinions like \"Oooooh, someone's feelings are hurt because we have guns and swords in games and our characters use them! How do these people make it through their day if the smallest things trigger them into a fetal position?\" Is that the right view? Not in my opinion. The post I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play appeared first on LowEndBox . ]]>",
           "publishedAt": "Mon, 21 Dec 2026 12:00:39 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
+        {
+          "externalId": "https://lowendbox.com/blog/power-your-ai-agent-workloads-with-vpspioneer-in-france-and-turkiye/",
+          "url": "https://lowendbox.com/blog/power-your-ai-agent-workloads-with-vpspioneer-in-france-and-turkiye/",
+          "title": "Power Your AI Agent Workloads with VPSPioneer in France and Türkiye!",
+          "summary": "Looking for a home for AI agents? Check out VPSPioneer! The post Power Your AI Agent Workloads with VPSPioneer in France and Türkiye! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Sun, 20 Dec 2026 12:00:46 +0000",
           "kindHint": "deal",
           "categoryHint": "vps",
           "raw": {
@@ -477,24 +489,36 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/ugreen-dh2300-review-little-nas-unit-that-delivers-what-it-promises/",
-          "url": "https://lowendbox.com/blog/ugreen-dh2300-review-little-nas-unit-that-delivers-what-it-promises/",
-          "title": "UGREEN DH2300 Review: Little NAS Unit That Delivers What It Promises",
-          "summary": "Recently I started to outgrow my Synology NAS. I wanted to add some more storage and had some old 6TB WD Blacks hanging around, so I thought - why not a small 2-bay system? They're very cheap. I thought about another Synology but then remembered the UGREEN DH2300 we gave away not long ago. Since Amazon has them for $199, I thought...let's try it! The post UGREEN DH2300 Review: Little NAS Unit That Delivers What It Promises appeared first on LowEndBox . ]]>",
-          "publishedAt": "Wed, 02 Dec 2026 12:00:53 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/campfire-marshmallows-marshmallows-for-a-year-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/campfire-marshmallows-marshmallows-for-a-year-sweepstakes.html",
+          "title": "Campfire Marshmallows “Marshmallows For A Year” Sweepstakes",
+          "summary": "Don’t miss your chance at a year’s worth of Campfire Marshmallows, ARV $200! GOOD LUCK! 🎉🔥 The post Campfire Marshmallows “Marshmallows For A Year” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 21:00:40 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/arizona-hard-double-hard-tailgate-sweepstakes-select-states.html",
+          "url": "https://www.freebieshark.com/2026/12/arizona-hard-double-hard-tailgate-sweepstakes-select-states.html",
+          "title": "AriZona Hard “Double Hard Tailgate” Sweepstakes (Select States)",
+          "summary": "Win a full tailgate setup including a griddle, canopy tent, cooler, and cornhole set! GOOD LUCK! 🎉🍻 The post AriZona Hard “Double Hard Tailgate” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 20:00:28 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/hexclad-holiday-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/hexclad-holiday-instagram-giveaway.html",
@@ -741,30 +765,6 @@
           "title": "Target: FREE Laundry Bag Giveaway + More (December 27)",
           "summary": "🎯 Head to select Target stores on December 27 (12pm–4pm) for a free laundry bag at a Hanes in-store event! The post Target: FREE Laundry Bag Giveaway + More (December 27) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 21 Dec 2026 16:30:05 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/athletic-brewing-company-adventure-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/athletic-brewing-company-adventure-sweepstakes.html",
-          "title": "Athletic Brewing Company “Adventure” Sweepstakes",
-          "summary": "Enter once for your shot at $10,000 in travel, two e-bikes, and a full adventure gear bundle! GOOD LUCK! 🎉🚴 The post Athletic Brewing Company “Adventure” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 16:00:19 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/smartwater-elevation-summit-sweepstakes-21-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/smartwater-elevation-summit-sweepstakes-21-winners.html",
-          "title": "smartwater “Elevation Summit” Sweepstakes (21 Winners)",
-          "summary": "Your shot at a star-studded LA wellness trip starts now, with 21 winners total in this smartwater x Pvolve sweepstakes. GOOD LUCK! 🎉✨ The post smartwater “Elevation Summit” Sweepstakes (21 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 15:00:33 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
