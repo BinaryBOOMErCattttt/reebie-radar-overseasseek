@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-22T05:10:23.658Z",
+  "generatedAt": "2026-12-22T07:10:28.771Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990022",
+          "url": "https://www.ozbargain.com.au/node/990022",
+          "title": "Free Servicing for 5 Years/75,000km (Valued at up to $1,895) With All Models (New & Demonstrators) @ Chery",
+          "summary": "Free 5 years/75000km servicing for all Chery models. Cheapest model Chery Tiggo 4 $23,990 driveaway updated MY27 version included. 5 year servicing: Chery C5 Hybrid $1895 Tiggo 7 Petrol … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 16:44:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990021",
+          "url": "https://www.ozbargain.com.au/node/990021",
+          "title": "[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target",
+          "summary": "Is this best price so far? Also same price at officeworks: https://www.officeworks.com.au/shop/officeworks/p/switch-spo… Enjoy! ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 16:38:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990020",
+          "url": "https://www.ozbargain.com.au/node/990020",
+          "title": "Sony A7 V Mirrorless Camera (Body Only) $3,592 (& $500 Sony Cashback) Delivered @ Camera Pro",
+          "summary": "Will cost you $3,092.00 after $500 Cashback by redemption. Yes, Camera Pro is eligible retailer for Sony Cashback. Yes, Sony is approving cashback for discounted cameras/lenses. ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 16:36:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990016",
+          "url": "https://www.ozbargain.com.au/node/990016",
+          "title": "30% off RRP Storewide Online Only (Exclusions Apply) + $12 Delivery ($0 C&C) @ Repco",
+          "summary": "30% off Storewide Repco Online Only Tonight 22nd December 2026, 5.00pm -11.59pm. Discount applies to full retail price. Excludes advertised lines where discounts are greater than 30% and gift … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 15:56:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990014",
           "url": "https://www.ozbargain.com.au/node/990014",
@@ -47,18 +95,6 @@
           "title": "Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats",
           "summary": "Buy Double Black Whisky 700ml - 1 for $52.82 including service and delivery fees - 2 for $91.89 including service and delivery fees and auto-applied offer (check Note #2 below for details regarding … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 13:54:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989999",
-          "url": "https://www.ozbargain.com.au/node/989999",
-          "title": "DKNY Tee & Short PJ Set (Black, Blue, Pink; Various Sizes) $5.01 Delivered @ Costco Wholesale (Membership Required)",
-          "summary": "Description DKNY Tee & Short PJ Set Since its inception in 1989, DKNY has been synonymous with New York, inspired by the energy and attitude of the city. The dynamic wardrobe of … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 13:50:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989927",
-          "url": "https://www.ozbargain.com.au/node/989927",
-          "title": "Corsair Vengeance RGB Pro DDR4 RAM 32GB (2x16GB) $349 (RRP $490) Delivered @ Amazon AU",
-          "summary": "Features: Disclaimer: Maximum Speed requires overclocking/PC BIOS adjustments. Maximum speed and performance depend on system components, including motherboard and CPU Dynamic Multi-Zone … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 23:13:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989926",
           "url": "https://www.ozbargain.com.au/node/989926",
           "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (WNBL27 Round 10) @ Hungry Jack's",
@@ -212,33 +236,9 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989917",
           "url": "https://www.ozbargain.com.au/node/989917",
-          "title": "Motorola Moto Buds 2 Plus ANC (BOSE Tuned) Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
+          "title": "Motorola Moto Buds 2 Plus ANC Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
           "summary": "JB is selling these for $199 Supposedly the successor to the popular Motorola Moto Buds Plus Earbuds. Amazon is also selling these for $199 ]]>",
           "publishedAt": "Mon, 21 Dec 2026 22:06:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989901",
-          "url": "https://www.ozbargain.com.au/node/989901",
-          "title": "10% off Google Play eGift Cards (1 Order Per Customer Per Day, Max $2,500 Order) @ Giftcards.com.au",
-          "summary": "Terms and Conditions apply. 10% off Google Play gift code. Offer available 21/12/2026 from 9am AEDT to 23/12/2026 5pm AEDT. Limited Time Only. No rainchecks. Offer only available from … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 18:52:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989897",
-          "url": "https://www.ozbargain.com.au/node/989897",
-          "title": "40% off Sitewide + $9.99 Delivery ($0 with $129 Order) @ Under Armour",
-          "summary": "Under Armour's Boxing Day sale is now live! Get 40% off sitewide across Under Armour Australia's online store. 40% off sitewide (prices as marked) No coupon code required. $9.99 … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 18:10:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
