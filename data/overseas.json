@@ -1,14 +1,74 @@
 {
-  "generatedAt": "2026-12-22T03:10:42.726Z",
+  "generatedAt": "2026-12-22T05:10:23.658Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990014",
+          "url": "https://www.ozbargain.com.au/node/990014",
+          "title": "[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks",
+          "summary": "Cheaper than the last $69 deals in October and Black Friday. Also eligible for free 2-hour metro delivery if your are shipping to an address within 15km of a store. Otherwise free via onepass, … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 15:48:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990013",
+          "url": "https://www.ozbargain.com.au/node/990013",
+          "title": "Free 2-Hour Delivery (No Min Spend, Addresses within 10km of a Store) @ Officeworks",
+          "summary": "Within 2 hours when ordered at least 3 hours before store closing time. $14.95 FREE until 24 December 2026 Eligibility Standard Parcel Size Weight up to 160kg Within our delivery range … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 15:32:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990006",
+          "url": "https://www.ozbargain.com.au/node/990006",
+          "title": "Carrots 1kg $0.99 @ ALDI",
+          "summary": "Very cheap carrots. Less than $1 for 1kg. Beating Coles' 1kg price. ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 15:08:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990000",
+          "url": "https://www.ozbargain.com.au/node/990000",
+          "title": "Johnnie Walker Double Black Whisky 700ml $52.82, 2 for $91.89 Delivered @ Dan Murphy's via Uber Eats",
+          "summary": "Buy Double Black Whisky 700ml - 1 for $52.82 including service and delivery fees - 2 for $91.89 including service and delivery fees and auto-applied offer (check Note #2 below for details regarding … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 13:54:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/989999",
+          "url": "https://www.ozbargain.com.au/node/989999",
+          "title": "DKNY Tee & Short PJ Set (Black, Blue, Pink; Various Sizes) $5.01 Delivered @ Costco Wholesale (Membership Required)",
+          "summary": "Description DKNY Tee & Short PJ Set Since its inception in 1989, DKNY has been synonymous with New York, inspired by the energy and attitude of the city. The dynamic wardrobe of … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 13:50:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989994",
           "url": "https://www.ozbargain.com.au/node/989994",
-          "title": "Ozito PXC 36V (2x18V) 420mm Brushless Steel Deck Lawn Mower Kit (2x 4.0Ah Batteries) $349 C&C/In-Store @ Bunnings",
+          "title": "Ozito PXC 36V (2x18V) 420mm Brushless Steel Deck Lawn Mower Kit (2x 4.0Ah Batteries) $349 + Del ($0 C&C / In-Store) @ Bunnings",
           "summary": "Model: PBMK-4236 Bunnings I/N: 1175156 In store it was ticketed for $399, but scans $349. Still plenty of stock around it seems via youinstock Decent value for a 36V brushless steel deck mower, … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 13:09:41 +1100",
           "kindHint": "deal",
@@ -20,21 +80,9 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/989993",
           "url": "https://www.ozbargain.com.au/node/989993",
-          "title": "[Switch 2] Minecraft $29 + Delivery ($0 C&C/ In-Store/ OnePass) @ Target",
+          "title": "[Switch 2] Minecraft $29 + $8 Delivery ($0 C&C/ In-Store/ OnePass) @ Target",
           "summary": "All time low in physical and note it's game-key card only. OnePass users can get free delivery. Kmart has the same offer from target: … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 13:04:01 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989982",
-          "url": "https://www.ozbargain.com.au/node/989982",
-          "title": "[eBay Plus] Pokemon TCG: Delta Reign Booster Box (36 Packs) $247.46 Delivered @ Rips Vault eBay",
-          "summary": "Latest Pokemon TCG Set. ~$6.87/Pack Contains 36 Sealed Booster Packs A Legendary Storm Is Stirring! A thunderous roar from above heralds the descent of a renowned ruler of the sky! Mega … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 12:04:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -114,18 +162,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989949",
-          "url": "https://www.ozbargain.com.au/node/989949",
-          "title": "Dyson PencilVac Fluffycones Cleaner (Matte Black) $499 Delivered @ Dyson",
-          "summary": "Dyson 1 day deal. Was $849, now $499. Previous deals. Some feedback from Jimbo24. Dyson's fastest Hyperdymium vacuum motor in the world's slimmest vacuum. Precision cleaning … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 07:06:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989943",
           "url": "https://www.ozbargain.com.au/node/989943",
           "title": "The Godfather Trilogy $7.99 @ Apple TV",
@@ -162,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/989919",
+          "url": "https://www.ozbargain.com.au/node/989919",
+          "title": "Philips Hue: 30% off 2+ Eligible Items (40% off Select Festavia) + 20% TopCashback Cashback @ Philips Hue AU",
+          "summary": "Philips Hue AU is currently running its Christmas sale with 30% off when buying 2 or more eligible items (marked \"Sale 2=30%\"), plus 40% off select single Festavia Christmas … ]]>",
+          "publishedAt": "Mon, 21 Dec 2026 22:28:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/989917",
           "url": "https://www.ozbargain.com.au/node/989917",
           "title": "Motorola Moto Buds 2 Plus ANC (BOSE Tuned) Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
@@ -191,54 +239,6 @@
           "title": "40% off Sitewide + $9.99 Delivery ($0 with $129 Order) @ Under Armour",
           "summary": "Under Armour's Boxing Day sale is now live! Get 40% off sitewide across Under Armour Australia's online store. 40% off sitewide (prices as marked) No coupon code required. $9.99 … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 18:10:03 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989892",
-          "url": "https://www.ozbargain.com.au/node/989892",
-          "title": "[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store",
-          "summary": "Android iOS Bringing you the collaboration between Mystic Pillars and cinematic universe of Indian movie Kantara by Hombale Films and Astra Studios with this free update, featuring a new chapter … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 17:56:30 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989891",
-          "url": "https://www.ozbargain.com.au/node/989891",
-          "title": "$2 off $18, $4 off $35, $6 off $59, $10 off $99, $15 off $139, $30 off $269 (in USD) Spend on Selected Items @ AliExpress",
-          "summary": "Here we have is a small sale on selected items which means it doesn't apply on everything site wide. Starts at 7pm AEDT Stack with Afterpay for A$15 off A$120, A$30 off A$200 Spend Each coupon … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 17:45:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989890",
-          "url": "https://www.ozbargain.com.au/node/989890",
-          "title": "[PC, Steam] Free - World of Football @ Steam",
-          "summary": "World of Football is a multiplayer football game where you control a single player on the pitch. Physics determines where the ball goes with every touch. Getting started is easy, but mastering the … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 17:42:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989873",
-          "url": "https://www.ozbargain.com.au/node/989873",
-          "title": "Melbourne to Osaka via Shenzhen $677 Return on Shenzhen Airlines with Bags & Meals @ IWantThatFlight",
-          "summary": "Shenzhen Airlines has dropped prices on flights to Osaka, Japan. The flights listed below all have a short layover in Shenzhen. Flying: Shenzhen Airlines Cheapest Dates: January - … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 16:18:58 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -776,6 +776,36 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+          "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
+          "summary": "Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you're trapped in the passenger seat. The playtest ends December 31.",
+          "publishedAt": "2026-12-21 22:20:21",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+          "title": "Let My Family In Playtest (Steam) Key Giveaway",
+          "summary": "Family comes first, but should they come in? Alienware Arena is giving away free Steam playtest keys for Let My Family In, a bunker gatekeeper simulator set during an impending nuclear collapse. Investigate desperate survivors, decide who deserves entry, and build a colony that can survive for generations. Keys are limited, so grab one while they last.",
+          "publishedAt": "2026-12-21 22:13:01",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
           "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
@@ -1344,36 +1374,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Steam"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
-          "url": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
-          "title": "Without a Hitch UFO Hat Key Giveaway",
-          "summary": "Grab your free Without a Hitch UFO hat and show off your extraterrestrial style!",
-          "publishedAt": "2026-05-05 13:07:38",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69fa23daacfcb.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
-          "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
-          "title": "Arknights: Endfield Gift Pack Key Giveaway",
-          "summary": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
-          "publishedAt": "2026-04-17 11:51:50",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Android, iOS"
           }
         }
       ]
