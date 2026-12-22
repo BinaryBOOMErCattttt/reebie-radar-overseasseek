@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-22T07:10:28.771Z",
+  "generatedAt": "2026-12-22T09:10:24.365Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990040",
+          "url": "https://www.ozbargain.com.au/node/990040",
+          "title": "Bonus $20 Shop Card with Costco Gift Membership: $65/Year Gold, $130/Year Executive in-Store @ Costco (Membership Required)",
+          "summary": "Great way to save $20/$40 on your Costco membership renewal! You need to purchase the physical membership gift cards in-store. At the register, you’ll receive a $20 gift card for each one … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 18:55:07 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990039",
+          "url": "https://www.ozbargain.com.au/node/990039",
+          "title": "[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
+          "summary": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition: $49 at Target. Also available at Officeworks. Only applies to the Switch 2 version. The Switch version is $75. Free shipping if you are a OnePass … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 18:43:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990036",
+          "url": "https://www.ozbargain.com.au/node/990036",
+          "title": "Up to 54% off Sale: AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Req)",
+          "summary": "Costco Boxing Day warehouse deals are out, with savings of up to 54% across electronics, appliances, homewares and more. Some standout deals include: Apple AirPods Pro 3 – $279.99 (RRP … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 18:19:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990034",
+          "url": "https://www.ozbargain.com.au/node/990034",
+          "title": "[PC, Steam] Free - Animal Adventure: Rumble @ Steam",
+          "summary": "Animal Adventure is a party game that uses familiar animal characters to help you overcome obstacles to reach your destination. It combines PVE elements through various obstacles and PVP elements … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 17:59:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990022",
           "url": "https://www.ozbargain.com.au/node/990022",
@@ -23,18 +71,6 @@
           "title": "[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target",
           "summary": "Is this best price so far? Also same price at officeworks: https://www.officeworks.com.au/shop/officeworks/p/switch-spo… Enjoy! ]]>",
           "publishedAt": "Tue, 22 Dec 2026 16:38:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990020",
-          "url": "https://www.ozbargain.com.au/node/990020",
-          "title": "Sony A7 V Mirrorless Camera (Body Only) $3,592 (& $500 Sony Cashback) Delivered @ Camera Pro",
-          "summary": "Will cost you $3,092.00 after $500 Cashback by redemption. Yes, Camera Pro is eligible retailer for Sony Cashback. Yes, Sony is approving cashback for discounted cameras/lenses. ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 16:36:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,30 +198,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/989956",
-          "url": "https://www.ozbargain.com.au/node/989956",
-          "title": "Biwin Acer UD100 8GB (1x8GB) 3200MHz CL22 DDR4 $59 + Delivery ($0 C&C / in-Store) @ Scorptec",
-          "summary": "Lowest price for DDR4. 32GB total would be $236. \"Limited to 2 per household\". Buy 2 sticks, then get your friends neighbour to buy another 2 for you. Alternatively, there is 16gb sticks … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 09:47:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989955",
-          "url": "https://www.ozbargain.com.au/node/989955",
-          "title": "Samsung 83\" OLED S95F TV + Free 27\" Odyssey IPS G3 G30H Monitor $4,999.50 + Delivery @ Samsung Education Portal",
-          "summary": "Hey Guys, Excited to share this for you all. Was browsing this deal - https://www.ozbargain.com.au/node/989819 Thanks to @shiningblade for that deal I noted the 83\" S95F was actually cheaper … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 09:23:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/989954",
           "url": "https://www.ozbargain.com.au/node/989954",
           "title": "[Android] Free: Sudoku Master Premium: Offline (Was $4.99), Word Connect & Water Sort Puzzle Premium @ Google Play",
@@ -215,18 +227,6 @@
           "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (WNBL27 Round 10) @ Hungry Jack's",
           "summary": "EDIT: I'm not sure why the code word isn't working any more, it was working last night, luckily I still have the direct link, I sent it to a friend who confirmed it worked for them. CLICK … ]]>",
           "publishedAt": "Mon, 21 Dec 2026 22:58:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/989919",
-          "url": "https://www.ozbargain.com.au/node/989919",
-          "title": "Philips Hue: 30% off 2+ Eligible Items (40% off Select Festavia) + 20% TopCashback Cashback @ Philips Hue AU",
-          "summary": "Philips Hue AU is currently running its Christmas sale with 30% off when buying 2 or more eligible items (marked \"Sale 2=30%\"), plus 40% off select single Festavia Christmas … ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 22:28:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
