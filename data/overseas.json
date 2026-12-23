@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-23T08:12:30.659Z",
+  "generatedAt": "2026-12-23T09:10:23.528Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/709592",
+          "url": "https://www.ozbargain.com.au/node/709592",
+          "title": "[ACT, NSW, QLD, WA] Recycling Pickup Service $0.03 Per Item (Receive $0.07 Instead of $0.10 Per Item, Min Qty 150) @ Re-Collect",
+          "summary": "Heading to the return point can be messy and eat up a good chunk of your day. ReCollect lets you ditch the dirty work while still getting money back! We handle the pick up and recycling, get the … ]]>",
+          "publishedAt": "Wed, 29 Jun 2022 18:37:29 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990155",
           "url": "https://www.ozbargain.com.au/node/990155",
@@ -227,18 +239,6 @@
           "title": "10-Year Adult Passport (New or Renewal) $422 - Lodge Application by 31 Dec, $439 from 2027 @ Australian Passport Office",
           "summary": "As reported in News.com.au, the cost of a 10-year Australian passport will rise from $422 to about $439, on 01 January 2027. To get the cheaper price, the passport application must be lodged by 31 … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 22:46:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990053",
-          "url": "https://www.ozbargain.com.au/node/990053",
-          "title": "M-VAVE SK15 FM-1 Synthesizer Purple US$44.77 (~A$70) Delivered @ HaiDun Music Store AliExpress",
-          "summary": "Currently AU$69.19, with the BDAU04 code currently it is about $70 AUD delivered includes GST. Link; https://www.aliexpress.com/item/1005012499001058.html HaiDun Music Store Purple/pink only at that … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 21:25:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
