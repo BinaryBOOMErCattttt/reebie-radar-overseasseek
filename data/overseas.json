@@ -1,7 +1,252 @@
 {
-  "generatedAt": "2026-12-23T15:10:27.936Z",
+  "generatedAt": "2026-12-23T16:58:59.166Z",
   "sourceId": "rss-overseas",
   "batches": [
+    {
+      "sourceId": "rss-overseas",
+      "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990176",
+          "url": "https://www.ozbargain.com.au/node/990176",
+          "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
+          "summary": "My first post. I think it is a good deal Swith 2 Cyberpunk 2077: Ultimate Edition on sale 60% off https://ec.nintendo.com/AU/en/titles/70010000095548 ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 23:48:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990174",
+          "url": "https://www.ozbargain.com.au/node/990174",
+          "title": "Cuisinart Multiclad Pro Stainless Steel 12-Piece Set $274.49 (RRP $549) Delivered @ Amazon AU",
+          "summary": "Been this price for a couple months it seems but no one has posted. Highly reviewed and recommended stainless steel set that comes out even cheaper than Costco's set at $360. Copy … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 23:41:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990170",
+          "url": "https://www.ozbargain.com.au/node/990170",
+          "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
+          "summary": "It is still full price online at $999.99 including delivery. So it is $200 off in store. In-Warehouse Savings Valid 21 Dec 2026 to 17 Jan … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 22:37:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990169",
+          "url": "https://www.ozbargain.com.au/node/990169",
+          "title": "JAYO 3D Printer Filament PETG Black 5x 1.1kg A$49.12 Delivered ($8.93/kg) @ AWTECH Store AliExpress",
+          "summary": "JAYO PETG Black, 5 × 1.1kg — $49.12 AUD delivered ($8.93/kg) Select PETG-BK-5.5KG. Breakdown: $61.02 − $1.56 store discount − $3.12 store coupon (click onto view the coupons and make sure you … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 22:19:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990160",
+          "url": "https://www.ozbargain.com.au/node/990160",
+          "title": "Razer Viper V3 Pro Wireless Gaming Mouse - Black (AP Packaging) $99 (Was $279) + Delivery ($0 C&C/ in-Store) @ Centre Com",
+          "summary": "Just came across this Boxing Day deal while looking for a new mouse. I don't believe I've seen it listed this low before. ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 19:52:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/709592",
+          "url": "https://www.ozbargain.com.au/node/709592",
+          "title": "[ACT, NSW, QLD, WA] Recycling Pickup Service $0.03 Per Item (Receive $0.07 Instead of $0.10 Per Item, Min Qty 150) @ Re-Collect",
+          "summary": "Heading to the return point can be messy and eat up a good chunk of your day. ReCollect lets you ditch the dirty work while still getting money back! We handle the pick up and recycling, get the … ]]>",
+          "publishedAt": "Wed, 29 Jun 2022 18:37:29 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990155",
+          "url": "https://www.ozbargain.com.au/node/990155",
+          "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
+          "summary": "Social media rumours that they are closing down and clearing stock at $5 an item in stores. On the main page there is also a banner for \"nothing over $10\" which has 1,200 items … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 18:22:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990150",
+          "url": "https://www.ozbargain.com.au/node/990150",
+          "title": "Up to 50% off selected Bosch Home & Garden Hand Tools, Hand Tools & Shredders @ Bosch DIY Tools via eBay",
+          "summary": "Hey Ozbargainers! Wrapping up 2026 with some great savings! Enjoy up to 50% off selected Bosch DIY Hand Tools and Garden Shredders via the official eBay store. Bosch Shredder AXT 2200 Rapid $499 … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 17:49:36 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990145",
+          "url": "https://www.ozbargain.com.au/node/990145",
+          "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
+          "summary": "Important: Click You are seeing deals available in trivago.com.au, click here to view deals from trivago.com the first time you do this. Once per day. Cashout from Topcashback US via PayPal once … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 17:15:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990138",
+          "url": "https://www.ozbargain.com.au/node/990138",
+          "title": "TP-Link Tapo P100 Smart Plug 4-Pack $49, Blink Outdoor 2K+ 5-Pack $119 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi & Bunnings",
+          "summary": "JB has the Tapo P100 4-pack for $49, down from $72. Works out to $12.25 per plug. You can set schedules in the Tapo app or use Google Home or Alexa. No hub needed. Pickup stock varies. I could see … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 16:16:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990135",
+          "url": "https://www.ozbargain.com.au/node/990135",
+          "title": "[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam",
+          "summary": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre. Reviews: English Reviews … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:27:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990134",
+          "url": "https://www.ozbargain.com.au/node/990134",
+          "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WIFI7 Router $349 Shipped @ Amazon AU & Computer Alliance",
+          "summary": "Repeat of a popular deal from August. 5 in stock with Amazon AU & more from Computer Alliance via Amazon AU. Features: 4K-QAM & Multi-Link Operation – WiFi 7 dual-band router … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:21:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990133",
+          "url": "https://www.ozbargain.com.au/node/990133",
+          "title": "[PC, Steam] Free - CyberArena @ Steam",
+          "summary": "CyberArena is a fast-paced top-down arena shooter with roguelike mechanics, inspired by hits such as Vampire Survivors and Hotline Miami. The desert world no longer belongs to humanity. Beyond the … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:06:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990131",
+          "url": "https://www.ozbargain.com.au/node/990131",
+          "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/ in-Store/ OnePass) @ Bunnings",
+          "summary": "These were sold for $69 from memory. Dropped price to match the Aldi offer perhaps? Might be underpowered for many but should be ok for car wash or light cleaning outside the house. ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 14:52:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990118",
+          "url": "https://www.ozbargain.com.au/node/990118",
+          "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
+          "summary": "We want everyone to have a Very Merry Christmas so we are running our best deal. We lose money on this one but it's our gift to you. Get 1 t-shirt for US$9 plus free shipping. Print anything … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 12:53:07 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990097",
+          "url": "https://www.ozbargain.com.au/node/990097",
+          "title": "Board Games: Buy 2 Get 20% off, Buy 3 Get 30% off, Buy 4 Get 40% off @ EB Games/Zing (In-Store Only)",
+          "summary": "Boxing Day early access sale is now on at EB Games. Similar to the previous deal, but no need for the paid membership this time around. Credit to ozbs25 for the following description: get into a … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 10:53:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990094",
+          "url": "https://www.ozbargain.com.au/node/990094",
+          "title": "10% off TCN Dad, Mum, Love, Shop, Active and Holiday & Hotel Gift Cards (Digital or Physical) + $2.95 Physical Del @ Card.Gift",
+          "summary": "Terms and conditions: Limited time only. The promotion is available from 23 December 2026 until 27 December 2026 at 11:59 PM AEDT (unless sold out prior). The promotion code CLOSECALL offers a … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 10:26:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990081",
+          "url": "https://www.ozbargain.com.au/node/990081",
+          "title": "[NSW] Alienware 39\" 5K OLED Gaming Monitor - AW3926QW $1,497 (RRP $1,999) + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
+          "summary": "Back in stock in Officeworks, got the email notification yesterday and it said to be delivered today, let's see if that happens.. EDIT : colour me surprised, delivered on … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 07:42:45 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990080",
+          "url": "https://www.ozbargain.com.au/node/990080",
+          "title": "Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas (Excludes VIC, TAS, ACT)",
+          "summary": "Must Be A Cinebuzz Member ( Free to sign up ) eVouchers Expire 30th June 2027 For 48 Hours ONLY choose from (or get both) Original Vouchers for $12.50 (Save up to 56% Off the RRP) Gold Class … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 07:27:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990079",
+          "url": "https://www.ozbargain.com.au/node/990079",
+          "title": "OMO Professional Laundry Liquid 4.2L $17.25 (in Store Only) @ Bunnings",
+          "summary": "$4.11/L. Down from $30, original price $36. Thanks to Bargain Radar. OMO is the #1 brand recommended by leading machine manufacturers Suitable for both Front & top Loader Machines … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 07:24:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        }
+      ]
+    },
     {
       "sourceId": "rss-overseas",
       "items": [
@@ -251,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/free-2027-delallo-recipe-calendar.html",
+          "url": "https://www.freebieshark.com/2026/12/free-2027-delallo-recipe-calendar.html",
+          "title": "FREE 2027 DeLallo Recipe Calendar",
+          "summary": "🗓️ Score a FREE 2027 DeLallo Recipe Calendar by filling out a quick form on their site. The post FREE 2027 DeLallo Recipe Calendar appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 16:00:34 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/free-e-l-f-glossy-lip-stain-cream-glide-lip-liner-sample.html",
+          "url": "https://www.freebieshark.com/2026/12/free-e-l-f-glossy-lip-stain-cream-glide-lip-liner-sample.html",
+          "title": "FREE e.l.f. Glossy Lip Stain + Cream Glide Lip Liner Sample",
+          "summary": "e.l.f. is giving away free Glossy Lip Stain + Cream Glide Lip Liner samples, and you get to choose your color duo! The post FREE e.l.f. Glossy Lip Stain + Cream Glide Lip Liner Sample appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:08:52 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/hormel-protein-fuels-america-big-game-sweepstakes-106-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/hormel-protein-fuels-america-big-game-sweepstakes-106-winners.html",
+          "title": "Hormel “Protein Fuels America Big Game” Sweepstakes (106 Winners)",
+          "summary": "A fully catered Big Game watch party with a 65-inch TV and room makeover could be yours, plus 105 more winners score gift cards! GOOD LUCK! 🎉🏈 The post Hormel “Protein Fuels America Big Game” Sweepstakes (106 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:00:22 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-vanilla-sandwich-cookies-only-1-25.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-vanilla-sandwich-cookies-only-1-25.html",
+          "title": "Amazon: Amazon Grocery Vanilla Sandwich Cookies – Only $1.25",
+          "summary": "Vanilla Sandwich Cookies for as little as $1.07 on Amazon when you stack the coupon and Subscribe & Save! 🍪 The post Amazon: Amazon Grocery Vanilla Sandwich Cookies – Only $1.25 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 14:55:46 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/walgreens-free-8x10-photo-print-in-store-pickup-178.html",
           "url": "https://www.freebieshark.com/2026/12/walgreens-free-8x10-photo-print-in-store-pickup-178.html",
           "title": "Walgreens: FREE 8×10 Photo Print (In-Store Pickup)",
@@ -477,54 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/sweat-kingdom-12-days-of-christmas-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/sweat-kingdom-12-days-of-christmas-sweepstakes.html",
-          "title": "Sweat Kingdom “12 Days of Christmas” Sweepstakes",
-          "summary": "Christmas came early with a shot at a 4-person Summit Sauna worth over $10,000! GOOD LUCK! 🎉✨ The post Sweat Kingdom “12 Days of Christmas” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 22:00:28 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-same-day-delivery-gifts-under-50-5.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-same-day-delivery-gifts-under-50-5.html",
-          "title": "Amazon: Same-Day Delivery Gifts Under $50",
-          "summary": "Christmas is in 4 days! If you’ve been procrastinating, don’t worry! Amazon has tons of great gifts under $50 that […] The post Amazon: Same-Day Delivery Gifts Under $50 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 21:30:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/l-l-bean-at-the-mountain-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/l-l-bean-at-the-mountain-sweepstakes-3-winners.html",
-          "title": "L.L.Bean “At The Mountain” Sweepstakes (3 Winners)",
-          "summary": "Enter once for your shot at four season ski passes and a $500 L.L.Bean Gift Card this winter, 3 winners total! GOOD LUCK! 🎉⛷️ The post L.L.Bean “At The Mountain” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 21:00:15 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/focus-features-store-winter-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/focus-features-store-winter-sweepstakes.html",
-          "title": "Focus Features “Store Winter” Sweepstakes",
-          "summary": "Imagine winning a $500 Focus Features store gift card, enter now for your shot! GOOD LUCK! 🎉🎬 The post Focus Features “Store Winter” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 20:00:30 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -532,17 +777,17 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-          "title": "Dungeon Clawler (Epic Games) Giveaway",
-          "summary": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
-          "publishedAt": "2026-12-22 11:05:02",
+          "externalId": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+          "title": "Fortune Seller (Epic Games) Giveaway",
+          "summary": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
+          "publishedAt": "2026-12-23 11:04:56",
           "kindHint": "freebie",
           "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
           "raw": {
             "source": "gamerpower",
-            "worth": "$14.99",
+            "worth": "$6.99",
             "platforms": "PC, Epic Games Store"
           }
         },
