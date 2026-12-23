@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T07:10:22.939Z",
+  "generatedAt": "2026-12-23T08:12:30.659Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990144",
-          "url": "https://www.ozbargain.com.au/node/990144",
-          "title": "Free $0.30 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
-          "summary": "A quick reminder for you Trivago Click Hunters! The click rate has been changed from $0.10 to $0.30. Click via Trivago through the TopCashback App / Website to earn a free 30 cents. Not the highest … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 17:02:22 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990155",
+          "url": "https://www.ozbargain.com.au/node/990155",
+          "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
+          "summary": "Social media rumours that they are closing down and clearing stock at $5 an item in stores. On the main page there is also a banner for \"nothing over $10\" which has 1,200 items … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 18:22:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -18,11 +18,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990138",
-          "url": "https://www.ozbargain.com.au/node/990138",
-          "title": "TP-Link Tapo P100 Smart Plug 4-Pack $49, Blink Outdoor 2K+ 5-Pack $119 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi & Bunnings",
-          "summary": "JB has the Tapo P100 4-pack for $49, down from $72. Works out to $12.25 per plug. You can set schedules in the Tapo app or use Google Home or Alexa. No hub needed. Pickup stock varies. I could see … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 16:16:17 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990145",
+          "url": "https://www.ozbargain.com.au/node/990145",
+          "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
+          "summary": "Important: Click You are seeing deals available in trivago.com.au, click here to view deals from trivago.com the first time you do this. Once per day. Cashout from Topcashback US via PayPal once … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 17:15:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990144",
+          "url": "https://www.ozbargain.com.au/node/990144",
+          "title": "Free $0.30 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
+          "summary": "A quick reminder for you Trivago Click Hunters! The click rate has been changed from $0.10 to $0.30. Click via Trivago through the TopCashback App / Website to earn a free 30 cents. Not the highest … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 17:02:22 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,18 +227,6 @@
           "title": "10-Year Adult Passport (New or Renewal) $422 - Lodge Application by 31 Dec, $439 from 2027 @ Australian Passport Office",
           "summary": "As reported in News.com.au, the cost of a 10-year Australian passport will rise from $422 to about $439, on 01 January 2027. To get the cheaper price, the passport application must be lodged by 31 … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 22:46:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990059",
-          "url": "https://www.ozbargain.com.au/node/990059",
-          "title": "nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra",
-          "summary": "Telstra is offering $30/month off selected NBN plans for the first 6 months as part of its Christmas sale. Pretty decent introductory pricing, particularly for the higher-speed plans. BYO … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 22:29:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
