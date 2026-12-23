@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-23T05:10:38.356Z",
+  "generatedAt": "2026-12-23T07:10:22.939Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990144",
+          "url": "https://www.ozbargain.com.au/node/990144",
+          "title": "Free $0.30 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
+          "summary": "A quick reminder for you Trivago Click Hunters! The click rate has been changed from $0.10 to $0.30. Click via Trivago through the TopCashback App / Website to earn a free 30 cents. Not the highest … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 17:02:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990138",
+          "url": "https://www.ozbargain.com.au/node/990138",
+          "title": "TP-Link Tapo P100 Smart Plug 4-Pack $49, Blink Outdoor 2K+ 5-Pack $119 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi & Bunnings",
+          "summary": "JB has the Tapo P100 4-pack for $49, down from $72. Works out to $12.25 per plug. You can set schedules in the Tapo app or use Google Home or Alexa. No hub needed. Pickup stock varies. I could see … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 16:16:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990135",
           "url": "https://www.ozbargain.com.au/node/990135",
           "title": "[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam",
           "summary": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre. Reviews: English Reviews … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 15:27:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990134",
+          "url": "https://www.ozbargain.com.au/node/990134",
+          "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WIFI7 Router $349 Shipped @ Amazon AU & Computer Alliance",
+          "summary": "Repeat of a popular deal from August. 5 in stock with Amazon AU & more from Computer Alliance via Amazon AU. Features: 4K-QAM & Multi-Link Operation – WiFi 7 dual-band router … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 15:21:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -186,59 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990059",
+          "url": "https://www.ozbargain.com.au/node/990059",
+          "title": "nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra",
+          "summary": "Telstra is offering $30/month off selected NBN plans for the first 6 months as part of its Christmas sale. Pretty decent introductory pricing, particularly for the higher-speed plans. BYO … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 22:29:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990053",
           "url": "https://www.ozbargain.com.au/node/990053",
           "title": "M-VAVE SK15 FM-1 Synthesizer Purple US$44.77 (~A$70) Delivered @ HaiDun Music Store AliExpress",
           "summary": "Currently AU$69.19, with the BDAU04 code currently it is about $70 AUD delivered includes GST. Link; https://www.aliexpress.com/item/1005012499001058.html HaiDun Music Store Purple/pink only at that … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 21:25:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990043",
-          "url": "https://www.ozbargain.com.au/node/990043",
-          "title": "$20 off Next Online Order with $80 Minimum Spend @ Coles",
-          "summary": "Good deal for next grocery run before Christmas dinner. Please check email as each promo code is unique. Happy Christmas!! ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 19:35:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990040",
-          "url": "https://www.ozbargain.com.au/node/990040",
-          "title": "Bonus $20 Shop Card with Costco Gift Membership: $65/Year Gold, $130/Year Executive in-Store @ Costco (Membership Required)",
-          "summary": "Great way to save $20/$40 on your Costco membership renewal! You need to purchase the physical membership gift cards in-store. At the register, you’ll receive a $20 gift card for each one … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 18:55:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990039",
-          "url": "https://www.ozbargain.com.au/node/990039",
-          "title": "[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
-          "summary": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition: $49 at Target. Also available at Officeworks. Only applies to the Switch 2 version. The Switch version is $75. Free shipping if you are a OnePass … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 18:43:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990036",
-          "url": "https://www.ozbargain.com.au/node/990036",
-          "title": "Up to 54% off: Apple AirPods Pro 3 $279.99 (RRP $429) & More @ Costco (Membership Required)",
-          "summary": "Costco Boxing Day warehouse deals are out, with savings of up to 54% across electronics, appliances, homewares and more. Some standout deals include: Apple AirPods Pro 3 – $279.99 (RRP … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 18:19:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
