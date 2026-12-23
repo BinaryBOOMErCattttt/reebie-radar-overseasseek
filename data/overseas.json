@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-22T23:10:39.303Z",
+  "generatedAt": "2026-12-23T00:07:08.795Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990088",
+          "url": "https://www.ozbargain.com.au/node/990088",
+          "title": "10% off Mitre 10 eGift Cards (Requires Free Mighty Rewards Membership) @ Mitre 10",
+          "summary": "Min $10, Max $250. Doesn't appear to be a maximum quantity. Promotion available to Mighty Rewards members only. Promotion starts at 12:01am AEDT on 23/12/26 and ends at 11:59pm AEDT on … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 09:31:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990080",
           "url": "https://www.ozbargain.com.au/node/990080",
-          "title": "48 Hour Flash Sale Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas",
+          "title": "Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas",
           "summary": "Must Be A Cinebuzz Member ( Free to sign up ) eVouchers Expire 30th June 2027 For 48 Hours ONLY choose from (or get both) Original Vouchers for $12.50 (Save up to 56% Off the RRP) Gold Class … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 07:27:58 +1100",
           "kindHint": "deal",
@@ -107,18 +119,6 @@
           "title": "Bonus $20 Shop Card with Costco Gift Membership: $65/Year Gold, $130/Year Executive in-Store @ Costco (Membership Required)",
           "summary": "Great way to save $20/$40 on your Costco membership renewal! You need to purchase the physical membership gift cards in-store. At the register, you’ll receive a $20 gift card for each one … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 18:55:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990039",
-          "url": "https://www.ozbargain.com.au/node/990039",
-          "title": "[Switch 2] Pokemon Legends: Z-A $49 + $8 Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
-          "summary": "Pokemon Legends: Z-A - Nintendo Switch 2 Edition: $49 at Target. Also available at Officeworks. Only applies to the Switch 2 version. The Switch version is $75. Free shipping if you are a OnePass … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 18:43:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,18 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/p-f-changs-fortune-cookie-instagram-giveaway-16-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/p-f-changs-fortune-cookie-instagram-giveaway-16-winners.html",
+          "title": "P.F. Chang’s “Fortune Cookie” Instagram Giveaway (16 Winners)",
+          "summary": "Enter once for your shot at a $500 P.F. Chang’s gift card, plus 15 more winners score $100 each, GOOD LUCK! 🎉🍠 The post P.F. Chang’s “Fortune Cookie” Instagram Giveaway (16 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 23:00:43 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/campfire-marshmallows-marshmallows-for-a-year-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/campfire-marshmallows-marshmallows-for-a-year-sweepstakes.html",
           "title": "Campfire Marshmallows “Marshmallows For A Year” Sweepstakes",
@@ -753,18 +765,6 @@
           "title": "TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners)",
           "summary": "Up for grabs: $3,804 cash for each of 15 winners! Enter for your shot at the prize. GOOD LUCK! 🎉💰 The post TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 21 Dec 2026 17:00:37 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/target-free-laundry-bag-giveaway-more-december-27.html",
-          "url": "https://www.freebieshark.com/2026/12/target-free-laundry-bag-giveaway-more-december-27.html",
-          "title": "Target: FREE Laundry Bag Giveaway + More (December 27)",
-          "summary": "🎯 Head to select Target stores on December 27 (12pm–4pm) for a free laundry bag at a Hanes in-store event! The post Target: FREE Laundry Bag Giveaway + More (December 27) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 16:30:05 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
