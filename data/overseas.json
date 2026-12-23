@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-23T17:10:25.687Z",
+  "generatedAt": "2026-12-23T19:10:25.372Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990183",
+          "url": "https://www.ozbargain.com.au/node/990183",
+          "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-5e9c3550e9fc46… ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 02:06:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990181",
+          "url": "https://www.ozbargain.com.au/node/990181",
+          "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
+          "summary": "Comes with a free 5.0Ah battery and 4A charger included straight in the cart (instant bonus, no online redemption required). Free shipping Australia wide or 1 hour Click & Collect. Included: … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 01:21:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990176",
           "url": "https://www.ozbargain.com.au/node/990176",
@@ -162,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990119",
+          "url": "https://www.ozbargain.com.au/node/990119",
+          "title": "[NSW] Corona Extra Case of 24 330ml Bottles $40 + Shipping ($0 C&C) @ Super Cellars (Bardwell Park)",
+          "summary": "Corona Beer case for $40. $15 discount is added after the product is added into the cart. Cheapest I believe. ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 13:01:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990118",
           "url": "https://www.ozbargain.com.au/node/990118",
           "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
@@ -208,48 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990081",
-          "url": "https://www.ozbargain.com.au/node/990081",
-          "title": "[NSW] Alienware 39\" 5K OLED Gaming Monitor - AW3926QW $1,497 (RRP $1,999) + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
-          "summary": "Back in stock in Officeworks, got the email notification yesterday and it said to be delivered today, let's see if that happens.. EDIT : colour me surprised, delivered on … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 07:42:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990080",
-          "url": "https://www.ozbargain.com.au/node/990080",
-          "title": "Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas (Excludes VIC, TAS, ACT)",
-          "summary": "Must Be A Cinebuzz Member ( Free to sign up ) eVouchers Expire 30th June 2027 For 48 Hours ONLY choose from (or get both) Original Vouchers for $12.50 (Save up to 56% Off the RRP) Gold Class … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 07:27:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990079",
-          "url": "https://www.ozbargain.com.au/node/990079",
-          "title": "OMO Professional Laundry Liquid 4.2L $17.25 (in Store Only) @ Bunnings",
-          "summary": "$4.11/L. Down from $30, original price $36. Thanks to Bargain Radar. OMO is the #1 brand recommended by leading machine manufacturers Suitable for both Front & top Loader Machines … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 07:24:06 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/emmanuel-manny-vivar-ceo-of-hostdime-arrested-in-florida-on-contempt-of-court-charges/",
+          "url": "https://lowendbox.com/blog/emmanuel-manny-vivar-ceo-of-hostdime-arrested-in-florida-on-contempt-of-court-charges/",
+          "title": "Emmanuel “Manny” Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges",
+          "summary": "Manny Vivar, CEO of HostDime, was arrested on Monday, December 21, 2026 in Orange County, Florida. The arrest stems from a dispute with Nlyte software, a data center management software provider, concerning their troubled Eatonville datacenter project. The post Emmanuel “Manny” Vivar, CEO of HostDime, Arrested in Florida on Contempt of Court Charges appeared first on LowEndBox . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 18:28:14 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/bonus-code-get-a-1gb-vps-for-only-21-99-year-from-racknerd-and-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more/",
           "url": "https://lowendbox.com/blog/bonus-code-get-a-1gb-vps-for-only-21-99-year-from-racknerd-and-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
-          "url": "https://lowendbox.com/blog/hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too/",
-          "title": "HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too!",
-          "summary": "Welcome, HostCry! They're a Pakistan-based hosting provider who's been in business since 2017, providing a wide range of hosting and domain-related services. Today they're bringing a special offer for our readers: $7.99/month for a 4GB VPS with 2 cores and 5TB of bandwidth! The post HostCry: 4GB VPS for Only $7.99/Month in Buffalo, NY! Big Bandwidth, Too! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Fri, 04 Dec 2026 12:00:54 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-10-off-35-general-mills-purchase-10.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-10-off-35-general-mills-purchase-10.html",
+          "title": "Amazon: $10 Off $35 General Mills Purchase",
+          "summary": "Stock up on General Mills favorites like Cheerios, Nature Valley, and Annie's and save $10 when you spend $35 on Amazon through January 14th! 🛒 The post Amazon: $10 Off $35 General Mills Purchase appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 18:00:13 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
@@ -753,18 +765,6 @@
           "title": "FUNDAY “US Year Supply” Sweepstakes (3 Winners)",
           "summary": "With 3 chances to win, a full year of FUNDAY gummies could be headed your way! GOOD LUCK! 🎉🍫 The post FUNDAY “US Year Supply” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 22 Dec 2026 13:00:31 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-17.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-5-subscribe-save-deals-to-grab-right-now-17.html",
-          "title": "Amazon: 5 Subscribe & Save Deals to Grab",
-          "summary": "5 great Amazon deals live right now, including The Pink Stuff Bathroom Cleaner for $4.49 and Wet Ones Wipes for just 88 cents a pack! 🛒 The post Amazon: 5 Subscribe & Save Deals to Grab appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 12:49:57 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
