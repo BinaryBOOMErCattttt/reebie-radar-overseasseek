@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-23T22:29:22.500Z",
+  "generatedAt": "2026-12-23T23:10:25.422Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990204",
+          "url": "https://www.ozbargain.com.au/node/990204",
+          "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+          "summary": "$198 is damn cheap. Also at the checkout it took a further $15 off for some reason. The Slushi Professional Frozen Drink Maker chills up to 1.9L of liquid for slushies, frozen cocktails, frappes, … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 09:22:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990203",
+          "url": "https://www.ozbargain.com.au/node/990203",
+          "title": "Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec",
+          "summary": "Was searching around for another NAS to work on my backup 3-2-1 strategy (already have the UGREEN DXP4800 Pro) and found this, seems like a decent price. 2 x NVME M.2 slots 2 x SATA HDD bays 64GB … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 08:57:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990202",
           "url": "https://www.ozbargain.com.au/node/990202",
-          "title": "Google Pixel 9 Pro Fold 256GB obsidian $969 free delivery @qantas marketplace",
+          "title": "Google Pixel 9 Pro Fold 256GB Obsidian or Porcelain $969 Delivered @ Qantas Marketplace",
           "summary": "Google pixel 9 pro fold porcelain 256gb https://marketplace.qantas.com/au/p/google-pixel-9-pro-fold-… Specification : Brand Google Model Pixel 9 Pro Fold Model GA05518 Phone Type Smartphones SIM … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 08:54:59 +1100",
           "kindHint": "deal",
@@ -20,8 +44,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990197",
           "url": "https://www.ozbargain.com.au/node/990197",
-          "title": "[Backorder] Kettle Ridge Cut Potato Chips 165g $2.85 ($2.56 Sub & Save Exp.) + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
-          "summary": "A little cheaper than the usual half price $3 deal on Balsamic Vinegar & Japanese Fried Chicken varieties. The others are still $3 ($2.70 sub & save). Free delivery with $59 spend or … ]]>",
+          "title": "[Back Order] Kettle Ridge Cut Potato Chips 165g $2.85 ($2.56 S&S Exp.) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
+          "summary": "A little cheaper than the usual half price $3 deal on Balsamic Vinegar & Japanese Fried Chicken varieties. The others are still $3 ($2.70 sub & save). Update: All items in this deal … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 07:58:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -44,8 +68,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990193",
           "url": "https://www.ozbargain.com.au/node/990193",
-          "title": "Faber-Castell Connector Pens 20-Pack $4.18 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-          "summary": "Cheapest in a while. Recent previous deals were $4.40 1/2 price specials matching Coles etc.. The 80 pack is down to $19, not as good value but you get more colours. Free delivery with $59 … ]]>",
+          "title": "Faber-Castell Connector Pens 20-Pack $4.18 + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)",
+          "summary": "Cheapest in a while. Recent previous deals were $4.40 1/2 price specials matching Coles etc.. The 80 pack is down to $19, not as good value but you get more colours. NOTE: this item cannot be … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 07:23:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -83,30 +107,6 @@
           "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
           "summary": "Comes with a free 5.0Ah battery and 4A charger included straight in the cart (instant bonus, no online redemption required). Free shipping Australia wide or 1 hour Click & Collect. Included: … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 01:21:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990176",
-          "url": "https://www.ozbargain.com.au/node/990176",
-          "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
-          "summary": "My first post. I think it is a good deal Swith 2 Cyberpunk 2077: Ultimate Edition on sale 60% off https://ec.nintendo.com/AU/en/titles/70010000095548 ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 23:48:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990170",
-          "url": "https://www.ozbargain.com.au/node/990170",
-          "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
-          "summary": "It is still full price online at $999.99 including delivery. So it is $200 off in store. In-Warehouse Savings Valid 21 Dec 2026 to 17 Jan … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 22:37:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -927,21 +927,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-          "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-          "title": "TTPK (Stove) Giveaway",
-          "summary": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
-          "publishedAt": "2026-12-09 21:16:57",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$2.99",
-            "platforms": "PC"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
           "title": "PInlody Midnight Gold (Epic Games) Giveaway",
@@ -1374,6 +1359,21 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "title": "Arknights: Endfield Gift Pack Key Giveaway",
+          "summary": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-04-17 11:51:50",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Android, iOS"
           }
         }
       ]
