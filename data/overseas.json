@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-23T01:10:20.757Z",
+  "generatedAt": "2026-12-23T03:10:23.800Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990118",
+          "url": "https://www.ozbargain.com.au/node/990118",
+          "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
+          "summary": "We want everyone to have a Very Merry Christmas so we are running our best deal. We lose money on this one but it's our gift to you. Get 1 t-shirt for US$9 plus free shipping. Print anything … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 12:53:07 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990114",
+          "url": "https://www.ozbargain.com.au/node/990114",
+          "title": "Giant Snack Pack + Freeze $7.95 Pickup @ KFC (Online/App Order Required)",
+          "summary": "KFC deal for today… giant snack pack and freeze. Perfect for the cold day in Melbourne. ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 12:13:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990097",
           "url": "https://www.ozbargain.com.au/node/990097",
@@ -23,18 +47,6 @@
           "title": "[NSW, ACT, VIC, SA] 50% off Charcoal Chicken Roll $7.47 (1 Per Member) @ El Jannah via App",
           "summary": "From email: DAY 8: 50% OFF CHARCOAL CHICKEN ROLL* – TODAY ONLY! HOW TO GET IT: In-restaurant or drive-thru: scan your voucher in the app at checkout App or web (pickup or … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 10:24:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990088",
-          "url": "https://www.ozbargain.com.au/node/990088",
-          "title": "10% off Mitre 10 eGift Cards (Requires Free Mighty Rewards Membership) @ Mitre 10",
-          "summary": "Min $10, Max $250. Doesn't appear to be a maximum quantity. Promotion available to Mighty Rewards members only. Promotion starts at 12:01am AEDT on 23/12/26 and ends at 11:59pm AEDT on … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 09:31:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -114,11 +126,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990059",
+          "url": "https://www.ozbargain.com.au/node/990059",
+          "title": "nbn FTTP or HFC 500/50 $69/Month, 750/50 $89/Month, 1000/100 $99/Month for 6 Months (New Customers) @ Telstra",
+          "summary": "Telstra is offering $30/month off selected NBN plans for the first 6 months as part of its Christmas sale. Pretty decent introductory pricing, particularly for the higher-speed plans. BYO … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 22:29:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990053",
           "url": "https://www.ozbargain.com.au/node/990053",
           "title": "M-VAVE SK15 FM-1 Synthesizer Purple US$44.77 (~A$70) Delivered @ HaiDun Music Store AliExpress",
           "summary": "Currently AU$69.19, with the BDAU04 code currently it is about $70 AUD delivered includes GST. Link; https://www.aliexpress.com/item/1005012499001058.html HaiDun Music Store Purple/pink only at that … ]]>",
           "publishedAt": "Tue, 22 Dec 2026 21:25:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990045",
+          "url": "https://www.ozbargain.com.au/node/990045",
+          "title": "[PC, Steam] Heavy Rain $1.49, Beyond: Two Souls $1.49 @ Steam",
+          "summary": "Heavy Rain Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following … ]]>",
+          "publishedAt": "Tue, 22 Dec 2026 19:59:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "[Switch 2] Nintendo Switch Sports Resort $74 Delivered/C&C @ Target",
           "summary": "Is this best price so far? Also same price at officeworks: https://www.officeworks.com.au/shop/officeworks/p/switch-spo… Enjoy! ]]>",
           "publishedAt": "Tue, 22 Dec 2026 16:38:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990014",
-          "url": "https://www.ozbargain.com.au/node/990014",
-          "title": "[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks",
-          "summary": "Cheaper than the last $69 deals in October and Black Friday. Also eligible for free 2-hour metro delivery if your are shipping to an address within 15km of a store. Otherwise free via onepass, … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 15:48:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990013",
-          "url": "https://www.ozbargain.com.au/node/990013",
-          "title": "Free 2-Hour Delivery (No Min Spend, Addresses within 10km of a Store) @ Officeworks",
-          "summary": "Within 2 hours when ordered at least 3 hours before store closing time. $14.95 FREE until 24 December 2026 Eligibility Standard Parcel Size Weight up to 160kg Within our delivery range … ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 15:32:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990006",
-          "url": "https://www.ozbargain.com.au/node/990006",
-          "title": "Carrots 1kg $0.99 @ ALDI",
-          "summary": "Very cheap carrots. Less than $1 for 1kg. Beating Coles' 1kg price. ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 15:08:40 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/national-park-foundation-share-the-experience-contest-17-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/national-park-foundation-share-the-experience-contest-17-winners.html",
+          "title": "National Park Foundation “Share the Experience” Contest (17 Winners)",
+          "summary": "One lucky winner will score $10,000 cash plus a hotel stay and National Parks pass! GOOD LUCK! 🎉🏕️ The post National Park Foundation “Share the Experience” Contest (17 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 02:16:40 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/p-f-changs-fortune-cookie-instagram-giveaway-16-winners.html",
           "url": "https://www.freebieshark.com/2026/12/p-f-changs-fortune-cookie-instagram-giveaway-16-winners.html",
@@ -753,18 +765,6 @@
           "title": "FREE Pendulum Movie Ticket on Fandango",
           "summary": "🎬 Grab a free ticket to see Pendulum in theaters by using promo code HEAL on Fandango, valid for showings December 31 through January 3. The post FREE Pendulum Movie Ticket on Fandango appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 21 Dec 2026 17:50:44 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/taxslayer-slay-your-refund-sweepstakes-15-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/taxslayer-slay-your-refund-sweepstakes-15-winners.html",
-          "title": "TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners)",
-          "summary": "Up for grabs: $3,804 cash for each of 15 winners! Enter for your shot at the prize. GOOD LUCK! 🎉💰 The post TaxSlayer “Slay Your Refund” Sweepstakes (15 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 21 Dec 2026 17:00:37 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
