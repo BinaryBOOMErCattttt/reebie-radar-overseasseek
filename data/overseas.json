@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-24T04:34:54.165Z",
+  "generatedAt": "2026-12-24T05:10:26.542Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/595187",
+          "url": "https://www.ozbargain.com.au/node/595187",
+          "title": "50% off First Order (up to $25 off) @ Banjo's Cafe via App Signup",
+          "summary": "How do I join the club? There are two quick and easy ways to become a Banjo’s ViP: OPTION 1: Download the new Banjo’s Ordering App from iTunes or the Google Play store today, … ]]>",
+          "publishedAt": "Thu, 31 Dec 2020 15:57:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990282",
+          "url": "https://www.ozbargain.com.au/node/990282",
+          "title": "[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "Looks like an equal low on #1 ($29 last deal) & ATL on #2 ($39 last deal or $34.20 eBay plus). #2 Link Note: Games are Game Key Cartridges. If you prefer digital version, they are $23.97 on … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 15:29:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990276",
+          "url": "https://www.ozbargain.com.au/node/990276",
+          "title": "[Pre Order] Samsung 65\" The Frame (2025) TV QA65LS03FAWXXY + 24\" Odyssey G30H Monitor $854.05 + $49 Delivery @ Samsung EPP Store",
+          "summary": "Samsung's The Frame 65\" (2025) has been in and out of stock on pre-order for the last few days as per some prior deals (https://www.ozbargain.com.au/node/989497), and they have just dropped … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 15:04:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990272",
           "url": "https://www.ozbargain.com.au/node/990272",
@@ -114,30 +150,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990202",
-          "url": "https://www.ozbargain.com.au/node/990202",
-          "title": "Google Pixel 9 Pro Fold 256GB (Sold Out: Obsidian) or Porcelain $969 Delivered @ Qantas Marketplace",
-          "summary": "Google pixel 9 pro fold porcelain 256gb https://marketplace.qantas.com/au/p/google-pixel-9-pro-fold-… Specification : Brand Google Model Pixel 9 Pro Fold Model GA05518 Phone Type Smartphones SIM … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 08:54:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990197",
-          "url": "https://www.ozbargain.com.au/node/990197",
-          "title": "[Back Order] Kettle Ridge Cut Potato Chips 165g $2.85 ($2.56 S&S Exp.) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
-          "summary": "A little cheaper than the usual half price $3 deal on Balsamic Vinegar & Japanese Fried Chicken varieties. The others are still $3 ($2.70 sub & save). Update: All items in this deal … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 07:58:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990195",
           "url": "https://www.ozbargain.com.au/node/990195",
           "title": "26% to 40% off Almost Everything Storewide (Online Only from 12.01am AEST 25 Dec, In-Store & Online 26-27 Dec) @ Supercheap Auto",
@@ -227,18 +239,6 @@
           "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
           "summary": "Social media rumours that they are closing down and clearing stock at $5 an item in stores. On the main page there is also a banner for \"nothing over $10\" which has 1,200 items … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 18:22:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990150",
-          "url": "https://www.ozbargain.com.au/node/990150",
-          "title": "Up to 50% off selected Bosch Home & Garden Hand Tools, Hand Tools & Shredders @ Bosch DIY Tools via eBay",
-          "summary": "Hey Ozbargainers! Wrapping up 2026 with some great savings! Enjoy up to 50% off selected Bosch DIY Hand Tools and Garden Shredders via the official eBay store. Bosch Shredder AXT 2200 Rapid $499 … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 17:49:36 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
