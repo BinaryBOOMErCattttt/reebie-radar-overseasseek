@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-24T17:10:27.183Z",
+  "generatedAt": "2026-12-24T19:10:36.615Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990349",
+          "url": "https://www.ozbargain.com.au/node/990349",
+          "title": "[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Calico available on mobile. Checkout ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 02:19:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990342",
           "url": "https://www.ozbargain.com.au/node/990342",
@@ -23,6 +35,18 @@
           "title": "[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam",
           "summary": "One person is all that stands between humanity and the greatest threat it’s ever faced. Relive the legend of Commander Shepard in the highly acclaimed Mass Effect trilogy with the Mass Effect™ … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 21:17:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990331",
+          "url": "https://www.ozbargain.com.au/node/990331",
+          "title": "Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop",
+          "summary": "Base game required to claim: Steam Base game not required to claim: PlayStation Xbox Switch Switch 2 A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 20:56:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
           "summary": "$198 is damn cheap. Also at the checkout it took a further $15 off for some reason. The Slushi Professional Frozen Drink Maker chills up to 1.9L of liquid for slushies, frozen cocktails, frappes, … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 09:22:09 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990197",
-          "url": "https://www.ozbargain.com.au/node/990197",
-          "title": "[Back Order] Kettle Ridge Cut Potato Chips 165g $2.85 ($2.56 S&S Exp.) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
-          "summary": "A little cheaper than the usual half price $3 deal on Balsamic Vinegar & Japanese Fried Chicken varieties. The others are still $3 ($2.70 sub & save). Update: All items in this deal … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 07:58:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990195",
-          "url": "https://www.ozbargain.com.au/node/990195",
-          "title": "26% to 40% off Almost Everything Storewide (Online Only from 12.01am AEST 25 Dec, In-Store & Online 26-27 Dec) @ Supercheap Auto",
-          "summary": "26% to 40% Off Storewide *Starts at 12:01am AEST on 25/12/2026 and ends at 11.59pm AEST on 27/12/2026 unless otherwise stated or ended earlier by Supercheap Auto. Available online only on … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 07:54:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/kensington-books-holiday-hijinx-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/kensington-books-holiday-hijinx-sweepstakes.html",
+          "title": "Kensington Books “Holiday Hijinx” Sweepstakes",
+          "summary": "One lucky winner takes home books, a Le Creuset kettle, and a Williams Sonoma hot cocoa sampler. GOOD LUCK! 🎉☕ The post Kensington Books “Holiday Hijinx” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 19:00:45 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/10-barrel-brewing-co-light-cash-sweepstakes-select-states.html",
+          "url": "https://www.freebieshark.com/2026/12/10-barrel-brewing-co-light-cash-sweepstakes-select-states.html",
+          "title": "10 Barrel Brewing Co. “Light Cash” Sweepstakes (Select States)",
+          "summary": "$5,000 cash to kick off the New Year right could be yours, enter once for your shot! GOOD LUCK! 🎉 The post 10 Barrel Brewing Co. “Light Cash” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 18:00:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/valvoline-welcome-journey-sweepstakes-20-winners.html",
           "url": "https://www.freebieshark.com/2026/12/valvoline-welcome-journey-sweepstakes-20-winners.html",
           "title": "Valvoline “Welcome Journey” Sweepstakes (20 Winners)",
@@ -652,10 +676,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
-          "title": "PBR “Unleash The Beast: World Finals” Sweepstakes",
-          "summary": "Don’t miss your chance at a VIP trip to the PBR World Finals, complete with airfare, hotel, and a rider meet and greet! GOOD LUCK! 🎉🐂 The post PBR “Unleash The Beast: World Finals” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
+          "title": "Philadelphia Eagles “Super Bowl LXI” Sweepstakes",
+          "summary": "Win a trip for two to Super Bowl LXI, including game tickets, flights, and hotel! GOOD LUCK! 🎉🏈 The post Philadelphia Eagles “Super Bowl LXI” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -664,10 +688,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
-          "title": "Philadelphia Eagles “Super Bowl LXI” Sweepstakes",
-          "summary": "Win a trip for two to Super Bowl LXI, including game tickets, flights, and hotel! GOOD LUCK! 🎉🏈 The post Philadelphia Eagles “Super Bowl LXI” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
+          "title": "PBR “Unleash The Beast: World Finals” Sweepstakes",
+          "summary": "Don’t miss your chance at a VIP trip to the PBR World Finals, complete with airfare, hotel, and a rider meet and greet! GOOD LUCK! 🎉🐂 The post PBR “Unleash The Beast: World Finals” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -741,30 +765,6 @@
           "title": "NHL “Game Zone Fan Vote” Sweepstakes",
           "summary": "A 3-night All-Star Weekend trip for two could be yours this winter. GOOD LUCK! 🎉🏒 The post NHL “Game Zone Fan Vote” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 13:00:43 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-marshmallows-only-0-76.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-marshmallows-only-0-76.html",
-          "title": "Amazon: Amazon Grocery Marshmallows – Only $0.76",
-          "summary": "Marshmallows for under a buck? Grab this 10 oz bag for as low as 69¢ shipped on Amazon right now! 🛒 The post Amazon: Amazon Grocery Marshmallows – Only $0.76 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 12:55:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/national-park-foundation-share-the-experience-contest-17-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/national-park-foundation-share-the-experience-contest-17-winners.html",
-          "title": "National Park Foundation “Share the Experience” Contest (17 Winners)",
-          "summary": "One lucky winner will score $10,000 cash plus a hotel stay and National Parks pass! GOOD LUCK! 🎉🏕️ The post National Park Foundation “Share the Experience” Contest (17 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 02:16:40 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
