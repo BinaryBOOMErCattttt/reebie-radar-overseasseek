@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-24T01:10:23.994Z",
+  "generatedAt": "2026-12-24T03:10:25.333Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990243",
+          "url": "https://www.ozbargain.com.au/node/990243",
+          "title": "LEGO Ideas Tintin Moon Rocket 21367 Building Kit for Adults $184.92 Delivered @ Amazon JP via Amazon AU",
+          "summary": "RRP $279.99. Previous deal $219. 6% claimed at time of posting, part of Boxing Day deals. DIMENSIONS – The model rocket ship in this collectible 1,283-piece set measures over 49 cm (19.5 in.) … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 12:15:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990242",
+          "url": "https://www.ozbargain.com.au/node/990242",
+          "title": "[Westpac, StG, BOM, BSA] 7% Cashback on Coles Gift Card $5-$1,000 @ ShopBack",
+          "summary": "Credits to GCDB Receive: - 3% upsized cashback - 3% bonus for eligible cardholders - 1% bonus for eligible bank cards I purchased $500 and cashback (split between 3 entries, as per above) tracked a … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 12:12:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990238",
+          "url": "https://www.ozbargain.com.au/node/990238",
+          "title": "Amazon Essentials Women's Lightweight Water-Resistant Hooded Puffer Coat $19.90 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+          "summary": "Down from $89.90. All sizes available in different colours. XS - XXL. Free delivery with $59 spend or Amazon Prime ($12.99/month or $99/year, after free trial). Subscribe & Save: Cancel … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 11:32:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990234",
           "url": "https://www.ozbargain.com.au/node/990234",
@@ -32,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990226",
           "url": "https://www.ozbargain.com.au/node/990226",
-          "title": "Middle Earth Extended Editions 6 Film Collection (Lord of The Rings & The Hobbit) $29.99 via iTunes",
+          "title": "Middle Earth Extended Editions 6 Film Collection (Lord of The Rings & The Hobbit) $29.99 @ Apple TV",
           "summary": "All 6 movies in the extended editions - 3 Hobbit and 3 Lord of the Rings. This is an ATL for this set (According to Cheap Charts) and also matches the ATL for The Lord of The Rings 3 movie set back … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 10:10:05 +1100",
           "kindHint": "deal",
@@ -80,7 +116,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990202",
           "url": "https://www.ozbargain.com.au/node/990202",
-          "title": "Google Pixel 9 Pro Fold 256GB Obsidian or Porcelain $969 Delivered @ Qantas Marketplace",
+          "title": "Google Pixel 9 Pro Fold 256GB (Sold Out: Obsidian) or Porcelain $969 Delivered @ Qantas Marketplace",
           "summary": "Google pixel 9 pro fold porcelain 256gb https://marketplace.qantas.com/au/p/google-pixel-9-pro-fold-… Specification : Brand Google Model Pixel 9 Pro Fold Model GA05518 Phone Type Smartphones SIM … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 08:54:59 +1100",
           "kindHint": "deal",
@@ -138,11 +174,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990160",
-          "url": "https://www.ozbargain.com.au/node/990160",
-          "title": "Razer Viper V3 Pro Wireless Gaming Mouse - Black (AP Packaging) $99 (Was $279) + Delivery ($0 C&C/ in-Store) @ Centre Com",
-          "summary": "Just came across this Boxing Day deal while looking for a new mouse. I don't believe I've seen it listed this low before. ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 19:52:14 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990176",
+          "url": "https://www.ozbargain.com.au/node/990176",
+          "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
+          "summary": "My first post. I think it is a good deal Swith 2 Cyberpunk 2077: Ultimate Edition on sale 60% off https://ec.nintendo.com/AU/en/titles/70010000095548 ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 23:48:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990170",
+          "url": "https://www.ozbargain.com.au/node/990170",
+          "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
+          "summary": "It is still full price online at $999.99 including delivery. So it is $200 off in store. In-Warehouse Savings Valid 21 Dec 2026 to 17 Jan … ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 22:37:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
           "summary": "Important: Click You are seeing deals available in trivago.com.au, click here to view deals from trivago.com the first time you do this. Once per day. Cashout from Topcashback US via PayPal once … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:15:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990135",
-          "url": "https://www.ozbargain.com.au/node/990135",
-          "title": "[PC, Mac, Steam] Hades $9.12, Hades II $26.37 @ Steam",
-          "summary": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre. Reviews: English Reviews … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 15:27:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990134",
-          "url": "https://www.ozbargain.com.au/node/990134",
-          "title": "ASUS TUF BE6500 Dual-Band WiFi 7 Router $219, ASUS TUF BE9400 Tri-Band WiFi7 Router $349 Shipped @ Amazon AU & Computer Alliance",
-          "summary": "Repeat of a popular deal from August. 5 in stock with Amazon AU & more from Computer Alliance via Amazon AU. Features: 4K-QAM & Multi-Link Operation – WiFi 7 dual-band router … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 15:21:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990133",
-          "url": "https://www.ozbargain.com.au/node/990133",
-          "title": "[PC, Steam] Free - CyberArena @ Steam",
-          "summary": "CyberArena is a fast-paced top-down arena shooter with roguelike mechanics, inspired by hits such as Vampire Survivors and Hotline Miami. The desert world no longer belongs to humanity. Beyond the … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 15:06:54 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990131",
-          "url": "https://www.ozbargain.com.au/node/990131",
-          "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
-          "summary": "These were sold for $69 from memory. Dropped price to match the Aldi offer perhaps? Might be underpowered for many but should be ok for car wash or light cleaning outside the house. ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 14:52:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/twisted-tea-football-prize-pack-sweepstakes-ca-fl-tx.html",
+          "url": "https://www.freebieshark.com/2026/12/twisted-tea-football-prize-pack-sweepstakes-ca-fl-tx.html",
+          "title": "Twisted Tea “Football Prize Pack” Sweepstakes (CA, FL, TX)",
+          "summary": "A Twisted Tea Football Prize Pack packed with branded gear could be yours this New Year! GOOD LUCK! 🎉🏈 The post Twisted Tea “Football Prize Pack” Sweepstakes (CA, FL, TX) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 02:17:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/glen-moray-classic-round-on-us-instant-win-game-100-winners-2.html",
           "url": "https://www.freebieshark.com/2026/12/glen-moray-classic-round-on-us-instant-win-game-100-winners-2.html",
@@ -753,18 +765,6 @@
           "title": "Raddy “Win a Kids’ Dirt Rocket” Sweepstakes (2 Winners)",
           "summary": "Don’t miss your chance at a Razor Dirt Rocket MX350 electric motocross bike for your kid, 2 winners will be drawn! GOOD LUCK! 🎉🏁 The post Raddy “Win a Kids’ Dirt Rocket” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 22 Dec 2026 17:00:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/juni-holiday-grocery-sweepstakes-4-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/juni-holiday-grocery-sweepstakes-4-winners.html",
-          "title": "Juni “Holiday Grocery” Sweepstakes (4 Winners)",
-          "summary": "4 winners will score a $250 gift card of their choice just before Christmas. GOOD LUCK! 🎉🎁 The post Juni “Holiday Grocery” Sweepstakes (4 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 16:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
