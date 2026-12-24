@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-24T07:10:41.745Z",
+  "generatedAt": "2026-12-24T09:10:25.011Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990322",
+          "url": "https://www.ozbargain.com.au/node/990322",
+          "title": "OxyShred Protein Bars 12 Bars $19.99 + Delivery ($0 with Prime / $59 Spend) @ EHPlabs via Amazon AU",
+          "summary": "OxyShred Protein Bars Low Sugar High Protein – Choc Peanut Caramel - $19.99 ($17.99 S&S) - Out of Stock 18g Protein Bar 160 Calories 12 Pack White Choc Pistachio and Jam Filled Lamington (no … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 19:23:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990311",
+          "url": "https://www.ozbargain.com.au/node/990311",
+          "title": "25% off DVD, Blu-ray & 4K (Excludes Pre-Orders) + Delivery ($0 C&C / In-Store) @ JB Hi-Fi",
+          "summary": "Excludes Spider-Man Brand New Day(DVD, Blu-ray, 4K, 4K steelbook), Sopranos Boxset 4K, Harry Potter 4K steelbook boxset, pre-orders, devices, blank media and JB Hi-Fi marketplace products) Stack … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 17:43:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990303",
           "url": "https://www.ozbargain.com.au/node/990303",
@@ -30,35 +54,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990297",
-          "url": "https://www.ozbargain.com.au/node/990297",
-          "title": "SanDisk High Endurance MicroSDHC Card 128GB $46 + Delivery ($0 NSW C&C/ $99 Order) @ Mwave",
-          "summary": "G'day Carnts, bought a DDPAI dashcam earlier during black friday and thought aw yeah mate I'll just go get a card closer to when I install it in the misso's car. Paid $38 for a max … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 16:48:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990296",
           "url": "https://www.ozbargain.com.au/node/990296",
           "title": "Energizer Ultimate Lithium CR2032 4-Pack $8.99 ($8.09 Subscribe & Save) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
           "summary": "Features: 4 pack of Energizer 2032 Batteries, 3V Lithium Coin Lithium Batteries Featuring 3-in-1 Child Shield with three lines of defense: Color Alert, a bitter coating, and secure … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 16:43:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/595187",
-          "url": "https://www.ozbargain.com.au/node/595187",
-          "title": "50% off First Order (up to $25 off) @ Banjo's Cafe via App Signup",
-          "summary": "How do I join the club? There are two quick and easy ways to become a Banjo’s ViP: OPTION 1: Download the new Banjo’s Ordering App from iTunes or the Google Play store today, … ]]>",
-          "publishedAt": "Thu, 31 Dec 2020 15:57:13 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
