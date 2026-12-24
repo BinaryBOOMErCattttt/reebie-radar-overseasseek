@@ -1,16 +1,28 @@
 {
-  "generatedAt": "2026-12-24T09:10:25.011Z",
+  "generatedAt": "2026-12-24T11:10:23.933Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990322",
-          "url": "https://www.ozbargain.com.au/node/990322",
-          "title": "OxyShred Protein Bars 12 Bars $19.99 + Delivery ($0 with Prime / $59 Spend) @ EHPlabs via Amazon AU",
-          "summary": "OxyShred Protein Bars Low Sugar High Protein – Choc Peanut Caramel - $19.99 ($17.99 S&S) - Out of Stock 18g Protein Bar 160 Calories 12 Pack White Choc Pistachio and Jam Filled Lamington (no … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 19:23:56 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990334",
+          "url": "https://www.ozbargain.com.au/node/990334",
+          "title": "[PC, Steam] Mass Effect: Legendary Edition $8.99 @ Steam",
+          "summary": "One person is all that stands between humanity and the greatest threat it’s ever faced. Relive the legend of Commander Shepard in the highly acclaimed Mass Effect trilogy with the Mass Effect™ … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 21:17:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990317",
+          "url": "https://www.ozbargain.com.au/node/990317",
+          "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
+          "summary": "Great SLC SSD, 6000MB/s read, 5000MB/s write A little bit slower than NQ790 but more resilient. ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 19:03:37 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -210,35 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990182",
+          "url": "https://www.ozbargain.com.au/node/990182",
+          "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
+          "summary": "Hades Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion and Transistor. BATTLE OUT OF HELL As the immortal … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 01:26:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990181",
           "url": "https://www.ozbargain.com.au/node/990181",
           "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
           "summary": "Comes with a free 5.0Ah battery and 4A charger included straight in the cart (instant bonus, no online redemption required). Free shipping Australia wide or 1 hour Click & Collect. Included: … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 01:21:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990176",
-          "url": "https://www.ozbargain.com.au/node/990176",
-          "title": "[Switch 2] Cyberpunk 2077: Ultimate Edition $48 (60% off) @ Nintendo eShop",
-          "summary": "My first post. I think it is a good deal Swith 2 Cyberpunk 2077: Ultimate Edition on sale 60% off https://ec.nintendo.com/AU/en/titles/70010000095548 ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 23:48:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990170",
-          "url": "https://www.ozbargain.com.au/node/990170",
-          "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
-          "summary": "It is still full price online at $999.99 including delivery. So it is $200 off in store. In-Warehouse Savings Valid 21 Dec 2026 to 17 Jan … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 22:37:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
