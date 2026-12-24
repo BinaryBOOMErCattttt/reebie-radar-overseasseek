@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-24T03:10:25.333Z",
+  "generatedAt": "2026-12-24T04:34:54.165Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990243",
-          "url": "https://www.ozbargain.com.au/node/990243",
-          "title": "LEGO Ideas Tintin Moon Rocket 21367 Building Kit for Adults $184.92 Delivered @ Amazon JP via Amazon AU",
-          "summary": "RRP $279.99. Previous deal $219. 6% claimed at time of posting, part of Boxing Day deals. DIMENSIONS – The model rocket ship in this collectible 1,283-piece set measures over 49 cm (19.5 in.) … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 12:15:27 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990272",
+          "url": "https://www.ozbargain.com.au/node/990272",
+          "title": "[Prime] Arctic P12 Pro PST 120mm PWM Fan with Splitter 5-Pack $39.20 Delivered @ Arctic HK via Amazon AU",
+          "summary": "P12- $24 https://www.amazon.com.au/ARCTIC-ACFAN00135A-Value-Pack-Pres… P12 Pro PST- HIGH STATIC PRESSURE: Efficient even with resistance – the generated airflow easily penetrates dense … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 14:44:39 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990267",
+          "url": "https://www.ozbargain.com.au/node/990267",
+          "title": "OMO Fragrance Free Professional Laundry Liquid 4.2L $17.25 + Delivery ($0 with OnePass/C&C/in-Store) @ Bunnings / Big W in-Store",
+          "summary": "The fragrance free version is now $17.25 as well as the regular, however this one allows click & collect (5 x Flybuys points with OnePass) & delivery (Free delivery with OnePass). Also … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 14:22:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990265",
+          "url": "https://www.ozbargain.com.au/node/990265",
+          "title": "Cyborg Sport Micronised Creatine Monohydrate Powder 1kg $24.90 + Delivery ($0 with Prime/ $59 Spend) @ Cyborg Sport Amazon AU",
+          "summary": "OZb's favorite creatine is back on sale. This time, in new packaging. Features: Lab Tested Purity: Lab tested to confirm ingredient identity and quality so you know what you are … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 14:17:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -23,30 +47,6 @@
           "title": "[Westpac, StG, BOM, BSA] 7% Cashback on Coles Gift Card $5-$1,000 @ ShopBack",
           "summary": "Credits to GCDB Receive: - 3% upsized cashback - 3% bonus for eligible cardholders - 1% bonus for eligible bank cards I purchased $500 and cashback (split between 3 entries, as per above) tracked a … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 12:12:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990238",
-          "url": "https://www.ozbargain.com.au/node/990238",
-          "title": "Amazon Essentials Women's Lightweight Water-Resistant Hooded Puffer Coat $19.90 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
-          "summary": "Down from $89.90. All sizes available in different colours. XS - XXL. Free delivery with $59 spend or Amazon Prime ($12.99/month or $99/year, after free trial). Subscribe & Save: Cancel … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 11:32:55 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990234",
-          "url": "https://www.ozbargain.com.au/node/990234",
-          "title": "10% Cashback on $100, $250 & $500 Uber Gift Cards (Also Redeemable at Uber Eats) @ ShopBack",
-          "summary": "ShopBack is showing 10% cashback on the following Uber gift card denominations from 8am AEDT today (24 December), while stocks last. $100: $10 cashback $250: $25 cashback $500: $50 cashback All … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 10:39:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +162,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990182",
+          "url": "https://www.ozbargain.com.au/node/990182",
+          "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
+          "summary": "Hades Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion and Transistor. BATTLE OUT OF HELL As the immortal … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 01:26:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990181",
           "url": "https://www.ozbargain.com.au/node/990181",
           "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
@@ -227,18 +239,6 @@
           "title": "Up to 50% off selected Bosch Home & Garden Hand Tools, Hand Tools & Shredders @ Bosch DIY Tools via eBay",
           "summary": "Hey Ozbargainers! Wrapping up 2026 with some great savings! Enjoy up to 50% off selected Bosch DIY Hand Tools and Garden Shredders via the official eBay store. Bosch Shredder AXT 2200 Rapid $499 … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:49:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990145",
-          "url": "https://www.ozbargain.com.au/node/990145",
-          "title": "Free US$0.70 (~A$1.08) Cashback for Search & Click-through at Trivago (1 Transaction Per Day Per Member) @ TopCashback US",
-          "summary": "Important: Click You are seeing deals available in trivago.com.au, click here to view deals from trivago.com the first time you do this. Once per day. Cashout from Topcashback US via PayPal once … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 17:15:37 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
