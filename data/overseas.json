@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-24T05:10:26.542Z",
+  "generatedAt": "2026-12-24T07:10:41.745Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990303",
+          "url": "https://www.ozbargain.com.au/node/990303",
+          "title": "Harman Kardon SoundSticks 4 $179.95 Delivered @ Amazon AU",
+          "summary": "Seems like ATL The groundbreaking transparent dome design and sleek silhouette blend in seamlessly with your decore The two satellite speakers and subwoofer cover look stunning with an inner … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 17:10:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990300",
+          "url": "https://www.ozbargain.com.au/node/990300",
+          "title": "Logitech G PRO X2 Superstrike Lightspeed Gaming Mouse $148 + Delivery ($0 C&C/ in-Store) @ EB Games",
+          "summary": "Seems like at ATL so act quick. Managed to price match at Jb. Or you can match at Officeworks and get lower price. https://www.ebgames.com.au/product/pc/339083-logitech-g-pro-… ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 17:03:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990297",
+          "url": "https://www.ozbargain.com.au/node/990297",
+          "title": "SanDisk High Endurance MicroSDHC Card 128GB $46 + Delivery ($0 NSW C&C/ $99 Order) @ Mwave",
+          "summary": "G'day Carnts, bought a DDPAI dashcam earlier during black friday and thought aw yeah mate I'll just go get a card closer to when I install it in the misso's car. Paid $38 for a max … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 16:48:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990296",
+          "url": "https://www.ozbargain.com.au/node/990296",
+          "title": "Energizer Ultimate Lithium CR2032 4-Pack $8.99 ($8.09 Subscribe & Save) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
+          "summary": "Features: 4 pack of Energizer 2032 Batteries, 3V Lithium Coin Lithium Batteries Featuring 3-in-1 Child Shield with three lines of defense: Color Alert, a bitter coating, and secure … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 16:43:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/595187",
           "url": "https://www.ozbargain.com.au/node/595187",
@@ -18,11 +66,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990282",
-          "url": "https://www.ozbargain.com.au/node/990282",
-          "title": "[Switch 2] Yakuza Kiwami 1 $29, Kiwami 2 $34.05 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "Looks like an equal low on #1 ($29 last deal) & ATL on #2 ($39 last deal or $34.20 eBay plus). #2 Link Note: Games are Game Key Cartridges. If you prefer digital version, they are $23.97 on … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 15:29:41 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990284",
+          "url": "https://www.ozbargain.com.au/node/990284",
+          "title": "Quilton 2-Ply Hypo-Allergenic Facial Tissue 12 Packs $19.99 ($17.99 S&S) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
+          "summary": "Not as cheap as the last deal. https://www.ozbargain.com.au/node/983471 Note this is showing up as Amazon's Choice and not a boxing day promotion but I suspect will end on a similar time as it … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 15:43:22 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990280",
+          "url": "https://www.ozbargain.com.au/node/990280",
+          "title": "[VIC] Free Public Transport on Christmas Day & New Year's Eve (Trains, Trams, Buses & V/Line) @ Transport Victoria",
+          "summary": "For those travelling to see family and friends over the festive season, free public transport is back across Victoria on Christmas Day and New Year's Eve. Free Travel Periods Occasion … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 15:27:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -47,18 +107,6 @@
           "title": "[Prime] Arctic P12 Pro PST 120mm PWM Fan with Splitter 5-Pack $39.20 Delivered @ Arctic HK via Amazon AU",
           "summary": "P12- $24 https://www.amazon.com.au/ARCTIC-ACFAN00135A-Value-Pack-Pres… P12 Pro PST- HIGH STATIC PRESSURE: Efficient even with resistance – the generated airflow easily penetrates dense … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 14:44:39 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990267",
-          "url": "https://www.ozbargain.com.au/node/990267",
-          "title": "OMO Fragrance Free Professional Laundry Liquid 4.2L $17.25 + Delivery ($0 with OnePass/C&C/in-Store) @ Bunnings / Big W in-Store",
-          "summary": "The fragrance free version is now $17.25 as well as the regular, however this one allows click & collect (5 x Flybuys points with OnePass) & delivery (Free delivery with OnePass). Also … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 14:22:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -95,18 +143,6 @@
           "title": "Energizer Extreme AA Rechargeable 2300mAh 4-Pack Batteries $10.79 ($9.71 Sub & Save) + Delivery ($0 with Prime/$59+) @ Amazon AU",
           "summary": "Same as the popular Black Friday deal. Possibly will be part of Boxing Day deals on Amazon which launch at noon. Pre-Charged Double A 1.2V, 2300mAh NiMH, 6X Longer Life, Ready for High Drain … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 10:31:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990226",
-          "url": "https://www.ozbargain.com.au/node/990226",
-          "title": "Middle Earth Extended Editions 6 Film Collection (Lord of The Rings & The Hobbit) $29.99 @ Apple TV",
-          "summary": "All 6 movies in the extended editions - 3 Hobbit and 3 Lord of the Rings. This is an ATL for this set (According to Cheap Charts) and also matches the ATL for The Lord of The Rings 3 movie set back … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 10:10:05 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -174,18 +210,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990182",
-          "url": "https://www.ozbargain.com.au/node/990182",
-          "title": "[Switch] Hades $9.37, Hades II $27 @ Nintendo eShop",
-          "summary": "Hades Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion and Transistor. BATTLE OUT OF HELL As the immortal … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 01:26:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990181",
           "url": "https://www.ozbargain.com.au/node/990181",
           "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
@@ -215,30 +239,6 @@
           "title": "TOTO Washlet C5 Bidet Round Toilet Seat $799.99 In-Store Only @ Costco (Membership Required)",
           "summary": "It is still full price online at $999.99 including delivery. So it is $200 off in store. In-Warehouse Savings Valid 21 Dec 2026 to 17 Jan … ]]>",
           "publishedAt": "Wed, 23 Dec 2026 22:37:26 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/709592",
-          "url": "https://www.ozbargain.com.au/node/709592",
-          "title": "[ACT, NSW, QLD, WA] Recycling Pickup Service $0.03 Per Item (Receive $0.07 Instead of $0.10 Per Item, Min Qty 150) @ Re-Collect",
-          "summary": "Heading to the return point can be messy and eat up a good chunk of your day. ReCollect lets you ditch the dirty work while still getting money back! We handle the pick up and recycling, get the … ]]>",
-          "publishedAt": "Wed, 29 Jun 2022 18:37:29 +1000",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990155",
-          "url": "https://www.ozbargain.com.au/node/990155",
-          "title": "Nothing over $30 Sitewide + $10 Delivery ($0 C&C/$145 Order) @ General Pants Co",
-          "summary": "Social media rumours that they are closing down and clearing stock at $5 an item in stores. On the main page there is also a banner for \"nothing over $10\" which has 1,200 items … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 18:22:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
