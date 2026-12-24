@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-24T19:45:09.490Z",
+  "generatedAt": "2026-12-24T21:10:28.816Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990352",
+          "url": "https://www.ozbargain.com.au/node/990352",
+          "title": "Ottogi Ramen Noodle 5 Packets, 600g: Kimchi $4.04 / Yeul $4.73 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "https://www.amazon.com.au/Ottogi-Kimchi-Ramen-Noodle-Packets… https://www.amazon.com.au/Ottogi-Yeul-Ramen-Noodle-Packets/d… https://www.amazon.com.au/Ottogi-Gochujang-Pepper-Paste-170/… Also … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 04:17:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990349",
           "url": "https://www.ozbargain.com.au/node/990349",
@@ -186,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990246",
+          "url": "https://www.ozbargain.com.au/node/990246",
+          "title": "[Android] Free: Fractal Space HD $0 (Was $3.59) @ Google Play Store",
+          "summary": "Fractal Space HD: \"An immersive 3D first person adventure and puzzle game in a beautiful science-fiction universe! Will you solve the mysteries of this space station and get out … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 12:52:16 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990231",
           "url": "https://www.ozbargain.com.au/node/990231",
           "title": "Energizer Extreme AA Rechargeable 2300mAh 4-Pack Batteries $10.79 ($9.71 Sub & Save) + Delivery ($0 with Prime/$59+) @ Amazon AU",
@@ -215,30 +239,6 @@
           "title": "SHiFT Code for Borderlands 4 - \"Electric Etch\" Weapon Skin @ Gearbox Software",
           "summary": "Don't tell the Timekeeper, but we snuck this Weapon Skin right outta Dominion City! Electric Etch is yours for the taking, Vault Hunters! ➡️SHiFT CODE - BH63J-KHS5C-5R3TW-T3TBJ-RWRRK ]]>",
           "publishedAt": "Thu, 24 Dec 2026 10:08:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990213",
-          "url": "https://www.ozbargain.com.au/node/990213",
-          "title": "Quilton 4-Ply Absorba Paper Towel (60 Sheets/Roll) 24-Pack $22 ($19.80 S&S) + Delivery ($0 Prime/$59+) @ Amazon AU (Excl. NT)",
-          "summary": "Same as Black Friday price. Possibly will be part of Boxing Day deals on Amazon which launch at noon. NOTE: this item cannot be shipped to some areas, including NT. Free delivery with $59 … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 10:01:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990204",
-          "url": "https://www.ozbargain.com.au/node/990204",
-          "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
-          "summary": "$198 is damn cheap. Also at the checkout it took a further $15 off for some reason. The Slushi Professional Frozen Drink Maker chills up to 1.9L of liquid for slushies, frozen cocktails, frappes, … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 09:22:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/merry-christmas-happy-holidays-to-all-17.html",
+          "url": "https://www.freebieshark.com/2026/12/merry-christmas-happy-holidays-to-all-17.html",
+          "title": "Merry Christmas & Happy Holidays to ALL!",
+          "summary": "I just wanted to take a moment to wish everyone a very Merry Christmas and Happy Holidays! 🎄 I hope […] The post Merry Christmas & Happy Holidays to ALL! appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 20:00:12 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/kensington-books-holiday-hijinx-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/kensington-books-holiday-hijinx-sweepstakes.html",
@@ -753,18 +765,6 @@
           "title": "Walgreens: FREE 8×10 Photo Print (In-Store Pickup)",
           "summary": "Through December 25th, you can score a FREE 8×10 Photo Print at Walgreens – a $3.99 value! In order for […] The post Walgreens: FREE 8×10 Photo Print (In-Store Pickup) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 14:00:57 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/nhl-game-zone-fan-vote-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/nhl-game-zone-fan-vote-sweepstakes.html",
-          "title": "NHL “Game Zone Fan Vote” Sweepstakes",
-          "summary": "A 3-night All-Star Weekend trip for two could be yours this winter. GOOD LUCK! 🎉🏒 The post NHL “Game Zone Fan Vote” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 13:00:43 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
