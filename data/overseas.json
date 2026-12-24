@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T23:10:25.422Z",
+  "generatedAt": "2026-12-24T01:10:23.994Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990204",
-          "url": "https://www.ozbargain.com.au/node/990204",
-          "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
-          "summary": "$198 is damn cheap. Also at the checkout it took a further $15 off for some reason. The Slushi Professional Frozen Drink Maker chills up to 1.9L of liquid for slushies, frozen cocktails, frappes, … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 09:22:09 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990234",
+          "url": "https://www.ozbargain.com.au/node/990234",
+          "title": "10% Cashback on $100, $250 & $500 Uber Gift Cards (Also Redeemable at Uber Eats) @ ShopBack",
+          "summary": "ShopBack is showing 10% cashback on the following Uber gift card denominations from 8am AEDT today (24 December), while stocks last. $100: $10 cashback $250: $25 cashback $500: $50 cashback All … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 10:39:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -18,11 +18,59 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990203",
-          "url": "https://www.ozbargain.com.au/node/990203",
-          "title": "Ugreen DXP2800 GT 2-Bay NAS $639 Delivered/C&C @ Scorptec",
-          "summary": "Was searching around for another NAS to work on my backup 3-2-1 strategy (already have the UGREEN DXP4800 Pro) and found this, seems like a decent price. 2 x NVME M.2 slots 2 x SATA HDD bays 64GB … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 08:57:19 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990231",
+          "url": "https://www.ozbargain.com.au/node/990231",
+          "title": "Energizer Extreme AA Rechargeable 2300mAh 4-Pack Batteries $10.79 ($9.71 Sub & Save) + Delivery ($0 with Prime/$59+) @ Amazon AU",
+          "summary": "Same as the popular Black Friday deal. Possibly will be part of Boxing Day deals on Amazon which launch at noon. Pre-Charged Double A 1.2V, 2300mAh NiMH, 6X Longer Life, Ready for High Drain … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 10:31:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990226",
+          "url": "https://www.ozbargain.com.au/node/990226",
+          "title": "Middle Earth Extended Editions 6 Film Collection (Lord of The Rings & The Hobbit) $29.99 via iTunes",
+          "summary": "All 6 movies in the extended editions - 3 Hobbit and 3 Lord of the Rings. This is an ATL for this set (According to Cheap Charts) and also matches the ATL for The Lord of The Rings 3 movie set back … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 10:10:05 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990223",
+          "url": "https://www.ozbargain.com.au/node/990223",
+          "title": "SHiFT Code for Borderlands 4 - \"Electric Etch\" Weapon Skin @ Gearbox Software",
+          "summary": "Don't tell the Timekeeper, but we snuck this Weapon Skin right outta Dominion City! Electric Etch is yours for the taking, Vault Hunters! ➡️SHiFT CODE - BH63J-KHS5C-5R3TW-T3TBJ-RWRRK ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 10:08:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990213",
+          "url": "https://www.ozbargain.com.au/node/990213",
+          "title": "Quilton 4-Ply Absorba Paper Towel (60 Sheets/Roll) 24-Pack $22 ($19.80 S&S) + Delivery ($0 Prime/$59+) @ Amazon AU (Excl. NT)",
+          "summary": "Same as Black Friday price. Possibly will be part of Boxing Day deals on Amazon which launch at noon. NOTE: this item cannot be shipped to some areas, including NT. Free delivery with $59 … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 10:01:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990204",
+          "url": "https://www.ozbargain.com.au/node/990204",
+          "title": "Ninja SLUSHi Professional Frozen Drink Maker $198 + Delivery ($0 C&C/In-Store) @ The Good Guys",
+          "summary": "$198 is damn cheap. Also at the checkout it took a further $15 off for some reason. The Slushi Professional Frozen Drink Maker chills up to 1.9L of liquid for slushies, frozen cocktails, frappes, … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 09:22:09 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -66,30 +114,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990193",
-          "url": "https://www.ozbargain.com.au/node/990193",
-          "title": "Faber-Castell Connector Pens 20-Pack $4.18 + Delivery ($0 Prime/ $59 Spend) @ Amazon AU (Excl. NT)",
-          "summary": "Cheapest in a while. Recent previous deals were $4.40 1/2 price specials matching Coles etc.. The 80 pack is down to $19, not as good value but you get more colours. NOTE: this item cannot be … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 07:23:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990188",
-          "url": "https://www.ozbargain.com.au/node/990188",
-          "title": "Gerber 16-Piece Cook Set $48.99 (RRP $299), Gerber Cutting Board Set $27.99 (RRP $174.99) + Delivery @ Anaconda",
-          "summary": "Gerber and Sea to Summit Frontier branded outdoor cooking equipment on sale with decent savings. Gerber Compleat Cutting Board Set Multicoloured - $27.99 (RRP $149) Gerber ComplEAT 2 Person 16-Piece … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 06:34:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990183",
           "url": "https://www.ozbargain.com.au/node/990183",
           "title": "[PC, Epic] Free - Fortune Seller @ Epic Games",
@@ -107,18 +131,6 @@
           "title": "DeWalt 18V XR Brushless Hammer Drill (DCD796N-XE) + Bonus 5.0Ah Battery & Charger $149 (Was $299) Delivered / C&C @ Sydney Tools",
           "summary": "Comes with a free 5.0Ah battery and 4A charger included straight in the cart (instant bonus, no online redemption required). Free shipping Australia wide or 1 hour Click & Collect. Included: … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 01:21:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990169",
-          "url": "https://www.ozbargain.com.au/node/990169",
-          "title": "JAYO 3D Printer Filament PETG Black 5x 1.1kg A$49.12 Delivered ($8.93/kg) @ AWTECH Store AliExpress",
-          "summary": "JAYO PETG Black, 5 × 1.1kg — $49.12 AUD delivered ($8.93/kg) Select PETG-BK-5.5KG. Breakdown: $61.02 − $1.56 store discount − $3.12 store coupon (click onto view the coupons and make sure you … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 22:19:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Ozito 1000W 1160psi High Pressure Washer HPW-1160 $49.89 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings",
           "summary": "These were sold for $69 from memory. Dropped price to match the Aldi offer perhaps? Might be underpowered for many but should be ok for car wash or light cleaning outside the house. ]]>",
           "publishedAt": "Wed, 23 Dec 2026 14:52:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990118",
-          "url": "https://www.ozbargain.com.au/node/990118",
-          "title": "Custom Black T-Shirt A$11.30 Shipped @ Sticker Mule",
-          "summary": "We want everyone to have a Very Merry Christmas so we are running our best deal. We lose money on this one but it's our gift to you. Get 1 t-shirt for US$9 plus free shipping. Print anything … ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 12:53:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/glen-moray-classic-round-on-us-instant-win-game-100-winners-2.html",
+          "url": "https://www.freebieshark.com/2026/12/glen-moray-classic-round-on-us-instant-win-game-100-winners-2.html",
+          "title": "Glen Moray Classic “Round on Us” Instant Win Game (100 Winners)",
+          "summary": "I would love to see some FreebieSharkers win one of 100 instant $100 gift cards this season! GOOD LUCK! 🎉🎁 The post Glen Moray Classic “Round on Us” Instant Win Game (100 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 23 Dec 2026 23:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/crunchyroll-witch-on-the-holy-night-sweepstakes-2-winners.html",
           "url": "https://www.freebieshark.com/2026/12/crunchyroll-witch-on-the-holy-night-sweepstakes-2-winners.html",
@@ -753,18 +765,6 @@
           "title": "Juni “Holiday Grocery” Sweepstakes (4 Winners)",
           "summary": "4 winners will score a $250 gift card of their choice just before Christmas. GOOD LUCK! 🎉🎁 The post Juni “Holiday Grocery” Sweepstakes (4 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Tue, 22 Dec 2026 16:00:22 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/garage-beer-tickpick-sweeps-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/garage-beer-tickpick-sweeps-sweepstakes.html",
-          "title": "Garage Beer “TickPick Sweeps” Sweepstakes",
-          "summary": "Enter once for your shot at a $10,000 TickPick gift card from Garage Beer. GOOD LUCK! 🎉🎫 The post Garage Beer “TickPick Sweeps” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 22 Dec 2026 15:00:31 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
