@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-25T09:10:26.708Z",
+  "generatedAt": "2026-12-25T11:10:29.234Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990429",
+          "url": "https://www.ozbargain.com.au/node/990429",
+          "title": "Amazon Basics LSD Rechargeables NiMH 8x2000mAh AA $13.85 12x800mAh AAA $13.53 + Delivery ($0 with Prime/$59+) @ Amazon AU",
+          "summary": "8x 2000mAh AA NiMH Rechargeable Batteries… $13.85. LONG LASTING: Can be recharged up to 1000 times with minimal power loss LOW SELF DISCHARGE: Maintains 80% capacity for 2 years Amazon … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 21:01:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990422",
+          "url": "https://www.ozbargain.com.au/node/990422",
+          "title": "Seiko 5 Sports SSK059K $450 @ Prouds",
+          "summary": "SEIKO 5 SPORTS SSK059K Have been monitoring the price of this one for a while and this is the lowest I’ve seen this year. Angus and coote has the same price too. Seiko 5 Sports, Automatic, 100m … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 19:39:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990419",
           "url": "https://www.ozbargain.com.au/node/990419",
@@ -30,11 +54,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990412",
-          "url": "https://www.ozbargain.com.au/node/990412",
-          "title": "Golden Circle Orange Fruit Drink Poppers 250ml 6 Pack $2.89 ($2.60 S&S) + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. NT)",
-          "summary": "Cheaper than home brand (everyday $3 price at Coles). $2.60 after subscribe & save. If you buy 2 you get an additional 5% off with prime, add 2 to your cart at $2.89 then activate sub & save … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 18:13:52 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990408",
+          "url": "https://www.ozbargain.com.au/node/990408",
+          "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered (+ 25% Cashback via ShopBack) @ Shark",
+          "summary": "Cashback Expires today You won't get Cashback on: Ninja AutoBarista Pro Automatic Coffee Machine, Ninja SLUSHi Professional Frozen Drink Maker, Ninja SLUSHi Twist Frozen Dirnk Maker, Ninja … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 17:15:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -44,7 +68,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990400",
           "url": "https://www.ozbargain.com.au/node/990400",
-          "title": "[PC] TrayCade, Free @ MS Store",
+          "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
           "summary": "TrayCade brings a growing collection of retro-inspired arcade games to your Windows system tray. Click the TrayCade icon, pick a game, and jump into a quick challenge—or settle in to beat your best … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 15:07:27 +1100",
           "kindHint": "deal",
@@ -215,30 +239,6 @@
           "title": "[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games",
           "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Calico available on mobile. ]]>",
           "publishedAt": "Fri, 25 Dec 2026 02:19:24 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990343",
-          "url": "https://www.ozbargain.com.au/node/990343",
-          "title": "Panasonic Eneloop Pro AAA 4-Pack $19, AA 4-Pack $22.50 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
-          "summary": "Features: Pre-charged using solar power Outstanding capacity; ideal for high drain devices. Well suited to high energy consumption needs such as digital cameras and gaming consoles … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 23:33:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990342",
-          "url": "https://www.ozbargain.com.au/node/990342",
-          "title": "Xiaomi Poco F9 Ultra 512GB/16GB $1,399 Delivered (RRP $1,799) @ Xiaomi AU",
-          "summary": "First time posting here. But for anyone interested in a beast of a phone, with top tier flagship specs. Considering the insane prices on hardware these days. This is a good pickup. $1399 was … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 23:13:51 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
