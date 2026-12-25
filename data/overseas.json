@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-25T19:31:29.735Z",
+  "generatedAt": "2026-12-25T21:10:23.666Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990466",
+          "url": "https://www.ozbargain.com.au/node/990466",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds $279.99 Delivered @ Amazon AU ($265.99 via Officeworks Price Beat)",
+          "summary": "Likely price matching Costco. $265.99 via Officeworks Price Beat. Stack with: Discounted Amazon Gift Cards [AAMI] $10 $20 Cashback on $40 Spend $10 Promo Credit on $250 Amazon Gift Card … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 06:59:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990462",
           "url": "https://www.ozbargain.com.au/node/990462",
@@ -32,7 +44,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990456",
           "url": "https://www.ozbargain.com.au/node/990456",
-          "title": "Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (Was $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU",
+          "title": "Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (RRP $12.99) + Delivery ($0 w/ Prime/ $59 Spend) @ Amazon AU",
           "summary": "Mattel UNO Netflix KPop Demon Hunters Card Game $2.50 (81% Off, RRP $12.99) + Del ($0 Prime/$59) @ Amazon AU Deal Paragraph Amazon Australia has dropped the Mattel Games UNO Netflix KPop Demon … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 00:41:46 +1100",
           "kindHint": "deal",
@@ -68,7 +80,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990443",
           "url": "https://www.ozbargain.com.au/node/990443",
-          "title": "Nintendo Switch 2 $648 + Bonus 10% in Gift Cards @ Harvey Norman",
+          "title": "Nintendo Switch 2 $648 + Bonus 10% in Gift Cards + Delivery ($0 C&C) @ Harvey Norman",
           "summary": "Harvey Norman have the Nintendo Switch 2 for $648 + Get Bonus 10% in Gift cards. This Promotion is a temporary marketing promotion and the Bonus Gift Card will expire 1 month from the date of issue ]]>",
           "publishedAt": "Fri, 25 Dec 2026 22:27:46 +1100",
           "kindHint": "deal",
@@ -116,7 +128,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990408",
           "url": "https://www.ozbargain.com.au/node/990408",
-          "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 30% Cashback via ShopBack @ Shark",
+          "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 25% Cashback via ShopBack @ SharkNinja",
           "summary": "Cashback Expires today You won't get Cashback on: Ninja AutoBarista Pro Automatic Coffee Machine, Ninja SLUSHi Professional Frozen Drink Maker, Ninja SLUSHi Twist Frozen Dirnk Maker, Ninja … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 17:15:04 +1100",
           "kindHint": "deal",
@@ -131,18 +143,6 @@
           "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
           "summary": "TrayCade brings a growing collection of retro-inspired arcade games to your Windows system tray. Click the TrayCade icon, pick a game, and jump into a quick challenge—or settle in to beat your best … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 15:07:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990399",
-          "url": "https://www.ozbargain.com.au/node/990399",
-          "title": "adidas Adizero Evo SL Woven 50th Anniversary Edition Mens Shoes $109.99 + Delivery ($0 C&C / $160 Order) @ The Athlete's Foot",
-          "summary": "Unsure of the feel compared to the original version but it seems the main differences are a woven upper and a gussetted tongue. The normal Evo SL line is also on sale with plenty of sizes here for … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 15:00:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -176,7 +176,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990393",
           "url": "https://www.ozbargain.com.au/node/990393",
-          "title": "Sony A7C II (Body Only) $2,388 & 10% Bonus Gift Card (& $300 Sony Cashback) + Delivery ($0 C&C/In-Store) @ Harvey Norman",
+          "title": "Sony A7C II (Body Only) $2,388 + 10% Bonus Gift Card + $300 Sony Cashback + Delivery ($0 C&C/In-Store) @ Harvey Norman",
           "summary": "For those holding out for a sub-$2k deal on the A7C II, stacking these two Boxing Day promos brings the effective price down to $1,849.20! Upfront price: $2,388 Sony cashback: $300 10% HN bonus … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 13:42:07 +1100",
           "kindHint": "deal",
@@ -188,7 +188,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990392",
           "url": "https://www.ozbargain.com.au/node/990392",
-          "title": "100% Cotton Grab 3-Pack Basic T-Shirts $15 + Delivery ($0 C&C/ Gold/Platinum Member/ $99 Order) @ MYER",
+          "title": "100% Cotton Grab 3-Pack Basic T-Shirts $15 (Up to XXXL, Blue, Black, Green or Black, White, Red) + Delivery ($0 C&C) @ MYER",
           "summary": "Also available for different colour: red,black,white while stocks last at MYER https://www.myer.com.au/p/grab-3-pack-basic-t-shirts-in-asso… Description Fabrication: 100% Combed Cotton Extra … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 13:27:29 +1100",
           "kindHint": "deal",
