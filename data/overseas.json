@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:56:35.264Z",
+  "generatedAt": "2026-12-25T13:10:27.797Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -102,18 +102,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990408",
-          "url": "https://www.ozbargain.com.au/node/990408",
-          "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 25% Cashback via ShopBack @ Shark",
-          "summary": "Cashback Expires today You won't get Cashback on: Ninja AutoBarista Pro Automatic Coffee Machine, Ninja SLUSHi Professional Frozen Drink Maker, Ninja SLUSHi Twist Frozen Dirnk Maker, Ninja … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 17:15:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990400",
           "url": "https://www.ozbargain.com.au/node/990400",
           "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
@@ -143,18 +131,6 @@
           "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery @ CentreCom",
           "summary": "One of the better performing micro SD cards for use in drones and cameras. Also good deals for smaller capacities: 512 GB ($149): https://www.centrecom.com.au/lexar-professional-silver-go-51… 256 … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 14:59:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990394",
-          "url": "https://www.ozbargain.com.au/node/990394",
-          "title": "Telefunken 85\" 4K QLED Smart TV (T85UQ7700) $888 Delivered (Brisbane Stock; Other Cities Orderable) @ Appliances Online",
-          "summary": "85-inch QLED TV for $888 delivered in eligible postcodes, $411 below the listed $1,299 RRP. Availability checked: Brisbane City (4000) shows in stock. Parramatta (2150), Melbourne CBD (3000), … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 14:16:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990382",
+          "url": "https://www.ozbargain.com.au/node/990382",
+          "title": "[PC, Steam] Homefront: The Revolution $2.99 @ Steam",
+          "summary": "Homefront®: The Revolution is an open-world first person shooter where you must lead the Resistance movement in guerrilla warfare against a superior military force. A living, breathing, open world … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 12:29:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990378",
           "url": "https://www.ozbargain.com.au/node/990378",
           "title": "Roborock Qrevo Curv 2 Flow Robot Vacuum & Roller Mop $699 (RRP $2,499) Delivered @ Roborock AU Direct Amazon",
@@ -227,6 +215,18 @@
           "title": "Bosch Aerotwin A871S Front Windscreen Wipers $34.30 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
           "summary": "Noticed the A871S wipers are on sale again. Features: Outstanding wiping performance in any weather: Keep your windscreen free of streaks and smudges with this powerful blade and its … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 11:38:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990354",
+          "url": "https://www.ozbargain.com.au/node/990354",
+          "title": "KINGrinder K6 Manual Coffee Grinder $118.40 (RRP $148) Delivered @ KINGrinder Amazon",
+          "summary": "Been looking at these since just after Prime Day Sales, here it is at the same price. Features: 【Precise Adjustment】16 microns per click. The external adjustment system of the … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 05:39:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
