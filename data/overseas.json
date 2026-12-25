@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-25T03:10:23.964Z",
+  "generatedAt": "2026-12-25T04:14:34.888Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990393",
+          "url": "https://www.ozbargain.com.au/node/990393",
+          "title": "Sony A7C II (Body Only) $2,388 & 10% Bonus Gift Card (& $300 Sony Cashback) + Delivery ($0 C&C/In-Store) @ Harvey Norman",
+          "summary": "For those holding out for a sub-$2k deal on the A7C II, stacking these two Boxing Day promos brings the effective price down to $1,849.20! Upfront price: $2,388 Sony cashback: $300 10% HN bonus … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 13:42:07 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990392",
           "url": "https://www.ozbargain.com.au/node/990392",
           "title": "100% Cotton Grab 3-Pack Basic T-Shirts $15 (Up to XXXL, Blue, Black, Green or Black, White, Red, $0 C&C/+Delivery) @ MYER",
           "summary": "Also available for different colour: red,black,white while stocks last at MYER https://www.myer.com.au/p/grab-3-pack-basic-t-shirts-in-asso… Description Fabrication: 100% Combed Cotton Extra … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 13:27:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990391",
+          "url": "https://www.ozbargain.com.au/node/990391",
+          "title": "[Android] Free: Railways - Train Simulator, Traffix $0 @ Google Play Store",
+          "summary": "Do you have a refined taste for train simulator games? Railways is a simulation game where you have trains, passengers and railways. Your goal is to manage the trains strategically between the … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 13:26:40 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990327",
+          "url": "https://www.ozbargain.com.au/node/990327",
+          "title": "25% to 50% off Regular Price Storewide (Exclusions Apply) + Delivery ($0 C&C/ in-Store) @ Autobarn",
+          "summary": "25% to 50% off storewide at Autobarn. Boxing Day offer. % off regular ticketed price. Store stock only, while stocks last. Not to be used in conjunction with any other offer. Excludes GR8 Deal … ]]>",
+          "publishedAt": "Thu, 24 Dec 2026 20:10:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990317",
           "url": "https://www.ozbargain.com.au/node/990317",
           "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
@@ -203,42 +239,6 @@
           "title": "Harman Kardon SoundSticks 4 $179.95 Delivered @ Amazon AU",
           "summary": "Seems like ATL The groundbreaking transparent dome design and sleek silhouette blend in seamlessly with your decore The two satellite speakers and subwoofer cover look stunning with an inner … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 17:10:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990300",
-          "url": "https://www.ozbargain.com.au/node/990300",
-          "title": "Logitech G PRO X2 Superstrike Lightspeed Gaming Mouse $148 + Delivery ($0 C&C/In-Store) @ EB Games",
-          "summary": "Seems like at ATL so act quick. Managed to price match at Jb. Or you can match at Officeworks and get lower price. https://www.ebgames.com.au/product/pc/339083-logitech-g-pro-… ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 17:03:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990298",
-          "url": "https://www.ozbargain.com.au/node/990298",
-          "title": "Burt's Bees Moisturising Beeswax Lip Balm (Original) 4.25g $3.50 ($3.15 S&S) + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-          "summary": "Same price as it was in 2024. 50% off + further 10% off with subscribe & save. Currently $6.99 at Priceline & $5.99 at CW. Free delivery with $59 spend or Amazon Prime ($12.99/month or … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 16:50:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990296",
-          "url": "https://www.ozbargain.com.au/node/990296",
-          "title": "Energizer Ultimate Lithium CR2032 4-Pack $8.99 ($8.09 Subscribe & Save) + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
-          "summary": "Features: 4 pack of Energizer 2032 Batteries, 3V Lithium Coin Lithium Batteries Featuring 3-in-1 Child Shield with three lines of defense: Color Alert, a bitter coating, and secure … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 16:43:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
