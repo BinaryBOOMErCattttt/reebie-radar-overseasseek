@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T05:10:25.754Z",
+  "generatedAt": "2026-12-25T07:10:25.239Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990402",
-          "url": "https://www.ozbargain.com.au/node/990402",
-          "title": "Wiltshire Bar-B Tongs (35cm) $7.80 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
-          "summary": "40% off & well reviewed. Over the past 365 days, the price of Wiltshire Bar-B Tong, 35cm has ranged from $7.80 to $13.00. The current price is $7.80, the lowest in the past 365 days. The RRP … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 15:29:38 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990406",
+          "url": "https://www.ozbargain.com.au/node/990406",
+          "title": "Arnott's Marie Biscuits 250g $1.70 ($1.53 S&S), Butternut Snap Cookies $2.12 ($1.91 S&S) + Delivery ($0 Prime/$59+) @ Amazon AU",
+          "summary": "Arnott's Marie Plain Biscuits $1.70 ($1.53 Sub & Save) Cheapest I have seen them, $1.53 after subscribe & save. Currently on special for $2 at Coles. Over the past 365 days, the … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 17:02:45 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -20,9 +20,21 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990400",
           "url": "https://www.ozbargain.com.au/node/990400",
-          "title": "[PC] TrayCade Free @ MS Store",
+          "title": "[PC] TrayCade, Free @ MS Store",
           "summary": "TrayCade brings a growing collection of retro-inspired arcade games to your Windows system tray. Click the TrayCade icon, pick a game, and jump into a quick challenge—or settle in to beat your best … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 15:07:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990399",
+          "url": "https://www.ozbargain.com.au/node/990399",
+          "title": "adidas Adizero Evo SL Woven 50th Anniversary Edition Mens Shoes $109.99 + Delivery ($0 C&C/$160 Order) @ Athlete's Foot",
+          "summary": "Unsure of the feel compared to the original version but it seems the main differences are a woven upper and a gussetted tongue. The normal Evo SL line is also on sale with plenty of sizes here for … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 15:00:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Free DLC - Avatar Legends: The Fighting Game - Tagah Character Pack (Base Game Req) @ Steam, PlayStation, Xbox & Nintendo eShop",
           "summary": "Base game required to claim: Steam Base game not required to claim: PlayStation Xbox Switch Switch 2 A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, … ]]>",
           "publishedAt": "Thu, 24 Dec 2026 20:56:39 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990317",
-          "url": "https://www.ozbargain.com.au/node/990317",
-          "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
-          "summary": "Great SLC SSD SLC caching QLC , 6000MB/s read, 5000MB/s write A little bit slower than NQ790 but more resilient. ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 19:03:37 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
