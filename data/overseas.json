@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-25T15:10:23.992Z",
+  "generatedAt": "2026-12-25T17:10:22.904Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990462",
+          "url": "https://www.ozbargain.com.au/node/990462",
+          "title": "[PC, Epic] Free - DEATHLOOP @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-7dee3ddeac7d42… ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 02:04:21 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990460",
+          "url": "https://www.ozbargain.com.au/node/990460",
+          "title": "[PC] Free - The Dark Eye: Memoria @ GOG",
+          "summary": "Two stories, two main characters, one epic experience: in Memoria, players travel through different time periods, while following two distinct protagonists: Sadja, a southern princess who wants to be … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 01:33:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990456",
           "url": "https://www.ozbargain.com.au/node/990456",
@@ -54,18 +78,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990438",
-          "url": "https://www.ozbargain.com.au/node/990438",
-          "title": "[VIC, QLD, TAS] Rent a Free Ball for 25+ Minutes a Week for 4 Weeks & Get a $30 Decathlon or $20 Prezzee Gift Card @ SportsBox",
-          "summary": "OK, this is an odd one. A blue box with a solar panel and locker with some NFL balls showed up in my local park.. I gave it a crack yesterday, downloaded the app, and kicked the footy around for a … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 22:11:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990429",
           "url": "https://www.ozbargain.com.au/node/990429",
           "title": "Amazon Basics LSD Rechargeables NiMH 8x2000mAh AA $13.85 12x800mAh AAA $13.53 + Delivery ($0 with Prime/$59+) @ Amazon AU",
@@ -78,22 +90,10 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990422",
-          "url": "https://www.ozbargain.com.au/node/990422",
-          "title": "Seiko 5 Sports SSK059K $450 Delivered @ Prouds",
-          "summary": "SEIKO 5 SPORTS SSK059K Have been monitoring the price of this one for a while and this is the lowest I’ve seen this year. Angus and coote has the same price too. Seiko 5 Sports, Automatic, 100m … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 19:39:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990419",
           "url": "https://www.ozbargain.com.au/node/990419",
-          "title": "Armaf Club De Nuit Intense Eau De Toilette for Men 105ml $36.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
-          "summary": "Probably ATL. Top notes: lemon, blackcurrant and apple Heart notes: jasmine and birch Base notes: vanilla, ambergris, musk and patchouli Suitable for everyday wear and special occasions It could be … ]]>",
+          "title": "Armaf Club De Nuit Intense Eau De Toilette 105ml $36.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
+          "summary": "For men — on back order For women Probably ATL. Top notes: lemon, blackcurrant and apple Heart notes: jasmine and birch Base notes: vanilla, ambergris, musk and patchouli Suitable for everyday … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 18:58:19 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -140,7 +140,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990399",
           "url": "https://www.ozbargain.com.au/node/990399",
-          "title": "adidas Adizero Evo SL Woven 50th Anniversary Edition Mens Shoes $109.99 + Delivery ($0 C&C/$160 Order) @ Athlete's Foot",
+          "title": "adidas Adizero Evo SL Woven 50th Anniversary Edition Mens Shoes $109.99 + Delivery ($0 C&C / $160 Order) @ The Athlete's Foot",
           "summary": "Unsure of the feel compared to the original version but it seems the main differences are a woven upper and a gussetted tongue. The normal Evo SL line is also on sale with plenty of sizes here for … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 15:00:23 +1100",
           "kindHint": "deal",
@@ -152,9 +152,21 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990398",
           "url": "https://www.ozbargain.com.au/node/990398",
-          "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery @ CentreCom",
+          "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery ($0 C&C/ $150 Order) @ Centre Com",
           "summary": "One of the better performing micro SD cards for use in drones and cameras. Also good deals for smaller capacities: 512 GB ($149): https://www.centrecom.com.au/lexar-professional-silver-go-51… 256 … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 14:59:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990394",
+          "url": "https://www.ozbargain.com.au/node/990394",
+          "title": "Telefunken 85\" 4K QLED Smart TV (T85UQ7700) $888 Delivered @ Appliances Online",
+          "summary": "85-inch QLED TV for $888 delivered in eligible postcodes, $411 below the listed $1,299 RRP. Availability checked: Brisbane City (4000) shows in stock. Parramatta (2150), Melbourne CBD (3000), … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 14:16:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Bosch Aerotwin A871S Front Windscreen Wipers $34.30 + Delivery ($0 with Prime / $59 Spend) @ Amazon AU",
           "summary": "Noticed the A871S wipers are on sale again. Features: Outstanding wiping performance in any weather: Keep your windscreen free of streaks and smudges with this powerful blade and its … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 11:38:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990354",
-          "url": "https://www.ozbargain.com.au/node/990354",
-          "title": "KINGrinder K6 Manual Coffee Grinder $118.40 (RRP $148) Delivered @ KINGrinder Amazon",
-          "summary": "Been looking at these since just after Prime Day Sales, here it is at the same price. Features: 【Precise Adjustment】16 microns per click. The external adjustment system of the … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 05:39:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -777,6 +777,66 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+          "title": "DEATHLOOP (Epic Games) Giveaway",
+          "summary": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
+          "publishedAt": "2026-12-25 11:01:00",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$59.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+          "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+          "title": "Memoria (GOG) Giveaway",
+          "summary": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
+          "publishedAt": "2026-12-25 09:38:18",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$19.99",
+            "platforms": "PC, GOG"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+          "title": "Hotdog Killer (Itch.io) Giveaway",
+          "summary": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
+          "publishedAt": "2026-12-25 09:37:18",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$3.50",
+            "platforms": "PC, Itch.io"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+          "title": "Labyrinthine Dreams (Itch.io) Giveaway",
+          "summary": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
+          "publishedAt": "2026-12-25 09:37:18",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$5.00",
+            "platforms": "PC, Itch.io"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
           "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
           "title": "Saga of the Moon Priestess (Itch.io) Giveaway",
@@ -792,6 +852,21 @@
           }
         },
         {
+          "externalId": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+          "title": "What Happened to Squad 7 (Itch.io) Giveaway",
+          "summary": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+          "publishedAt": "2026-12-25 08:37:00",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$1.99",
+            "platforms": "PC, Itch.io"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
           "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
           "title": "Exit Limbo: Opening (IndieGala) Giveaway",
@@ -804,21 +879,6 @@
             "source": "gamerpower",
             "worth": "$6.99",
             "platforms": "PC, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-          "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
-          "summary": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's creations.",
-          "publishedAt": "2026-12-24 11:06:26",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$34.99",
-            "platforms": "PC, Epic Games Store"
           }
         },
         {
@@ -882,6 +942,21 @@
           }
         },
         {
+          "externalId": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+          "title": "Easy as Pi (Itch.io) Giveaway",
+          "summary": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+          "publishedAt": "2026-12-23 09:42:34",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$3.14",
+            "platforms": "PC, Itch.io"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
           "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
           "title": "Assassin at Crimson Keep (itch.io) Giveaway",
@@ -912,6 +987,21 @@
           }
         },
         {
+          "externalId": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+          "title": "Madness Inside (itch.io) Giveaway",
+          "summary": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+          "publishedAt": "2026-12-23 09:03:43",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$6.99",
+            "platforms": "PC, Itch.io, DRM-Free"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
           "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
           "title": "The Lost Painter (itchio) Giveaway",
@@ -920,6 +1010,21 @@
           "kindHint": "freebie",
           "categoryHint": "game",
           "imageUrl": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$2.99",
+            "platforms": "PC, Itch.io, DRM-Free"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+          "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+          "title": "Maze Burrow (itch.io) Giveaway",
+          "summary": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+          "publishedAt": "2026-12-23 08:01:47",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
           "raw": {
             "source": "gamerpower",
             "worth": "$2.99",
@@ -1268,111 +1373,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "N/A",
-            "platforms": "PC, Steam"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway",
-          "url": "https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway",
-          "title": "The Witcher 3: Wild Hunt Remastered - Scarlet Crest Armor Giveaway",
-          "summary": "CD PROJEKT RED has prepared a selection of in-game goodies for The Witcher 3: Wild Hunt. Just connect your CD PROJEKT RED Account to claim them!",
-          "publishedAt": "2026-09-29 08:20:56",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6abbad285fc81.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
-          "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
-          "title": "Best Plumber (IndieGala) Giveaway",
-          "summary": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
-          "publishedAt": "2026-09-25 13:41:01",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$29.99",
-            "platforms": "PC, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
-          "url": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
-          "title": "Warframe Igaro Syandana and Ice Colour Picker Pack Key Giveaway",
-          "summary": "Claim your free Warframe Igaro Syandana and Ice Colour Picker Pack Key via Alienware Arena!",
-          "publishedAt": "2026-09-23 13:46:52",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6ab4108cdb221.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway",
-          "url": "https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway",
-          "title": "RIDE 6 Welcome Bikes Pack Steam Key Giveaway",
-          "summary": "Claim your free RIDE 6 Welcome Bikes Pack (DLC) Steam Key and unlock three unique bikes. Please note the base game is required to enjoy this DLC content plus 10 ARP (Arena Reward Points).",
-          "publishedAt": "2026-09-21 12:46:10",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6ab15f524c039.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$2.99",
-            "platforms": "PC, Steam"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
-          "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
-          "title": "Battle Ram (IndieGala) Giveaway",
-          "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
-          "publishedAt": "2026-09-02 09:51:31",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$29.99",
-            "platforms": "PC, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-          "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-          "title": "Leaper (IndieGala) Giveaway",
-          "summary": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
-          "publishedAt": "2026-08-26 07:55:48",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$4.99",
-            "platforms": "PC, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway",
-          "url": "https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway",
-          "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
-          "summary": "Claim your free Fantasy Grounds Dragons NPC Dice Pack Volume 1 (DLC) Steam key. Please note that this DLC giveaway requires the base game and 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP for free every day simply by logging into the website.",
-          "publishedAt": "2026-07-17 09:28:17",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6a5a2df1cbecc.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$4.99",
             "platforms": "PC, Steam"
           }
         }
