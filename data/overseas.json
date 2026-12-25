@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-25T04:14:34.888Z",
+  "generatedAt": "2026-12-25T05:10:25.754Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990402",
+          "url": "https://www.ozbargain.com.au/node/990402",
+          "title": "Wiltshire Bar-B Tongs (35cm) $7.80 + Delivery ($0 with Prime/$59 Spend) @ Amazon AU",
+          "summary": "40% off & well reviewed. Over the past 365 days, the price of Wiltshire Bar-B Tong, 35cm has ranged from $7.80 to $13.00. The current price is $7.80, the lowest in the past 365 days. The RRP … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 15:29:38 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990400",
+          "url": "https://www.ozbargain.com.au/node/990400",
+          "title": "[PC] TrayCade Free @ MS Store",
+          "summary": "TrayCade brings a growing collection of retro-inspired arcade games to your Windows system tray. Click the TrayCade icon, pick a game, and jump into a quick challenge—or settle in to beat your best … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 15:07:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990398",
+          "url": "https://www.ozbargain.com.au/node/990398",
+          "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery @ CentreCom",
+          "summary": "One of the better performing micro SD cards for use in drones and cameras. Also good deals for smaller capacities: 512 GB ($149): https://www.centrecom.com.au/lexar-professional-silver-go-51… 256 … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 14:59:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990394",
+          "url": "https://www.ozbargain.com.au/node/990394",
+          "title": "Telefunken 85\" 4K QLED Smart TV (T85UQ7700) $888 Delivered (Brisbane Stock; Other Cities Orderable) @ Appliances Online",
+          "summary": "85-inch QLED TV for $888 delivered in eligible postcodes, $411 below the listed $1,299 RRP. Availability checked: Brisbane City (4000) shows in stock. Parramatta (2150), Melbourne CBD (3000), … ]]>",
+          "publishedAt": "Fri, 25 Dec 2026 14:16:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990393",
           "url": "https://www.ozbargain.com.au/node/990393",
@@ -186,59 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990327",
-          "url": "https://www.ozbargain.com.au/node/990327",
-          "title": "25% to 50% off Regular Price Storewide (Exclusions Apply) + Delivery ($0 C&C/ in-Store) @ Autobarn",
-          "summary": "25% to 50% off storewide at Autobarn. Boxing Day offer. % off regular ticketed price. Store stock only, while stocks last. Not to be used in conjunction with any other offer. Excludes GR8 Deal … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 20:10:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990317",
           "url": "https://www.ozbargain.com.au/node/990317",
           "title": "Lexar NQ7A1 2TB M.2 2280 NVMe PCIe 4.0 SSD $329 Delivered/C&C @ Scorptec",
           "summary": "Great SLC SSD SLC caching QLC , 6000MB/s read, 5000MB/s write A little bit slower than NQ790 but more resilient. ]]>",
           "publishedAt": "Thu, 24 Dec 2026 19:03:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990315",
-          "url": "https://www.ozbargain.com.au/node/990315",
-          "title": "Dodo: $70 Cashback on Mobile (40GB $15/Month for 4 Months), $120 on nbn (New & Returning Customers) @ TopCashback AU",
-          "summary": "TopCashback AU has increased its Dodo cashback to $70 for mobile services and $120 for nbn services. For new or returning customers with no active Dodo service of the relevant type. Mobile example: … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 18:46:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990311",
-          "url": "https://www.ozbargain.com.au/node/990311",
-          "title": "25% off DVD, Blu-ray & 4K (Excludes Pre-Orders) + Delivery ($0 C&C / In-Store) @ JB Hi-Fi",
-          "summary": "Excludes Spider-Man Brand New Day(DVD, Blu-ray, 4K, 4K steelbook), Sopranos Boxset 4K, Harry Potter 4K steelbook boxset, pre-orders, devices, blank media and JB Hi-Fi marketplace products) Stack … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 17:43:56 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990303",
-          "url": "https://www.ozbargain.com.au/node/990303",
-          "title": "Harman Kardon SoundSticks 4 $179.95 Delivered @ Amazon AU",
-          "summary": "Seems like ATL The groundbreaking transparent dome design and sleek silhouette blend in seamlessly with your decore The two satellite speakers and subwoofer cover look stunning with an inner … ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 17:10:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
