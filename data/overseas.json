@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:10:24.662Z",
+  "generatedAt": "2026-12-26T15:10:28.445Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -30,22 +30,10 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990642",
-          "url": "https://www.ozbargain.com.au/node/990642",
-          "title": "Dyson V8 Cyclone Vacuum Cleaner $254.32 + Free Delivery (Metro Sydney, Brisbane, Melbourne) @ Bing Lee",
-          "summary": "Went to TGG to get it for $295 less the $30 coupon but sold out everywhere good old facebook ads showed binglee has it with additional 12% off and free delivery, these things are popular for those … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 18:46:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990634",
           "url": "https://www.ozbargain.com.au/node/990634",
-          "title": "LG 65\" OLED EVO AI C6 4K Smart TV (2026) $2,405.04, 77\" $3162.72 + Delivery ($0 C&C) @ Bing Lee",
-          "summary": "$36 cheaper than the TGG deal 77\" $3162.72. $30 more than Education deal. Try chat monkey for cheaper price $2351.36 & $3078 Original deal: Extra 12% off in-Stock Items (Exclusions … ]]>",
+          "title": "[NSW, ACT, VIC, QLD] LG 65\" OLED EVO AI C6 4K Smart TV (2026) $2,405.04, 77\" $3162.72 + Delivery ($0 C&C/ to VIC/QLD) @ Bing Lee",
+          "summary": "$36 cheaper than the TGG deal 77\" $3162.72. $30 more than Education deal. Try chat monkey for cheaper price $2351.36 & $3078 Original deal: Extra 12% off In-Stock Items (Exclusions … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 18:20:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -56,8 +44,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990629",
           "url": "https://www.ozbargain.com.au/node/990629",
-          "title": "TCL 75\" C7L Premium SQD-Mini LED $1,446.72, 85\" C8L $2,540.56 + Free Delivery (Metro Sydney, Brisbane, Melbourne) @ Bing Lee",
-          "summary": "75\" Makes it $24 cheaper than TGG. 85\" Makes it $40 cheaper than TGG. Thanks RogueWolf Discount automatically applied at checkout. Original deal: Extra 12% off in-Stock Items … ]]>",
+          "title": "[NSW, ACT, VIC, QLD] TCL 75\" C7L Premium SQD-Mini LED $1,446.72, 85\" C8L $2,540.56 + Del ($0 C&C/ to Eligible Areas) @ Bing Lee",
+          "summary": "75\" Makes it $24 cheaper than TGG. 85\" Makes it $40 cheaper than TGG. Thanks RogueWolf Discount automatically applied at checkout. Original deal: Extra 12% off In-Stock Items … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 18:08:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -78,11 +66,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990616",
-          "url": "https://www.ozbargain.com.au/node/990616",
-          "title": "HP OMEN 35L Gaming PC (AMD Ryzen 7 9800X3D CPU, RTX 5070 GPU, 16GB RAM, 1TB SSD) $2499 Delivered @ HP Official Store eBay",
-          "summary": "Spotted this on HP’s official eBay store. Apply coupon HPDEC26 for an additional 20% off the listed price of $3,123.75, bringing it down to $2,499. AMD Ryzen 7 9800X3D NVIDIA GeForce RTX … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 17:11:14 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990623",
+          "url": "https://www.ozbargain.com.au/node/990623",
+          "title": "Logitech G PRO X Superlight 2c Lightspeed Gaming Mouse (White) $89.10 Delivered @ Logitechshop eBay",
+          "summary": "Logitech G PRO X SUPERLIGHT 2c LIGHTSPEED Gaming Mouse (Magenta) - $109 Delivered (With CODE - UKLDD5T25X46LVGX) Thanks, hamza23 for the code. The Logitech G Pro X is a sleek, ultra-light wireless … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 17:51:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -131,6 +119,18 @@
           "title": "Apple Watch Series 12 GPS 42mm $547 + Bonus 10% Gift Card + Delivery ($0 C&C/ in-Store) @ Harvey Norman",
           "summary": "Bought it for my wife and used the $54 gift card to purchase an AirPods Pro 3 for $279.99 after a price match with Amazon ]]>",
           "publishedAt": "Sat, 26 Dec 2026 14:38:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990539",
+          "url": "https://www.ozbargain.com.au/node/990539",
+          "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
+          "summary": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 12:23:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -210,6 +210,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990468",
+          "url": "https://www.ozbargain.com.au/node/990468",
+          "title": "[VIC, TAS, NSW] Village Boxing Day Sale: 4x Gold Class Tickets $100, 4x Adult eVoucher $50 @ Village Cinemas",
+          "summary": "Time to go to the movies!!! Vouchers valid for a year from purchase. With hopefully good films coming out in 2027 (Starfighter, Avengers: Secret Wars, Man of tomorrow, to name a few) buy up ok … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 07:30:20 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990467",
           "url": "https://www.ozbargain.com.au/node/990467",
           "title": "BRITA MAXTRA PRO Pure Performance Water Filter Cartridges, 10 Pack $75.25 (RRP $107.50) Delivered @ BRITA Australia Amazon",
@@ -227,18 +239,6 @@
           "title": "Apple AirPods Pro 3 Wireless Earbuds $279.99 Delivered @ Amazon AU ($265.99 via Officeworks Price Beat)",
           "summary": "Likely price matching Costco. $265.99 via Officeworks Price Beat. Stack with: Discounted Amazon Gift Cards [AAMI] $10 $20 Cashback on $40 Spend $10 Promo Credit on $250 Amazon Gift Card … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 06:59:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990462",
-          "url": "https://www.ozbargain.com.au/node/990462",
-          "title": "[PC, Epic] Free - DEATHLOOP @ Epic Games",
-          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-7dee3ddeac7d42… ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 02:04:21 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/stockli-win-the-swiss-ski-sweepstakes-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/stockli-win-the-swiss-ski-sweepstakes-5-winners.html",
+          "title": "Stöckli “Win the Swiss Ski” Sweepstakes (5 Winners)",
+          "summary": "Winter on the slopes could be transformed with a complete Stöckli ski set up for grabs among 5 winners. GOOD LUCK! 🎉⛷ The post Stöckli “Win the Swiss Ski” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 15:00:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/subway-plushie-family-instagram-giveaway-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/subway-plushie-family-instagram-giveaway-5-winners.html",
+          "title": "Subway “Plushie Family” Instagram Giveaway (5 Winners)",
+          "summary": "This holiday season, a full set of Subway plushies could find their forever home with YOU! GOOD LUCK! 🎉🎁 The post Subway “Plushie Family” Instagram Giveaway (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 14:00:20 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/h-a-harker-tickets-for-the-midnight-train-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/h-a-harker-tickets-for-the-midnight-train-sweepstakes.html",
           "title": "H. A. Harker “Tickets for the Midnight Train” Sweepstakes",
@@ -700,10 +724,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
-          "title": "Philadelphia Eagles “Super Bowl LXI” Sweepstakes",
-          "summary": "Win a trip for two to Super Bowl LXI, including game tickets, flights, and hotel! GOOD LUCK! 🎉🏈 The post Philadelphia Eagles “Super Bowl LXI” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
+          "title": "PBR “Unleash The Beast: World Finals” Sweepstakes",
+          "summary": "Don’t miss your chance at a VIP trip to the PBR World Finals, complete with airfare, hotel, and a rider meet and greet! GOOD LUCK! 🎉🐂 The post PBR “Unleash The Beast: World Finals” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -712,10 +736,10 @@
           }
         },
         {
-          "externalId": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/pbr-unleash-the-beast-world-finals-sweepstakes.html",
-          "title": "PBR “Unleash The Beast: World Finals” Sweepstakes",
-          "summary": "Don’t miss your chance at a VIP trip to the PBR World Finals, complete with airfare, hotel, and a rider meet and greet! GOOD LUCK! 🎉🐂 The post PBR “Unleash The Beast: World Finals” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "externalId": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/philadelphia-eagles-super-bowl-lxi-sweepstakes.html",
+          "title": "Philadelphia Eagles “Super Bowl LXI” Sweepstakes",
+          "summary": "Win a trip for two to Super Bowl LXI, including game tickets, flights, and hotel! GOOD LUCK! 🎉🏈 The post Philadelphia Eagles “Super Bowl LXI” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 17:00:22 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
@@ -741,30 +765,6 @@
           "title": "FREE e.l.f. Glossy Lip Stain + Cream Glide Lip Liner Sample",
           "summary": "e.l.f. is giving away free Glossy Lip Stain + Cream Glide Lip Liner samples, and you get to choose your color duo! The post FREE e.l.f. Glossy Lip Stain + Cream Glide Lip Liner Sample appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 15:08:52 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/hormel-protein-fuels-america-big-game-sweepstakes-106-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/hormel-protein-fuels-america-big-game-sweepstakes-106-winners.html",
-          "title": "Hormel “Protein Fuels America Big Game” Sweepstakes (106 Winners)",
-          "summary": "A fully catered Big Game watch party with a 65-inch TV and room makeover could be yours, plus 105 more winners score gift cards! GOOD LUCK! 🎉🏈 The post Hormel “Protein Fuels America Big Game” Sweepstakes (106 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 15:00:22 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-vanilla-sandwich-cookies-only-1-25.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-amazon-grocery-vanilla-sandwich-cookies-only-1-25.html",
-          "title": "Amazon: Amazon Grocery Vanilla Sandwich Cookies – Only $1.25",
-          "summary": "Vanilla Sandwich Cookies for as little as $1.07 on Amazon when you stack the coupon and Subscribe & Save! 🍪 The post Amazon: Amazon Grocery Vanilla Sandwich Cookies – Only $1.25 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 14:55:46 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
