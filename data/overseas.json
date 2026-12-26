@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-26T09:10:24.265Z",
+  "generatedAt": "2026-12-26T11:10:26.226Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990660",
+          "url": "https://www.ozbargain.com.au/node/990660",
+          "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
+          "summary": "Big shout-out to all Hungry Jack's staff for their excellent customer service with all these free cheeseburgers, and for tonight's codeword, which is FEARLESS . BUT… why jump through … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 19:52:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990642",
+          "url": "https://www.ozbargain.com.au/node/990642",
+          "title": "Dyson V8 Cyclone Vacuum Cleaner $254.32 + Free Delivery (Metro Sydney, Brisbane, Melbourne) @ Bing Lee",
+          "summary": "Went to TGG to get it for $295 less the $30 coupon but sold out everywhere good old facebook ads showed binglee has it with additional 12% off and free delivery, these things are popular for those … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 18:46:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990634",
           "url": "https://www.ozbargain.com.au/node/990634",
@@ -102,18 +126,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990576",
-          "url": "https://www.ozbargain.com.au/node/990576",
-          "title": "Apple Watch Series 12 GPS 42mm $547 + Bonus 10% Gift Card + Delivery ($0 C&C/ in-Store) @ Harvey Norman",
-          "summary": "Bought it for my wife and used the $54 gift card to purchase an AirPods Pro 3 for $279.99 after a price match with Amazon ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 14:38:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990526",
           "url": "https://www.ozbargain.com.au/node/990526",
           "title": "[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay",
@@ -126,9 +138,33 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990524",
+          "url": "https://www.ozbargain.com.au/node/990524",
+          "title": "Ray-Ban Meta Skyler Gen 1 AI Glasses (Transitions Lenses) $197 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
+          "summary": "JB Hi-Fi has the Ray-Ban Meta Skyler Gen 1 with Transitions lenses for $197 (ticket $404). Delivery from $8.99. Shiny Chalky Grey / Sapphire Transitions (in stock) Shiny Black / Cerulean Blue … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 11:31:29 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990493",
+          "url": "https://www.ozbargain.com.au/node/990493",
+          "title": "LG 65\" OLED evo AI C6 4K Smart TV 2026 $2441.70 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys",
+          "summary": "First time posting. Goodguys advertising the 65\" model for $2,733 but will drop to $2,723 if you hit the price beat button. In the checkout you can then use code BOXING26 and price will drop to … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 09:30:20 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990489",
           "url": "https://www.ozbargain.com.au/node/990489",
-          "title": "TCL 75\" C7L Premium SQD-Mini LED $1470 (via Pay Less Button) + Free Delivery (Within 30km of Store) @ The Good Guys",
+          "title": "TCL 75\" C7L Premium SQD-Mini LED $1462 (via Pay Less Button) + Free Delivery (within 30km of Store) @ The Good Guys",
           "summary": "Absolutely cracking deal for this excellent mini LED TV, pay with discounted discounts for an even better end price. BOXING26 and price best brings this to an ATL I believe Mod: Where is pay … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 09:18:56 +1100",
           "kindHint": "deal",
@@ -203,42 +239,6 @@
           "title": "[PC] Free - The Dark Eye: Memoria @ GOG",
           "summary": "Two stories, two main characters, one epic experience: in Memoria, players travel through different time periods, while following two distinct protagonists: Sadja, a southern princess who wants to be … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 01:33:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990453",
-          "url": "https://www.ozbargain.com.au/node/990453",
-          "title": "[Westpac] 6% Cashback on $100 ShopBack Super Swap Gift Cards @ ShopBack",
-          "summary": "3% upsized cashback + 3% bonus cashback, must be paid in full with your linked eligible Westpac card. The ShopBack Super Swap eGift Card - One card, many options! It can be swapped for up to 150+ … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 00:05:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990446",
-          "url": "https://www.ozbargain.com.au/node/990446",
-          "title": "PicassoTiles Magnetic Tiles 60pcs $25.73 + Delivery ($0 with Prime/ $59 Spend) @ PicassoTiles Amazon AU",
-          "summary": "Looks like all time low. A few more other sets on sale too. Set Price RRP PicassoTiles Marble Run 50-Piece $37.30 PicassoTiles Marble Run 70-Piece $37.60 $53.71 … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 23:02:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990443",
-          "url": "https://www.ozbargain.com.au/node/990443",
-          "title": "Nintendo Switch 2 $648 + Bonus 10% in Gift Cards + Delivery ($0 C&C) @ Harvey Norman",
-          "summary": "Harvey Norman have the Nintendo Switch 2 for $648 + Get Bonus 10% in Gift cards. This Promotion is a temporary marketing promotion and the Bonus Gift Card will expire 1 month from the date of issue ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 22:27:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
