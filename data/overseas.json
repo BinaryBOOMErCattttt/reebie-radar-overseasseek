@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-26T21:10:25.630Z",
+  "generatedAt": "2026-12-26T23:10:26.897Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990707",
+          "url": "https://www.ozbargain.com.au/node/990707",
+          "title": "Ozito Brushless Hammer Drill Skin $128, Brushless Impact Driver $79, 36V Mower Kit $228 @ Bunnings",
+          "summary": "Spotted a few Ozito PXC price drops at Bunnings via Price Hipster. Strange this is day after boxing Day lol. Ozito PXC 18V 2.6J Brushless Hammer Drill (Skin Only, PXBRHS-260) – $128 (was $199, … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 08:27:51 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990704",
+          "url": "https://www.ozbargain.com.au/node/990704",
+          "title": "Samsung 495L French Door Refrigerator $879.30, Westinghouse 624L Side by Side $863.10 (via Payless & Code) @ The Good Guys",
+          "summary": "2 decent Frdge deals using payless and code Samsung 495l French Door Refrigerator $879.30, Westinghouse 624l Side by Side $863.10 Original Coupon Deal ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 07:23:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990699",
           "url": "https://www.ozbargain.com.au/node/990699",
@@ -18,11 +42,47 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990689",
+          "url": "https://www.ozbargain.com.au/node/990689",
+          "title": "BWS: 25% Cashback ($30 Cap Per Member, Exclusions Apply) @ TopCashback AU",
+          "summary": "Cashback is ineligible on Champagne, Penfolds and non-alcoholic products. Sparkling wine & non-alcoholic beer are eligible for cashback. Cashback is ineligible on orders paid partially or in … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 00:02:05 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990679",
           "url": "https://www.ozbargain.com.au/node/990679",
           "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
           "summary": "Its free, again. Mixed reviews, approximately 52% positive. https://store.steampowered.com/app/2708790/Together_After_Da… The body of your deal is too short. You need at least 10 words. ]]>",
           "publishedAt": "Sat, 26 Dec 2026 22:30:01 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990666",
+          "url": "https://www.ozbargain.com.au/node/990666",
+          "title": "15% off Sitewide (Excludes Batteries) + Further 10% off with Newsletter Signup @ STIHL",
+          "summary": "Hi All, First time posting, apologies if anything isn't quite right. STIHL Australia are running a 15% off deal which stacks with a 10% Newsletter sign up bonus. To get the 10% discount … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 21:02:54 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990665",
+          "url": "https://www.ozbargain.com.au/node/990665",
+          "title": "[Switch 2] [Pre-Order] Metroid Ravenous $88 Delivered @ Amazon AU",
+          "summary": "For those looking for the standard edition. At the time of posting, this is the cheapest preorder price I’ve come across yet. ((Might be worth preordering this for $0 charge, just to secure the … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 20:59:58 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -78,35 +138,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990634",
-          "url": "https://www.ozbargain.com.au/node/990634",
-          "title": "[NSW, ACT, VIC, QLD] LG 65\" OLED EVO AI C6 4K Smart TV (2026) $2,405.04, 77\" $3162.72 + Delivery ($0 C&C/ to VIC/QLD) @ Bing Lee",
-          "summary": "$36 cheaper than the TGG deal 77\" $3162.72. $30 more than Education deal. Try chat monkey for cheaper price $2351.36 & $3078 Original deal: Extra 12% off In-Stock Items (Exclusions … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 18:20:34 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990629",
-          "url": "https://www.ozbargain.com.au/node/990629",
-          "title": "[NSW, ACT, VIC, QLD] TCL 75\" C7L Premium SQD-Mini LED $1,446.72, 85\" C8L $2,540.56 + Del ($0 C&C/ to Eligible Areas) @ Bing Lee",
-          "summary": "75\" Makes it $24 cheaper than TGG. 85\" Makes it $40 cheaper than TGG. Thanks RogueWolf Discount automatically applied at checkout. Original deal: Extra 12% off In-Stock Items … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 18:08:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990627",
-          "url": "https://www.ozbargain.com.au/node/990627",
-          "title": "Extra 12% off in-Stock Items (Exclusions Apply) @ Bing Lee",
-          "summary": "Just started now, ends 9am 27/12/26. Discount automatically applied at checkout. *Purchase any in-stock products (subject to exclusions below) listed for sale and available for immediate delivery … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 18:02:21 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990639",
+          "url": "https://www.ozbargain.com.au/node/990639",
+          "title": "Hoka Bondi 7 $116.99 + $15 Shipping @ Hoka Australia",
+          "summary": "Found HOKA Bondi 7 on clearance at HOKA Australia. Price breakdown: - Original price: $269.99 - Clearance price: $129.99 - Extra 10% off at checkout: $116.99 - Shipping: $15 for orders under $200 - … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 18:38:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "Logitech MX Master 4, Ergonomic Wireless Mouse $141.85 (RRP $199.95) Delivered @ Amazon AU",
           "summary": "I believe this is a reasonable price for a deal that doesn't require a paid membership (like eBay Plus or Amazon Business), especially since it is sold directly via the official Logitech store … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 12:07:47 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990524",
-          "url": "https://www.ozbargain.com.au/node/990524",
-          "title": "Ray-Ban Meta Skyler Gen 1 AI Glasses (Transitions Lenses) $197 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "JB Hi-Fi has the Ray-Ban Meta Skyler Gen 1 with Transitions lenses for $197 (ticket $404). Delivery from $8.99. Shiny Chalky Grey / Sapphire Transitions (in stock) Shiny Black / Cerulean Blue … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 11:31:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990515",
-          "url": "https://www.ozbargain.com.au/node/990515",
-          "title": "GearWrench 9412be 12pce Combination Ratchet Spanner Set $59 + Delivery ($0 C&C/$99 Order) @ Sydney Tools",
-          "summary": "$10 cheaper than the Black Friday deal. Specifications: Type: Metric Combination Ratcheting Spanners Sizes Included: 8mm, 9mm, 10mm, 11mm, 12mm, 13mm, 14mm, 15mm, 16mm, 17mm, 18mm, … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 11:03:18 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990511",
-          "url": "https://www.ozbargain.com.au/node/990511",
-          "title": "Up to 50% off Selected LEGO Sets: Holiday Express Train (10361) $99.99, Pokémon Red (40868) $64.99 & More C&C /+ Del @ AG LEGO",
-          "summary": "AG LEGO Certified Stores have launched their Boxing Day sale with up to 50% off selected sets. A few highlights: LEGO Set Sale Price RRP Discount Holiday Express Train (10361) … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 10:47:33 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/free-custom-19-crimes-wine-bottle-labels.html",
+          "url": "https://www.freebieshark.com/2026/12/free-custom-19-crimes-wine-bottle-labels.html",
+          "title": "FREE Custom 19 Crimes Wine Bottle Labels",
+          "summary": "🍷 19 Crimes is offering free custom wine bottle labels, just fill out a quick form on their site to claim yours! The post FREE Custom 19 Crimes Wine Bottle Labels appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 22:00:54 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-sunchips-40-count-variety-pack-only-14-01.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-sunchips-40-count-variety-pack-only-14-01.html",
+          "title": "Amazon: SunChips 40-Count Variety Pack – Only $14.01",
+          "summary": "Score a 40-count variety pack of SunChips for as low as $12.54 shipped on Amazon with Subscribe & Save! 🎉 The post Amazon: SunChips 40-Count Variety Pack – Only $14.01 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 21:47:38 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/gfuel-x-push-pop-pop-the-halls-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/gfuel-x-push-pop-pop-the-halls-sweepstakes.html",
+          "title": "GFUEL x Push Pop “Pop the Halls” Sweepstakes",
+          "summary": "Imagine kicking off the new year with a full GFUEL x Push Pop haul delivered to your door, enter for your shot at winning it all! GOOD LUCK! 🎉💪 The post GFUEL x Push Pop “Pop the Halls” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 21:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/the-setlist-shop-cozy-bundle-winter-sweepstakes-20-winners.html",
           "url": "https://www.freebieshark.com/2026/12/the-setlist-shop-cozy-bundle-winter-sweepstakes-20-winners.html",
           "title": "The Setlist Shop “Cozy Bundle Winter” Sweepstakes (20 Winners)",
@@ -729,42 +765,6 @@
           "title": "Glen Moray Classic “Round on Us” Instant Win Game (100 Winners)",
           "summary": "I would love to see some FreebieSharkers win one of 100 instant $100 gift cards this season! GOOD LUCK! 🎉🎁 The post Glen Moray Classic “Round on Us” Instant Win Game (100 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 23 Dec 2026 23:00:48 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/crunchyroll-witch-on-the-holy-night-sweepstakes-2-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/crunchyroll-witch-on-the-holy-night-sweepstakes-2-winners.html",
-          "title": "Crunchyroll “Witch on the Holy Night” Sweepstakes (2 Winners)",
-          "summary": "A night at the Witch on the Holy Night LA premiere could be yours, enter for your shot at one of 2 trips! GOOD LUCK! 🎉 The post Crunchyroll “Witch on the Holy Night” Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 21:00:22 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-mccormick-finishing-sugars-only-2-11-2.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-mccormick-finishing-sugars-only-2-11-2.html",
-          "title": "Amazon: McCormick Finishing Sugars – Only $2.11",
-          "summary": "McCormick Finishing Sugars are as low as $1.76 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🍬 The post Amazon: McCormick Finishing Sugars – Only $2.11 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 19:55:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-january-4.html",
-          "url": "https://www.freebieshark.com/2026/12/great-american-cookies-free-cookie-january-4.html",
-          "title": "Great American Cookies: FREE Cookie (January 4)",
-          "summary": "Great American Cookies is handing out a FREE cookie on January 4 to kick off Cookie Week, just download their app and join the rewards program to claim yours! 🍪 The post Great American Cookies: FREE Cookie (January 4) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 23 Dec 2026 19:48:06 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
