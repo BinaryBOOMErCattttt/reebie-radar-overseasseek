@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-26T04:12:53.256Z",
+  "generatedAt": "2026-12-26T05:10:25.276Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990581",
+          "url": "https://www.ozbargain.com.au/node/990581",
+          "title": "adidas: 25% Cashback (Capped at $30 Per Order, No Code Use) @ TopCashback AU",
+          "summary": "Stack with Boxing Day sale. No code use! Cashback is ineligible on use of any coupon codes not advertised on our platform. Cashback is ineligible on use of gift cards, vouchers, or store … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 14:53:10 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990576",
           "url": "https://www.ozbargain.com.au/node/990576",
@@ -18,11 +30,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990539",
-          "url": "https://www.ozbargain.com.au/node/990539",
-          "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
-          "summary": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 12:23:08 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990574",
+          "url": "https://www.ozbargain.com.au/node/990574",
+          "title": "Ozito PXC 18V 2.5Ah Battery And Charger Pack PXBC-250C $24.98 + Delivery ($0 C&C / in-Store/ OnePass) @ Bunnings",
+          "summary": "Repeat of a popular deal post by hamza23 Compatible with Ozito Power X Change Range 1 x 2.5Ah Battery 1 x Compact Fast Charger This Ozito PXC kit includes an 18V 2.5Ah Li-Ion Battery and a … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 14:30:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,11 +42,23 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990533",
-          "url": "https://www.ozbargain.com.au/node/990533",
-          "title": "Logitech MX Master 4, Ergonomic Wireless Mouse $141.85 (RRP $199.95) Delivered @ Amazon AU",
-          "summary": "I believe this is a reasonable price for a deal that doesn't require a paid membership (like eBay Plus or Amazon Business), especially since it is sold directly via the official Logitech store … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 12:07:47 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990561",
+          "url": "https://www.ozbargain.com.au/node/990561",
+          "title": "[Switch] New Super Lucky’s Tale $4.50 @ Nintendo eShop",
+          "summary": "This video game is at an ATL price of $4.50 as per Deku Deals. There is a demo available to download to try out the game. ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 14:01:33 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990539",
+          "url": "https://www.ozbargain.com.au/node/990539",
+          "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
+          "summary": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 12:23:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -210,35 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990419",
-          "url": "https://www.ozbargain.com.au/node/990419",
-          "title": "Armaf Club De Nuit Intense Eau De Toilette 105ml $36.99 + Delivery ($0 Prime/$59 Spend) @ Amazon AU (Excl. TAS, NT)",
-          "summary": "For men — on back order For women Probably ATL. Top notes: lemon, blackcurrant and apple Heart notes: jasmine and birch Base notes: vanilla, ambergris, musk and patchouli Suitable for everyday … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 18:58:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990416",
           "url": "https://www.ozbargain.com.au/node/990416",
           "title": "[Android, Epic] Free - Calico @ Epic Games",
           "summary": "Calico is a casual community sim game where you are given an important task: rebuild the town’s cat café and fill it with cuddly creatures! Build your café by filling it with cute furniture, fun … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 18:36:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990408",
-          "url": "https://www.ozbargain.com.au/node/990408",
-          "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 25% Cashback via ShopBack @ SharkNinja",
-          "summary": "Cashback Expires today You won't get Cashback on: Ninja AutoBarista Pro Automatic Coffee Machine, Ninja SLUSHi Professional Frozen Drink Maker, Ninja SLUSHi Twist Frozen Dirnk Maker, Ninja … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 17:15:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
