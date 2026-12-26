@@ -1,16 +1,64 @@
 {
-  "generatedAt": "2026-12-26T01:10:25.705Z",
+  "generatedAt": "2026-12-26T03:10:26.619Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990512",
-          "url": "https://www.ozbargain.com.au/node/990512",
-          "title": "Mountain Designs Hydro Insulated Water Bottle 900ml Black: 2 for $30 (Club Price) + Delivery ($0 C&C/ in-Store) @ Anaconda",
-          "summary": "This deal is back, usually pretty popular. If choosing click and collect click the change to click and collect down the bottom of the checkout page or else it will only allow you to add 1. ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 10:50:51 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990543",
+          "url": "https://www.ozbargain.com.au/node/990543",
+          "title": "Amazon Fire TV Stick 4K Max $59 (RRP $149) Delivered @ Amazon AU",
+          "summary": "Features: ELEVATE YOUR ENTERTAINMENT EXPERIENCE - With a powerful 2.0 GHz quad-core processor for lightning-fast app starts and fluid navigation and 16GB of storage for even more apps, … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 12:43:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990539",
+          "url": "https://www.ozbargain.com.au/node/990539",
+          "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
+          "summary": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 12:23:08 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990533",
+          "url": "https://www.ozbargain.com.au/node/990533",
+          "title": "Logitech MX Master 4, Ergonomic Wireless Mouse $141.85 (RRP $199.95) Delivered @ Amazon AU",
+          "summary": "I believe this is a reasonable price for a deal that doesn't require a paid membership (like eBay Plus or Amazon Business), especially since it is sold directly via the official Logitech store … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 12:07:47 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990526",
+          "url": "https://www.ozbargain.com.au/node/990526",
+          "title": "[eBay Plus, PS5] Assassin's Creed: Black Flag Resynced $42.70 Delivered @ EB Games eBay",
+          "summary": "Down to $47 for Boxing Day sale on EB Games. Free delivery with eBay Plus and further 10% off with code (thanks BG). Beats the Target $49 deal. Metacritic 83/100 Released on Jul 9 2026 … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 11:41:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990524",
+          "url": "https://www.ozbargain.com.au/node/990524",
+          "title": "Ray-Ban Meta Skyler Gen 1 AI Glasses (Transitions Lenses) $197 + Delivery @ JB Hi-Fi",
+          "summary": "JB Hi-Fi has the Ray-Ban Meta Skyler Gen 1 with Transitions lenses for $197 (ticket $404). Delivery from $8.99. Shiny Chalky Grey / Sapphire Transitions (in stock) Shiny Black / Cerulean Blue … ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 11:31:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,21 +78,9 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990507",
-          "url": "https://www.ozbargain.com.au/node/990507",
-          "title": "[PS5] Marvel's Wolverine $59 ($49 after Newsletter Voucher) + $8 Delivery ($0 with OnePass/ C&C/ in-Store/ $60 Order) @ Target",
-          "summary": "Lowest price so far from what I've seen. $10 cheaper than Amazon ($20 with newsletter discount). Can probably price match at JB-Hi-Fi if Target is out of stock. Some other decent PS5 game deals … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 10:27:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990493",
           "url": "https://www.ozbargain.com.au/node/990493",
-          "title": "LG OLED C6 65\" $2441.70 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys",
+          "title": "LG 65\" OLED evo AI C6 4K Smart TV 2026 $2441.70 (via Pay Less Bubble) + Delivery ($0 C&C) @ The Good Guys",
           "summary": "First time posting. Goodguys advertising the 65\" model for $2,733 but will drop to $2,723 if you hit the price beat button. In the checkout you can then use code BOXING26 and price will drop to … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 09:30:20 +1100",
           "kindHint": "deal",
@@ -203,42 +239,6 @@
           "title": "Shark FlexBreeze Fan with Misting Attachment FA225 $179.99 Delivered + 25% Cashback via ShopBack @ SharkNinja",
           "summary": "Cashback Expires today You won't get Cashback on: Ninja AutoBarista Pro Automatic Coffee Machine, Ninja SLUSHi Professional Frozen Drink Maker, Ninja SLUSHi Twist Frozen Dirnk Maker, Ninja … ]]>",
           "publishedAt": "Fri, 25 Dec 2026 17:15:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990400",
-          "url": "https://www.ozbargain.com.au/node/990400",
-          "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
-          "summary": "TrayCade brings a growing collection of retro-inspired arcade games to your Windows system tray. Click the TrayCade icon, pick a game, and jump into a quick challenge—or settle in to beat your best … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 15:07:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990398",
-          "url": "https://www.ozbargain.com.au/node/990398",
-          "title": "Lexar Professional Silver GO 512GB microSDXC UHS-I V30 U3 A2 Memory Card $149 + Delivery ($0 C&C/ $150 Order) @ Centre Com",
-          "summary": "One of the better performing micro SD cards for use in drones and cameras. Also good deals for smaller capacities: 512 GB ($149): https://www.centrecom.com.au/lexar-professional-silver-go-51… 256 … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 14:59:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990394",
-          "url": "https://www.ozbargain.com.au/node/990394",
-          "title": "Telefunken 85\" 4K QLED Smart TV (T85UQ7700) $888 Delivered @ Appliances Online",
-          "summary": "85-inch QLED TV for $888 delivered in eligible postcodes, $411 below the listed $1,299 RRP. Availability checked: Brisbane City (4000) shows in stock. Parramatta (2150), Melbourne CBD (3000), … ]]>",
-          "publishedAt": "Fri, 25 Dec 2026 14:16:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -777,6 +777,21 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+          "title": "Together After Dark (Epic Games) Giveaway",
+          "summary": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+          "publishedAt": "2026-12-25 21:16:39",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$2.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
+        {
           "externalId": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
           "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
           "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
@@ -953,21 +968,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "$1.99",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-          "title": "Poubelle City (Itch.io) Giveaway",
-          "summary": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
-          "publishedAt": "2026-12-23 11:22:34",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$3.99",
             "platforms": "PC, Itch.io, DRM-Free"
           }
         },
