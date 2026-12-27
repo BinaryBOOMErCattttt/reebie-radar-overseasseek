@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-27T15:10:35.796Z",
+  "generatedAt": "2026-12-27T17:10:23.232Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990810",
+          "url": "https://www.ozbargain.com.au/node/990810",
+          "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-a5a82a0ca37146… ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 02:23:17 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990801",
           "url": "https://www.ozbargain.com.au/node/990801",
@@ -179,18 +191,6 @@
           "title": "[PC, Steam] Wingspan $2.99 @ Steam",
           "summary": "About This Game Wingspan - Relaxing Strategy Card Game About Birds for 1 to 5 players. The officially licensed digital adaptation of Wingspan, the winner of the prestigious 2019 Kennerspiel des … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 13:58:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990727",
-          "url": "https://www.ozbargain.com.au/node/990727",
-          "title": "Earn 20x Flybuys Points on Apple Gift Cards (In-Store Only) @ Coles",
-          "summary": "Full credit to GCDB Next week’s Coles gift card deal sees the Apple Gift Card return from its annual hiatus at Coles! Basically, 10% of the gift card's value is returned to you in the form … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 11:45:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/ryze-vip-sweepstakes-18-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/ryze-vip-sweepstakes-18-winners.html",
+          "title": "RYZE “VIP” Sweepstakes (18 Winners)",
+          "summary": "I would love to see some FreebieSharkers win a Mushroom Hut getaway or one of 17 other great RYZE prizes! GOOD LUCK! 🎉✨ The post RYZE “VIP” Sweepstakes (18 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 15:00:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-cascade-free-and-clear-pods-47-count-only-8-52.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-cascade-free-and-clear-pods-47-count-only-8-52.html",
+          "title": "Amazon: Cascade Free and Clear Pods 47-Count – Only $8.52",
+          "summary": "Cascade Free and Clear Dishwasher Pods 47-Count are down to just $8.52 shipped on Amazon when you clip the digital coupon and Subscribe & Save! 🍋 The post Amazon: Cascade Free and Clear Pods 47-Count – Only $8.52 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 14:49:41 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/bauer-vapor-fly-w-g-gear-pack-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/bauer-vapor-fly-w-g-gear-pack-sweepstakes.html",
           "title": "Bauer “Vapor Fly W/G Gear Pack” Sweepstakes",
@@ -746,30 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/peelz-citrus-getaway-instagram-giveaway.html",
-          "url": "https://www.freebieshark.com/2026/12/peelz-citrus-getaway-instagram-giveaway.html",
-          "title": "Peelz Citrus “Getaway” Instagram Giveaway",
-          "summary": "Up for grabs: a $500 travel gift card, Beis carry-on, and more, head to Instagram to enter. GOOD LUCK! 🎉✈️ The post Peelz Citrus “Getaway” Instagram Giveaway appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 16:00:35 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/food-network-recipe-name-this-dish-contest-4-winners-4.html",
-          "url": "https://www.freebieshark.com/2026/12/food-network-recipe-name-this-dish-contest-4-winners-4.html",
-          "title": "Food Network Recipe Name This Dish Contest (4 Winners)",
-          "summary": "Cook up a clever title in the Food Network Recipe Name This Dish Contest — 4 prizes are available, including […] The post Food Network Recipe Name This Dish Contest (4 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 15:00:06 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -777,17 +777,17 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
-          "title": "UNBEATABLE (Epic Games) Giveaway",
-          "summary": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
-          "publishedAt": "2026-12-26 11:06:33",
+          "externalId": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+          "title": "Monument Valley 3 (Epic Games) Giveaway",
+          "summary": "Monument Valley 3 is the next chapter of the beautiful puzzle series, and it's free on the Epic Games Store for 24 hours. Guide Noor through impossible architecture and optical-illusion puzzles. Claim it before December 28 and it's yours to keep.",
+          "publishedAt": "2026-12-27 11:03:35",
           "kindHint": "freebie",
           "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
           "raw": {
             "source": "gamerpower",
-            "worth": "$27.99",
+            "worth": "$14.99",
             "platforms": "PC, Epic Games Store"
           }
         },
