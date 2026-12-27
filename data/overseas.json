@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-27T03:10:28.455Z",
+  "generatedAt": "2026-12-27T03:53:09.063Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990738",
+          "url": "https://www.ozbargain.com.au/node/990738",
+          "title": "Save $20 on $100 Spend @ ALDI via DoorDash",
+          "summary": "$20 off orders $100+. Use code: ALDISORTED20. Today only. Combine with a gift card to save more - https://www.ozbargain.com.au/node/973890 or https://www.ozbargain.com.au/node/989579. ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 14:03:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990730",
           "url": "https://www.ozbargain.com.au/node/990730",
@@ -95,6 +107,18 @@
           "title": "Samsung 495L French Door Refrigerator $879.30, Westinghouse 624L Side by Side $863.10 (via Payless & Code) @ The Good Guys",
           "summary": "2 decent Frdge deals using payless and code Samsung 495l French Door Refrigerator $879.30, Westinghouse 624l Side by Side $863.10 Original Coupon Deal ]]>",
           "publishedAt": "Sun, 27 Dec 2026 07:23:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990703",
+          "url": "https://www.ozbargain.com.au/node/990703",
+          "title": "[RAC] Bambu Lab P2S Combo $898.20, A1 $349.20, X2D Combo $1,168.20, H2D $2,113.20, AMS 2 Pro $358.20 + Delivery @ Retravision",
+          "summary": "Repeat of previous 10% over $500 spend offer. Don't forget to look for your membership card for the extra 5% Can't wait until we have some stores listing P3C & H3C! 3D Printers – … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 07:10:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Logitech G PRO X Superlight 2c Lightspeed Gaming Mouse (White) $89.10 Delivered @ Logitechshop eBay",
           "summary": "Logitech G PRO X SUPERLIGHT 2c LIGHTSPEED Gaming Mouse (Magenta) - $109 Delivered (With CODE - UKLDD5T25X46LVGX) Thanks, hamza23 for the code. The Logitech G Pro X is a sleek, ultra-light wireless … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 17:51:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990603",
-          "url": "https://www.ozbargain.com.au/node/990603",
-          "title": "[Box Damaged] Zyron Powerpod 67W GaN 3 Charger + Plugs + 100W Cable + Case for $24.49 + $5.99 Delivery ($0 Over $39.99) @ Zyron",
-          "summary": "About this item: Condition: Box Damaged (New unused item) Features: 【3 IN 1 65W GaN USB C Charger】ZYRON 65W GaN USB C Charger allows you to charge up to three devices simultaneously, featuring … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 16:27:54 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990599",
-          "url": "https://www.ozbargain.com.au/node/990599",
-          "title": "Starlink Mini Portable Satellite Internet Kit $147.99 Delivered / C&C @ Bunnings ($140.59 via Officeworks Price Beat)",
-          "summary": "If you missed the SCA deal, now available at Bunnings. Officeworks 5% price beat = $140.59. *Starlink internet plan is not included. Thanks to Bargain Radar where I spotted it. ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 16:12:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
