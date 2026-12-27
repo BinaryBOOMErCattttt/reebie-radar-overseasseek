@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-26T23:19:10.934Z",
+  "generatedAt": "2026-12-27T01:10:35.613Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990724",
+          "url": "https://www.ozbargain.com.au/node/990724",
+          "title": "Philips 3000 Series Dual Basket 9L Airfryer $118.80 Delivered @ Amazon AU",
+          "summary": "$6.20 price drop since yesterday's deal, making it cheaper than TGG and free delivery on top. Slightly more than the great Black Friday deal for $118. Dual basket air fryer with 9 Litre … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 11:18:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990714",
+          "url": "https://www.ozbargain.com.au/node/990714",
+          "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
+          "summary": "Hi gang, I'm giving away a bunch of promo codes for Dungeon Landlord, a game I've just released on Android and iOS (normally $5.99). If you like Balatro or similar deck building games, you … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 10:15:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990709",
+          "url": "https://www.ozbargain.com.au/node/990709",
+          "title": "[NSW] Free Bottle of Water When Charging at Tesla Supercharger Location at Hamilton Valley (Albury) @ Tesla",
+          "summary": "Drove from Melbourne to Sydney in an EV yesterday (Boxing Day), it was very busy at the Albury supercharger location so we went along to an alternative site at Hamilton Valley about 5-10 minutes away … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 09:00:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990707",
           "url": "https://www.ozbargain.com.au/node/990707",
@@ -35,6 +71,18 @@
           "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
           "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-3d959ae706fd45… ]]>",
           "publishedAt": "Sun, 27 Dec 2026 02:22:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990692",
+          "url": "https://www.ozbargain.com.au/node/990692",
+          "title": "Get $10 off $50 Spend and $25 off $100 Spend on Liquor + Delivery or C&C @ Coles",
+          "summary": "Guessing this is A New Years deal and good timing for all those party people. Get $10 off $50 Spend Get $25 off $100 Spend on Liquor @ Coles Spend and save on your liquor shop is valid only when … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 00:38:57 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -138,35 +186,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990639",
-          "url": "https://www.ozbargain.com.au/node/990639",
-          "title": "Hoka Bondi 7 $116.99 + $15 Shipping @ Hoka Australia",
-          "summary": "Found HOKA Bondi 7 on clearance at HOKA Australia. Price breakdown: - Original price: $269.99 - Clearance price: $129.99 - Extra 10% off at checkout: $116.99 - Shipping: $15 for orders under $200 - … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 18:38:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990623",
           "url": "https://www.ozbargain.com.au/node/990623",
           "title": "Logitech G PRO X Superlight 2c Lightspeed Gaming Mouse (White) $89.10 Delivered @ Logitechshop eBay",
           "summary": "Logitech G PRO X SUPERLIGHT 2c LIGHTSPEED Gaming Mouse (Magenta) - $109 Delivered (With CODE - UKLDD5T25X46LVGX) Thanks, hamza23 for the code. The Logitech G Pro X is a sleek, ultra-light wireless … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 17:51:33 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990622",
-          "url": "https://www.ozbargain.com.au/node/990622",
-          "title": "Crocs Unisex Adult Classic Clog, Black $38 (RRP $79.99) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "Features: Incredibly light and fun to wear Water-friendly and buoyant; weighs only ounces Designed to enhance breathability Pivoting heel straps for a more secure fit Iconic Crocs … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 17:42:43 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Ozito PXC 18V 2.5Ah Battery And Charger Pack PXBC-250C $24.98 + Delivery ($0 C&C / in-Store/ OnePass) @ Bunnings",
           "summary": "Repeat of a popular deal post by hamza23 Compatible with Ozito Power X Change Range 1 x 2.5Ah Battery 1 x Compact Fast Charger This Ozito PXC kit includes an 18V 2.5Ah Li-Ion Battery and a … ]]>",
           "publishedAt": "Sat, 26 Dec 2026 14:30:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990543",
-          "url": "https://www.ozbargain.com.au/node/990543",
-          "title": "Amazon Fire TV Stick 4K Max (2024) $59 (RRP $149) Delivered @ Amazon AU",
-          "summary": "This is the Amazon Fire TV Stick 4K Max (2nd generation), released in 2023 (originally launched in September 2023 and widely sold in Australia as a 2024/current retail listing) Features: … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 12:43:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990539",
-          "url": "https://www.ozbargain.com.au/node/990539",
-          "title": "10% off First Orders: Resmed CPAP Airsense Autoset 10 $943.20, Airsense 11 Autoset $1299.60 Shipped @ CPAP Direct",
-          "summary": "Discount is applicable for first-time orders or new customers. Seems like a good deal if you’re on the hunt for a CPAP machine. Resmed CPAP Airsense Autoset 10 ($943.20) and Airsense 11 Autoset … ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 12:23:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/robinhood-million-dollar-drop-sweepstakes-10011-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/robinhood-million-dollar-drop-sweepstakes-10011-winners.html",
+          "title": "Robinhood “Million Dollar Drop” Sweepstakes (10,011 Winners)",
+          "summary": "A life-changing $1,000,000 grand prize could be yours, with 10,011 winners total in this massive cash giveaway. GOOD LUCK! 🎉💰 The post Robinhood “Million Dollar Drop” Sweepstakes (10,011 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 00:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/forbes-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/forbes-holiday-sweepstakes.html",
+          "title": "Forbes “Holiday” Sweepstakes",
+          "summary": "A two-night stay at The Pierre in New York City could be yours this winter! GOOD LUCK! 🎉🏨 The post Forbes “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 26 Dec 2026 23:57:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/msc-cruises-holiday-and-make-it-grand-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/msc-cruises-holiday-and-make-it-grand-instagram-giveaway.html",
           "title": "MSC Cruises “Holiday, and Make It Grand” Instagram Giveaway",
@@ -741,30 +765,6 @@
           "title": "Crazy Mountain “Film Festival Flyaway” Sweepstakes",
           "summary": "I would love to see some FreebieSharkers win a trip for two to the Sundance Film Festival this January! GOOD LUCK! 🎉🎬 The post Crazy Mountain “Film Festival Flyaway” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 24 Dec 2026 13:00:48 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/wake-forest-ultimate-deacs-travel-package-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/wake-forest-ultimate-deacs-travel-package-sweepstakes.html",
-          "title": "Wake Forest “Ultimate Deacs Travel Package” Sweepstakes",
-          "summary": "Win a Winston-Salem getaway plus 4 tickets to the 2027 Rose Bowl! GOOD LUCK! 🎉🏟 The post Wake Forest “Ultimate Deacs Travel Package” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 12:12:19 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-2027-delallo-recipe-calendar.html",
-          "url": "https://www.freebieshark.com/2026/12/free-2027-delallo-recipe-calendar.html",
-          "title": "FREE 2027 DeLallo Recipe Calendar",
-          "summary": "🗓️ AVAILABLE AGAIN! - Score a FREE 2027 DeLallo Recipe Calendar! The post FREE 2027 DeLallo Recipe Calendar appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 24 Dec 2026 11:30:34 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
