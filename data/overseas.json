@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-27T09:10:27.168Z",
+  "generatedAt": "2026-12-27T10:54:49.749Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990781",
+          "url": "https://www.ozbargain.com.au/node/990781",
+          "title": "Castrol Edge 5W-30 A3/B4 Full Synthetic Engine Oil 5L $39.99 (Member Price) + Delivery ($0 C&C/in-Store) @ Autobarn",
+          "summary": "Advanced full synthetic protection for petrol, diesel, and hybrid engines. Meets ACEA A3/B4 and API SL/CF industry standards. OEM approvals: BMW Longlife01, MBApproval 229.3/229.5, VW 502 … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 19:59:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990779",
+          "url": "https://www.ozbargain.com.au/node/990779",
+          "title": "Australian Grown Cherries $7.50 per kg Various Varieties @ Woolworths",
+          "summary": "I believe this could be an All Time Low for Cherries when they are at their All Time High for sweetness. It's still peak season for cherries now and they are at their best i usually prefer … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 19:49:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990778",
           "url": "https://www.ozbargain.com.au/node/990778",
-          "title": "EKO 75'' 4K UHD Android TV K750UATW $389 @ BIG W",
+          "title": "EKO 75'' 4K UHD Android TV K750UATW $389 (In-Store) @ BIG W",
           "summary": "Is this the cheapest 75” TV? I'm know this is not great brand, but 75” for under $400! From Big W ]]>",
           "publishedAt": "Sun, 27 Dec 2026 19:24:54 +1100",
           "kindHint": "deal",
@@ -42,6 +66,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990773",
+          "url": "https://www.ozbargain.com.au/node/990773",
+          "title": "Gorilla 3 Step Household Compact Ladder $88.50, 4 Step $105.50 Delivered @ Amazon AU",
+          "summary": "4 step $100 on amazon business if you have an account also available at bunnings special order, repco, repco ebay $89/$107 can try a price beat @ ow ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 18:45:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/785242",
           "url": "https://www.ozbargain.com.au/node/785242",
           "title": "National Bowel Cancer Screening Program: Free Bowel Test Kits for Ages 45 ~ 74",
@@ -56,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990765",
           "url": "https://www.ozbargain.com.au/node/990765",
-          "title": "Westinghouse 10kg Front Load Washer $531 (via Price-Check Button + BOXING26) + Delivery @ The Good Guys",
+          "title": "Westinghouse 10kg Front Load Washer $531 (via Price-Check Button & Code) + Delivery @ The Good Guys",
           "summary": "First time poster here so please be easy on me :0 All time low for this washing machine? Use BOXING26 10% off of 590$ (From 646 then using price Check comes to 590$) comes down to … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 17:23:35 +1100",
           "kindHint": "deal",
@@ -68,7 +104,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990761",
           "url": "https://www.ozbargain.com.au/node/990761",
-          "title": "TCL 98\" C7L SQD-Mini LED 4K UHD Google TV (2026) $3,570.30 - Free Install and Delivery ($0 within 30km of Store) @ Good Guys",
+          "title": "TCL 98\" C7L SQD-Mini LED 4K UHD Google TV (2026) $3,570.30 + Free Install and Delivery ($0 within 30km) @ The Good Guys",
           "summary": "Original Coupon Deal Press the \"Price Check\" button first (reduces price to $3967), then apply the Boxing26 code. Free Installation, or pay $100 to have it wall mounted (you'll need … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 16:34:28 +1100",
           "kindHint": "deal",
@@ -131,18 +167,6 @@
           "title": "[PC, Steam] Wingspan $2.99 @ Steam",
           "summary": "About This Game Wingspan - Relaxing Strategy Card Game About Birds for 1 to 5 players. The officially licensed digital adaptation of Wingspan, the winner of the prestigious 2019 Kennerspiel des … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 13:58:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990727",
-          "url": "https://www.ozbargain.com.au/node/990727",
-          "title": "Earn 20x Flybuys Points on Apple Gift Cards (In-Store Only) @ Coles",
-          "summary": "Full credit to GCDB Next week’s Coles gift card deal sees the Apple Gift Card return from its annual hiatus at Coles! Basically, 10% of the gift card's value is returned to you in the form … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 11:45:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Get $10 off $50 Spend and $25 off $100 Spend on Liquor + Delivery or C&C @ Coles",
           "summary": "Guessing this is A New Years deal and good timing for all those party people. Get $10 off $50 Spend Get $25 off $100 Spend on Liquor @ Coles Spend and save on your liquor shop is valid only when … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 00:38:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990689",
-          "url": "https://www.ozbargain.com.au/node/990689",
-          "title": "BWS: 25% Cashback ($30 Cap Per Member, Exclusions Apply) @ TopCashback AU",
-          "summary": "Cashback is ineligible on Champagne, Penfolds and non-alcoholic products. Sparkling wine & non-alcoholic beer are eligible for cashback. Cashback is ineligible on orders paid partially or in … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 00:02:05 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990679",
-          "url": "https://www.ozbargain.com.au/node/990679",
-          "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
-          "summary": "Its free, again. Mixed reviews, approximately 52% positive. https://store.steampowered.com/app/2708790/Together_After_Da… The body of your deal is too short. You need at least 10 words. ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 22:30:01 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
