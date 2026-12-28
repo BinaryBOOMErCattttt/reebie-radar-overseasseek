@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-28T01:10:23.549Z",
+  "generatedAt": "2026-12-28T01:54:11.828Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990841",
+          "url": "https://www.ozbargain.com.au/node/990841",
+          "title": "LEGO Spring Wreath 40957 $23.99 + Delivery @ LEGO Certified Store",
+          "summary": "RRP $79.99. Its ATL for this set. Could be a great Easter present, though it's a bit early. This LEGO® Easter gift gives families a great opportunity to spend creative time together building … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 11:56:09 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990836",
           "url": "https://www.ozbargain.com.au/node/990836",
@@ -21,7 +33,7 @@
           "externalId": "https://www.ozbargain.com.au/node/990833",
           "url": "https://www.ozbargain.com.au/node/990833",
           "title": "Garmin Index S2 Smart Scale $89 Delivered ($0 C&C/ In-Store at Limited Stores) @ Kmart",
-          "summary": "Garmin Index S2 Smart Scale $89 click & collect or delivered free with One Pass Previously $119 Around 50 at my local - Photo Wi-Fi connectivity with automatic syncing to Garmin … ]]>",
+          "summary": "Garmin Index S2 Smart Scale $89 click & collect or delivered free with One Pass Previously $119 Around 50 at my local in Sydney - Photo Wi-Fi connectivity with automatic syncing to Garmin … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 10:56:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -227,18 +239,6 @@
           "title": "Constantine (2005) - Free to Stream with Ads @ YouTube Movies & TV Channel",
           "summary": "Based on the DC / Vertigo comic book Hellblazer, Constantine tells the story of irreverent supernatural detective John Constantine (Keanu Reeves), who has literally been to hell and back. When … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 14:58:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990741",
-          "url": "https://www.ozbargain.com.au/node/990741",
-          "title": "Breville The Dual Boiler Espresso Machine BES920BSS $898.20 ($853.29 RAC WA Members) + Delivery ($0 C&C) @ Retravision",
-          "summary": "Retravision have the BES920 in stainless steel and sea salt for $998, and have a site wide 10% off for purchases over $500, taking it to $898.20. If you have RAC WA membership you get another 5% off … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 14:25:11 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
