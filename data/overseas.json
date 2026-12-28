@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:32:39.939Z",
+  "generatedAt": "2026-12-28T21:10:25.621Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -20,7 +20,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990938",
           "url": "https://www.ozbargain.com.au/node/990938",
-          "title": "Petstock Cashback is upsized till 29 Dec, 11:59pm! Get up to 25% Cashback (Was 4%) with ShopBack.",
+          "title": "Petstock 25% Cashback ($30 Cap Per Item) @ ShopBack",
           "summary": "Ends tonight. They currently have up to 20% off one day only online only sale. ]]>",
           "publishedAt": "Tue, 29 Dec 2026 05:52:26 +1100",
           "kindHint": "deal",
@@ -47,6 +47,18 @@
           "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
           "summary": "See original post by bargainsgrabber It appears that this DID become a thing after all. (South Australia) From 1 July 2022, Seniors Card members can travel free on bus, train and trams at all … ]]>",
           "publishedAt": "Tue, 05 Jul 2022 00:48:30 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990923",
+          "url": "https://www.ozbargain.com.au/node/990923",
+          "title": "[Prime] Philips Baristina Espresso Machine, 16 Bar $303.60 (RRP $599) Delivered @ Amazon AU",
+          "summary": "I have been eyeing out these machines for a while and this is the lowest I've seen them advertised anywhere all year. Reviews are mostly good (with a minority of reviews mentioning that these … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 23:02:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Garmin Index S2 Smart Scale $89 Delivered ($0 C&C/ In-Store at Limited Stores) @ Kmart",
           "summary": "Garmin Index S2 Smart Scale $89 click & collect or delivered free with One Pass Previously $119 Around 50 at my local in Sydney - Photo Wi-Fi connectivity with automatic syncing to Garmin … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 10:56:39 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990826",
-          "url": "https://www.ozbargain.com.au/node/990826",
-          "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
-          "summary": "2nd time posting, let me know if i missed anything. boxing day sale - game with kids sorry unsure what else i should write here >_< btw their other items are mostly $0.99 (boxing day … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 10:02:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,18 +495,6 @@
     {
       "sourceId": "rss-overseas",
       "items": [
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
-          "title": "Ed Hardy “$500 Shopping Spree” Sweepstakes",
-          "summary": "Win a $500 Ed Hardy shopping spree and refresh your wardrobe in style! GOOD LUCK! 🎉🛒 The post Ed Hardy “$500 Shopping Spree” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 20:00:25 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
@@ -765,6 +753,18 @@
           "title": "Bauer “Vapor Fly W/G Gear Pack” Sweepstakes",
           "summary": "Your shot at a full Bauer Vapor Fly women's hockey gear pack starts now, enter today! GOOD LUCK! 🎉💚 The post Bauer “Vapor Fly W/G Gear Pack” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sun, 27 Dec 2026 14:00:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/10-barrel-decked-sweepstakes-select-states.html",
+          "url": "https://www.freebieshark.com/2026/12/10-barrel-decked-sweepstakes-select-states.html",
+          "title": "10 Barrel “Decked” Sweepstakes (Select States)",
+          "summary": "Enter once for your shot at a Lone Peak Pop Camper and outdoor adventure gear across 4 winners total. GOOD LUCK! 🎉🏕 The post 10 Barrel “Decked” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 13:00:48 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
