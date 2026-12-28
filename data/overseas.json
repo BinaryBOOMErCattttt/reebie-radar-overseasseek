@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-28T09:12:45.146Z",
+  "generatedAt": "2026-12-28T11:10:23.117Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990909",
+          "url": "https://www.ozbargain.com.au/node/990909",
+          "title": "1/2 Price McCain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 @ Coles",
+          "summary": "Been a While since we've seen these 2 Half price at Coles Mccain Pub Style Fries or Wedges 750g $3.15, Four'n Twenty Party Pies 24 Pack 1.12kg $8.75 Couple Meat Deals Vic- 2pk Porterhouse … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 19:30:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990907",
           "url": "https://www.ozbargain.com.au/node/990907",
@@ -44,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/990887",
           "url": "https://www.ozbargain.com.au/node/990887",
-          "title": "A Box of 10kg White Seedless Grapes for $9, A Box of 6 Heads of Lettuce for $6.75 @ Woolworths Circa Retail Shop",
+          "title": "[NSW] 10kg White Seedless Grapes $9, 6 Heads of Lettuce $6.75 @ Woolworths (Circa)",
           "summary": "As per title. A box of 10 kgs. White seedless grapes for $9. A box of 6 heads of lettuce for $6.75. @woolworths Circa ]]>",
           "publishedAt": "Mon, 28 Dec 2026 17:57:20 +1100",
           "kindHint": "deal",
@@ -162,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990827",
+          "url": "https://www.ozbargain.com.au/node/990827",
+          "title": "Haier 509L French Door Refrigerator $794.70 (via Pay Less Button) + Delivery @ The Good Guys",
+          "summary": "A further $76.80 price drop since Saturday's $871.20 deal. Mostly delivery only stock now. Expires tonight at the latest. Now offering $883 on price drop, likely due to AO going down to $902 but … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 10:03:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990826",
           "url": "https://www.ozbargain.com.au/node/990826",
           "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
@@ -215,30 +239,6 @@
           "title": "8% off Ultimate Her, Students, Baby & Mum, Shopping, Active & Wellness, Eats and Beauty & Spa eGift Cards @ Amazon AU",
           "summary": "UPDATE: Ultimate Baby & Mum eGift Cards currently cannot be added to the cart, due to an issue on the Amazon website. Amazon customers who purchase Ultimate Her, Students, Baby & Mum, … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 00:07:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990798",
-          "url": "https://www.ozbargain.com.au/node/990798",
-          "title": "[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
-          "summary": "Fire up a wild ride across the cosmos with a fresh take on Marvel’s Guardians of the Galaxy. In this third-person action-adventure game, you are Star-Lord, and thanks to your bold yet questionable … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 23:28:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990796",
-          "url": "https://www.ozbargain.com.au/node/990796",
-          "title": "Barista Pro 878 $679.50, Breville Barista Express 876 $601.20, Westinghouse 2.7kW R/C Split $601 + Delivery/C&C @ The Good Guys",
-          "summary": "Some More deals using code and Payless, , get Aircon now if you want it end ends tonight. I've put a link below so you can compare the coffee machines. Westinghouse C2.7kW H3.25kW Reverse Cycle … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 22:58:38 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
