@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-28T15:10:27.542Z",
+  "generatedAt": "2026-12-28T17:10:29.594Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/990933",
+          "url": "https://www.ozbargain.com.au/node/990933",
+          "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-df37f065c3f14e… ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 02:02:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/710564",
           "url": "https://www.ozbargain.com.au/node/710564",
           "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
           "summary": "See original post by bargainsgrabber It appears that this DID become a thing after all. (South Australia) From 1 July 2022, Seniors Card members can travel free on bus, train and trams at all … ]]>",
           "publishedAt": "Tue, 05 Jul 2022 00:48:30 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990923",
+          "url": "https://www.ozbargain.com.au/node/990923",
+          "title": "[Prime] Philips Baristina Espresso Machine, 16 Bar $303.60 (RRP $599) Delivered @ Amazon AU",
+          "summary": "I have been eyeing out these machines for a while and this is the lowest I've seen them advertised anywhere all year. Reviews are mostly good (with a minority of reviews mentioning that these … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 23:02:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,35 +54,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990916",
-          "url": "https://www.ozbargain.com.au/node/990916",
-          "title": "Ninja Detect Duo Power Blender Pro TB301 $149.99, Shark Steam Pickup 3-in-1 Mop SD200 $299.99 Delivered @ SharkNinja",
-          "summary": "SharkNinja has the Ninja Detect Duo Power Blender Pro + Single Serve (TB301, black) for $149.99 delivered, down from $229.99. JB Hi-Fi has it listed at $144 before delivery, but the cashback here … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 21:40:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990915",
           "url": "https://www.ozbargain.com.au/node/990915",
           "title": "40% off Sitewide + Delivery ($0 wih $70 Order/ C&C) @ Spendless Shoes",
           "summary": "40% off Sitewide, applied in cart. Free delivery over $70, or free collect in store if you have one near you. Reasonable returns policy. Picked up some Clarks school shoes for the kids next year . ]]>",
           "publishedAt": "Mon, 28 Dec 2026 21:00:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990912",
-          "url": "https://www.ozbargain.com.au/node/990912",
-          "title": "GreenLeaf 20 Mtr Retractable Hose Reel $45 @ Coles Best Buys",
-          "summary": "20m hose length outlet and 1.5m inlet. 1/2” hose diameter, burst pressure 8/24 bar. Includes wall bracket and hardware, connectors, adaptors and nozzle. ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 20:20:19 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/music-city-nashville-black-history-month-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/music-city-nashville-black-history-month-sweepstakes.html",
+          "title": "Music City Nashville “Black History Month” Sweepstakes",
+          "summary": "A 2-night Nashville cultural getaway could be yours this Black History Month. GOOD LUCK! 🎉🎵 The post Music City Nashville “Black History Month” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 17:00:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/dos-equis-beer-for-a-year-sweepstakes-12-31-26.html",
+          "url": "https://www.freebieshark.com/2026/12/dos-equis-beer-for-a-year-sweepstakes-12-31-26.html",
+          "title": "Dos Equis Beer for a Year Sweepstakes",
+          "summary": "Are you over the age of 21? You can enter this Dos Equis Beer for a Year Sweepstakes for your […] The post Dos Equis Beer for a Year Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 16:00:09 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
           "title": "Universal Pictures “Focker In-Law” Sweepstakes",
@@ -746,36 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-kleenex-tissues-flat-box-8-pack-only-10-49.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-kleenex-tissues-flat-box-8-pack-only-10-49.html",
-          "title": "Amazon: Kleenex Tissues Flat Box 8-Pack – Only $10.49",
-          "summary": "Kleenex Trusted Care Tissues 8-Pack is as low as $9.62 shipped on Amazon right now after stacking the digital coupon and Subscribe & Save! 🤧 The post Amazon: Kleenex Tissues Flat Box 8-Pack – Only $10.49 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 22:47:12 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-custom-19-crimes-wine-bottle-labels.html",
-          "url": "https://www.freebieshark.com/2026/12/free-custom-19-crimes-wine-bottle-labels.html",
-          "title": "FREE Custom 19 Crimes Wine Bottle Labels",
-          "summary": "🍷 19 Crimes is offering free custom wine bottle labels, just fill out a quick form on their site to claim yours! The post FREE Custom 19 Crimes Wine Bottle Labels appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 22:00:54 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+          "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+          "title": "Alien: Isolation (Epic Games) Giveaway",
+          "summary": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
+          "publishedAt": "2026-12-28 11:03:09",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$39.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
           "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
@@ -788,21 +803,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "$1.79",
-            "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
-          "title": "Monument Valley 3 (Epic Games) Giveaway",
-          "summary": "Monument Valley 3 is the next chapter of the beautiful puzzle series, and it's free on the Epic Games Store for 24 hours. Guide Noor through impossible architecture and optical-illusion puzzles. Claim it before December 28 and it's yours to keep.",
-          "publishedAt": "2026-12-27 11:03:35",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$14.99",
             "platforms": "PC, Epic Games Store"
           }
         },
@@ -849,21 +849,6 @@
             "source": "gamerpower",
             "worth": "$9.99",
             "platforms": "PC, Epic Games Store"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-          "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-          "title": "Memoria (GOG) Giveaway",
-          "summary": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
-          "publishedAt": "2026-12-25 09:38:18",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$19.99",
-            "platforms": "PC, GOG"
           }
         },
         {
@@ -1088,21 +1073,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "N/A",
-            "platforms": "PC, Steam"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
-          "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
-          "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
-          "summary": "A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.",
-          "publishedAt": "2026-12-21 12:39:16",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$6.99",
             "platforms": "PC, Steam"
           }
         },
@@ -1374,6 +1344,36 @@
             "source": "gamerpower",
             "worth": "$29.99",
             "platforms": "PC, DRM-Free"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway",
+          "title": "Everwind AW-51 Pack Steam Key Giveaway",
+          "summary": "Claim your free Everwind AW-51 Pack Steam Key! Please note that this DLC giveaway requires the base game and 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP for free every day simply by logging into the website.",
+          "publishedAt": "2026-10-06 10:44:38",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6ac50956b23c1.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway",
+          "url": "https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway",
+          "title": "Scallywags Playtest Steam Key Giveaway",
+          "summary": "Claim your free Scallywags Playtest Steam Key and join the early access!",
+          "publishedAt": "2026-10-05 14:55:52",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6ac3f2b80d4cd.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
           }
         }
       ]
