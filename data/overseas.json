@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-28T13:10:25.190Z",
+  "generatedAt": "2026-12-28T15:10:27.542Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/710564",
+          "url": "https://www.ozbargain.com.au/node/710564",
+          "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
+          "summary": "See original post by bargainsgrabber It appears that this DID become a thing after all. (South Australia) From 1 July 2022, Seniors Card members can travel free on bus, train and trams at all … ]]>",
+          "publishedAt": "Tue, 05 Jul 2022 00:48:30 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990919",
           "url": "https://www.ozbargain.com.au/node/990919",
           "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 (RRP $709) Delivered @ DWARF LAB Amazon",
           "summary": "Cool little telescope lower than Black Friday pricing. Amazon page doesn't mention it's a Boxing day deal Features: 【Pocket Size & Ultra-Lightweight】Weighing only 840g … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 22:23:24 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990916",
+          "url": "https://www.ozbargain.com.au/node/990916",
+          "title": "Ninja Detect Duo Power Blender Pro TB301 $149.99, Shark Steam Pickup 3-in-1 Mop SD200 $299.99 Delivered @ SharkNinja",
+          "summary": "SharkNinja has the Ninja Detect Duo Power Blender Pro + Single Serve (TB301, black) for $149.99 delivered, down from $229.99. JB Hi-Fi has it listed at $144 before delivery, but the cashback here … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 21:40:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
           "summary": "2nd time posting, let me know if i missed anything. boxing day sale - game with kids sorry unsure what else i should write here >_< btw their other items are mostly $0.99 (boxing day … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 10:02:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990822",
-          "url": "https://www.ozbargain.com.au/node/990822",
-          "title": "[PC, Steam] HITMAN World of Assassination Part One $4.39 @ Steam",
-          "summary": "Hitman: World of Assassination – Part One is an entry-level edition of IO Interactive's stealth game that gives you the Hitman 1 (GOTY) content inside the World of Assassination client, with … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 09:01:12 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990810",
-          "url": "https://www.ozbargain.com.au/node/990810",
-          "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
-          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-a5a82a0ca37146… ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 02:23:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
+          "title": "Universal Pictures “Focker In-Law” Sweepstakes",
+          "summary": "A $150 Sur La Table cooking class gift card plus a $200 Visa gift card could be yours! GOOD LUCK! 🎉🍳 The post Universal Pictures “Focker In-Law” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 15:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/tcl-ces-tv-sweepstakes-2-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/tcl-ces-tv-sweepstakes-2-winners.html",
+          "title": "TCL “CES” TV Sweepstakes (2 Winners)",
+          "summary": "Win a TCL TV worth up to $2,999 for the new year, 2 winners will be chosen! GOOD LUCK! 🎉📺 The post TCL “CES” TV Sweepstakes (2 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 14:00:48 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/portland-gear-holiday-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/portland-gear-holiday-sweepstakes.html",
           "title": "Portland Gear “Holiday” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "FREE Custom 19 Crimes Wine Bottle Labels",
           "summary": "🍷 19 Crimes is offering free custom wine bottle labels, just fill out a quick form on their site to claim yours! The post FREE Custom 19 Crimes Wine Bottle Labels appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sat, 26 Dec 2026 22:00:54 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-sunchips-40-count-variety-pack-only-14-01.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-sunchips-40-count-variety-pack-only-14-01.html",
-          "title": "Amazon: SunChips 40-Count Variety Pack – Only $14.01",
-          "summary": "Score a 40-count variety pack of SunChips for as low as $12.54 shipped on Amazon with Subscribe & Save! 🎉 The post Amazon: SunChips 40-Count Variety Pack – Only $14.01 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 21:47:38 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/gfuel-x-push-pop-pop-the-halls-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/gfuel-x-push-pop-pop-the-halls-sweepstakes.html",
-          "title": "GFUEL x Push Pop “Pop the Halls” Sweepstakes",
-          "summary": "Imagine kicking off the new year with a full GFUEL x Push Pop haul delivered to your door, enter for your shot at winning it all! GOOD LUCK! 🎉💪 The post GFUEL x Push Pop “Pop the Halls” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sat, 26 Dec 2026 21:00:48 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
