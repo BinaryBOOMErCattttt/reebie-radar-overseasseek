@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-28T21:10:25.621Z",
+  "generatedAt": "2026-12-28T23:10:25.845Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990945",
+          "url": "https://www.ozbargain.com.au/node/990945",
+          "title": "[Back Order] Motorola G57 4GB 128GB Android Smartphone $197 (RRP $299) Delivered @ Amazon AU",
+          "summary": "I found this deal when looking for this phone. It's an incredible price for 8gb ram but only applies to color 'Fluidity Cyan', other colour still shows 4gb. You may be eligible for … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 08:41:16 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/990942",
           "url": "https://www.ozbargain.com.au/node/990942",
@@ -18,11 +30,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990940",
+          "url": "https://www.ozbargain.com.au/node/990940",
+          "title": "LEGO Ideas E.T. The Extra Terrestrial 21370 $137.99 (RRP $229.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
+          "summary": "More Lego Sets Added To The Boxing Day Sale Effective 40% Off This Set Could Be ATL For this Set ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 06:40:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990938",
           "url": "https://www.ozbargain.com.au/node/990938",
-          "title": "Petstock 25% Cashback ($30 Cap Per Item) @ ShopBack",
+          "title": "Petstock: 25% Cashback ($30 Cap Per Item) @ ShopBack",
           "summary": "Ends tonight. They currently have up to 20% off one day only online only sale. ]]>",
           "publishedAt": "Tue, 29 Dec 2026 05:52:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990937",
+          "url": "https://www.ozbargain.com.au/node/990937",
+          "title": "Panasonic LUMIX G97 Camera + 12-60mm f/3.5-5.6 Lens Kit $693.50 Delivered (+ Free Bonus $100 Visa Gift Card) @ digiDirect",
+          "summary": "Panasonic LUMIX G97 Camera + 12-60mm f/3.5-5.6 Lens Kit $693.50 Delivered using coupon 'BYE26'' + Bonus $100 Gift Card Option 1 Coupon: Original coupon post below - Offer ends … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 04:38:25 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "Ninja XXXL FlexDrawer Air Fryer, 10.4L Dual Zone $175.12 (RRP $449.99) Delivered @ Amazon AU (Excl. NT)",
           "summary": "Could Be ATL For This Airfryer Features: FAMILY-SIZED CAPACITY: Meet the Ninja XXXL FlexDrawer Air Fryer with an extra large 10.4 litre MegaZone drawer. With the Mega Zone, you can now … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 13:12:58 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990838",
-          "url": "https://www.ozbargain.com.au/node/990838",
-          "title": "[PC, Steam] Sniper Ghost Warrior Contracts 2 $4.99 @ Steam",
-          "summary": "Sniper Ghost Warrior Contracts 2 marks the most challenging entry to the acclaimed series yet, introducing extreme long-range sniping with targets over 1000m away. Featuring a dramatic single-player … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 11:24:17 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990836",
-          "url": "https://www.ozbargain.com.au/node/990836",
-          "title": "Official Sony PlayStation PS VR2 PC Adapter $29 + Delivery ($0 C&C/In-Store) @ JB Hi-Fi",
-          "summary": "Official Sony PlayStation VR2 PC Adapter (SKU 749729 / Model 1000043173) is currently $29 at JB Hi-Fi (regular/RRP ~$94–$94.95). This is the genuine Sony USB-powered adapter that lets you connect … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 11:19:09 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990833",
-          "url": "https://www.ozbargain.com.au/node/990833",
-          "title": "Garmin Index S2 Smart Scale $89 Delivered ($0 C&C/ In-Store at Limited Stores) @ Kmart",
-          "summary": "Garmin Index S2 Smart Scale $89 click & collect or delivered free with One Pass Previously $119 Around 50 at my local in Sydney - Photo Wi-Fi connectivity with automatic syncing to Garmin … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 10:56:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,78 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/topgolf-cash-app-block-party-challenge-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/topgolf-cash-app-block-party-challenge-sweepstakes.html",
+          "title": "Topgolf Cash App “Block Party Challenge” Sweepstakes",
+          "summary": "One lucky winner will score $5,000 cash via Cash App. GOOD LUCK! 🎉💰 The post Topgolf Cash App “Block Party Challenge” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 23:00:26 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/the-biggest-sales-of-the-year-the-best-days-to-shop-4.html",
+          "url": "https://www.freebieshark.com/2026/12/the-biggest-sales-of-the-year-the-best-days-to-shop-4.html",
+          "title": "The Biggest Sales of The Year – The Best Days to Shop!",
+          "summary": "When you know the biggest sales of the year, you know the best days to shop. This is the information […] The post The Biggest Sales of The Year – The Best Days to Shop! appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 22:30:27 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/harney-sons-december-sweepstakes-9-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/harney-sons-december-sweepstakes-9-winners.html",
+          "title": "Harney & Sons “December” Sweepstakes (9 Winners)",
+          "summary": "Nine Harney & Sons teas plus a $90 gift card could be yours in this cozy end-of-year giveaway. GOOD LUCK! 🎉☕ The post Harney & Sons “December” Sweepstakes (9 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 22:00:18 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/amazon-sharkys-top-10-deals-56.html",
+          "url": "https://www.freebieshark.com/2026/12/amazon-sharkys-top-10-deals-56.html",
+          "title": "Amazon: Sharky’s Top 10 Deals",
+          "summary": "Amazon is definitely Sharky’s go-to for everything from laundry soap to board games, kitchen storage to summer clothing, and unique […] The post Amazon: Sharky’s Top 10 Deals appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 21:30:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/powernation-new-wheels-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/powernation-new-wheels-sweepstakes.html",
+          "title": "PowerNation “New Wheels” Sweepstakes",
+          "summary": "Enter once for your shot at a set of 4 wheels from The Wheel Group! GOOD LUCK! 🎉🔧 The post PowerNation “New Wheels” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 21:00:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
+          "title": "Ed Hardy “$500 Shopping Spree” Sweepstakes",
+          "summary": "Win a $500 Ed Hardy shopping spree and refresh your wardrobe in style! GOOD LUCK! 🎉🛒 The post Ed Hardy “$500 Shopping Spree” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 20:00:25 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
           "title": "Visit Myrtle Beach “Make Your Myrtle Moment” Sweepstakes",
@@ -693,78 +765,6 @@
           "title": "General Motors “Win A Chevy” Sweepstakes (Select States)",
           "summary": "A brand-new ride could be in your driveway with the General Motors “Win A Chevy” Sweepstakes, featuring 1 total prize […] The post General Motors “Win A Chevy” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Sun, 27 Dec 2026 18:00:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/hoover-holiday-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/hoover-holiday-sweepstakes.html",
-          "title": "Hoover “Holiday” Sweepstakes",
-          "summary": "A brand-new Hoover AllOut Lux carpet cleaner could be yours just in time for the new year. GOOD LUCK! 🎉✨ The post Hoover “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 17:00:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/masterbuilt-road-show-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/masterbuilt-road-show-sweepstakes.html",
-          "title": "Masterbuilt “Road Show” Sweepstakes",
-          "summary": "Backyard grillers, the Masterbuilt “Road Show” Sweepstakes is loading up 1 winner with a full Gravity Series grilling setup and […] The post Masterbuilt “Road Show” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 16:00:57 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/ryze-vip-sweepstakes-18-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/ryze-vip-sweepstakes-18-winners.html",
-          "title": "RYZE “VIP” Sweepstakes (18 Winners)",
-          "summary": "I would love to see some FreebieSharkers win a Mushroom Hut getaway or one of 17 other great RYZE prizes! GOOD LUCK! 🎉✨ The post RYZE “VIP” Sweepstakes (18 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 15:00:07 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-cascade-free-and-clear-pods-47-count-only-8-52.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-cascade-free-and-clear-pods-47-count-only-8-52.html",
-          "title": "Amazon: Cascade Free and Clear Pods 47-Count – Only $8.52",
-          "summary": "Cascade Free and Clear Dishwasher Pods 47-Count are down to just $8.52 shipped on Amazon when you clip the digital coupon and Subscribe & Save! 🍋 The post Amazon: Cascade Free and Clear Pods 47-Count – Only $8.52 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 14:49:41 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/bauer-vapor-fly-w-g-gear-pack-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/bauer-vapor-fly-w-g-gear-pack-sweepstakes.html",
-          "title": "Bauer “Vapor Fly W/G Gear Pack” Sweepstakes",
-          "summary": "Your shot at a full Bauer Vapor Fly women's hockey gear pack starts now, enter today! GOOD LUCK! 🎉💚 The post Bauer “Vapor Fly W/G Gear Pack” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 14:00:51 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/10-barrel-decked-sweepstakes-select-states.html",
-          "url": "https://www.freebieshark.com/2026/12/10-barrel-decked-sweepstakes-select-states.html",
-          "title": "10 Barrel “Decked” Sweepstakes (Select States)",
-          "summary": "Enter once for your shot at a Lone Peak Pop Camper and outdoor adventure gear across 4 winners total. GOOD LUCK! 🎉🏕 The post 10 Barrel “Decked” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 13:00:48 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
