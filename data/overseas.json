@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-28T01:54:11.828Z",
+  "generatedAt": "2026-12-28T03:10:25.288Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/990841",
-          "url": "https://www.ozbargain.com.au/node/990841",
-          "title": "LEGO Spring Wreath 40957 $23.99 + Delivery @ LEGO Certified Store",
-          "summary": "RRP $79.99. Its ATL for this set. Could be a great Easter present, though it's a bit early. This LEGO® Easter gift gives families a great opportunity to spend creative time together building … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 11:56:09 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/990849",
+          "url": "https://www.ozbargain.com.au/node/990849",
+          "title": "Ninja XXXL FlexDrawer Air Fryer, 10.4L Dual Zone $175.12 (RRP $449.99) Delivered @ Amazon AU (Excl. NT)",
+          "summary": "Could Be ATL For This Airfryer Features: FAMILY-SIZED CAPACITY: Meet the Ninja XXXL FlexDrawer Air Fryer with an extra large 10.4 litre MegaZone drawer. With the Mega Zone, you can now … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 13:12:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990842",
+          "url": "https://www.ozbargain.com.au/node/990842",
+          "title": "Shark FlexStyle $249.99, Shark Glam $499.99 Delivered + 30% Cashback via ShopBack @ SharkNinja",
+          "summary": "Was looking for a cheaper alternative to the Dyson Airwrap and found these two on sale at SharkNinja. Free delivery on both. ShopBack is offering 30% cashback on eligible Shark products. Check the … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 11:59:05 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990838",
+          "url": "https://www.ozbargain.com.au/node/990838",
+          "title": "[PC, Steam] Sniper Ghost Warrior Contracts 2 $4.99 @ Steam",
+          "summary": "Sniper Ghost Warrior Contracts 2 marks the most challenging entry to the acclaimed series yet, introducing extreme long-range sniping with targets over 1000m away. Featuring a dramatic single-player … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 11:24:17 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -54,18 +78,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990823",
-          "url": "https://www.ozbargain.com.au/node/990823",
-          "title": "Crucial T705 2TB Gen5 M.2 NVMe SSD $430.50 Delivered @ Amazon Germany via Amazon AU",
-          "summary": "Hi Guys, Long time lurker, first time poster. This isn't an all-time low, but pretty sure it's the cheapest 2TB PCIe Gen 5 SSD (TLC Nand) with dedicated DRAM available at this very moment … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 09:02:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990810",
           "url": "https://www.ozbargain.com.au/node/990810",
           "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
@@ -78,11 +90,35 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990804",
+          "url": "https://www.ozbargain.com.au/node/990804",
+          "title": "[SUBS, Prime] Primetime (2026) - Movie Streaming @ Prime Video",
+          "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of … ]]>",
+          "publishedAt": "Mon, 28 Dec 2026 00:29:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990801",
           "url": "https://www.ozbargain.com.au/node/990801",
           "title": "8% off Ultimate Her, Students, Baby & Mum, Shopping, Active & Wellness, Eats and Beauty & Spa eGift Cards @ Amazon AU",
           "summary": "UPDATE: Ultimate Baby & Mum eGift Cards currently cannot be added to the cart, due to an issue on the Amazon website. Amazon customers who purchase Ultimate Her, Students, Baby & Mum, … ]]>",
           "publishedAt": "Mon, 28 Dec 2026 00:07:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/990798",
+          "url": "https://www.ozbargain.com.au/node/990798",
+          "title": "[PS5] Marvel’s Guardians of the Galaxy $15 + Delivery ($0 C&C/ in-Store/ OnePass/ $60 Order) @ Target",
+          "summary": "Fire up a wild ride across the cosmos with a fresh take on Marvel’s Guardians of the Galaxy. In this third-person action-adventure game, you are Star-Lord, and thanks to your bold yet questionable … ]]>",
+          "publishedAt": "Sun, 27 Dec 2026 23:28:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,18 +198,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990773",
-          "url": "https://www.ozbargain.com.au/node/990773",
-          "title": "Gorilla 3 Step Household Compact Ladder $88.50, 4 Step $105.50 Delivered @ Amazon AU",
-          "summary": "4 step $100 on amazon business if you have an account also available at bunnings special order, repco, repco ebay $89/$107 can try a price beat @ ow ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 18:45:55 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/785242",
           "url": "https://www.ozbargain.com.au/node/785242",
           "title": "National Bowel Cancer Screening Program: Free Bowel Test Kits for Ages 45 ~ 74",
@@ -215,30 +239,6 @@
           "title": "Portal: Companion Collection (Portal 1 & 2) $6.99 @ Nintendo eShop",
           "summary": "Break the laws of spatial physics in the hilariously mind-bending adventures of Portal and Portal 2! Including Portal and Portal 2, the Companion Collection comes to Nintendo Switch™ with all the … ]]>",
           "publishedAt": "Sun, 27 Dec 2026 16:28:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990749",
-          "url": "https://www.ozbargain.com.au/node/990749",
-          "title": "[Switch] Blasphemous $3.75 @ Nintendo eShop",
-          "summary": "Blasphemous is a punishing action-platformer that combines the fast-paced, skilled combat of a hack-n-slash game with a deep and evocative narrative core. A foul curse has fallen upon the land of … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 15:15:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990746",
-          "url": "https://www.ozbargain.com.au/node/990746",
-          "title": "Constantine (2005) - Free to Stream with Ads @ YouTube Movies & TV Channel",
-          "summary": "Based on the DC / Vertigo comic book Hellblazer, Constantine tells the story of irreverent supernatural detective John Constantine (Keanu Reeves), who has literally been to hell and back. When … ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 14:58:45 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
