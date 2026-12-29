@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-29T21:59:10.683Z",
+  "generatedAt": "2026-12-29T23:10:22.523Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991056",
+          "url": "https://www.ozbargain.com.au/node/991056",
+          "title": "UA 195 Basketball Orange $5 @Rebel",
+          "summary": "This deal was posted yesterday but I think Rebel removed the page or OOS. I searched the same basketball and looks like they posted a new link. It's still $5, available for CC ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 09:50:18 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991052",
+          "url": "https://www.ozbargain.com.au/node/991052",
+          "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
+          "summary": "10packs of 6% 196 Suntory are $31.50 after cashback. Pay with Apple Pay using a card linked to your ShopBack account. The linked card should come from Westpac / St George, Bank of Melbourne, Bank … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 07:51:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991046",
           "url": "https://www.ozbargain.com.au/node/991046",
@@ -23,6 +47,18 @@
           "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
           "summary": "This title has lots of positive feedback when other kindles and audibles are posted, so I took a stab at this cheap price. Description from Kindle: The apocalypse will be televised! You know … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 00:45:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991032",
+          "url": "https://www.ozbargain.com.au/node/991032",
+          "title": "Jetstar: Domestic O/W from SYD-Avalon $59, Gold Coast-Dunedin $179, MEL-Singapore $205 @ Beat That Flight",
+          "summary": "Jetstar's After Christmas Sale ends tomorrow night! I've put together the full list of 125 advertised fares and travel date windows across 79 routes. ALso see the Virgin Australia sale … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 21:58:59 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -78,6 +114,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991019",
+          "url": "https://www.ozbargain.com.au/node/991019",
+          "title": "Spend $150 & Save 15%, Spend $200 & Save 20%, Spend $250 & Save 25% + Delivery ($0 C&C) @ Supercheap Auto (Online Only)",
+          "summary": "Supercheap Auto are dipping their toes into the Spend & Save pool but online only. Discount automatically applied to the cart. Shipping extra or free for click & collect. ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 19:03:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991017",
           "url": "https://www.ozbargain.com.au/node/991017",
           "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
@@ -107,18 +155,6 @@
           "title": "[SUBS] Coyote vs. Acme (2026) - Movie Streaming @ Paramount+",
           "summary": "After ACME gadgets fail Wile E. Coyote, he hires a lawyer to sue the company. Users who wish to block deal posts featuring videos added to \"streaming subscription services\" can do so by … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 17:32:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991012",
-          "url": "https://www.ozbargain.com.au/node/991012",
-          "title": "Under Armour 195 Basketball $5 (In-Store Only) @ Rebel",
-          "summary": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Available in store only. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 17:07:14 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -208,48 +244,24 @@
           "raw": {
             "source": "ozbargain"
           }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990966",
-          "url": "https://www.ozbargain.com.au/node/990966",
-          "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
-          "summary": "Amazon AU has the officially licensed 8BitDo Retro 87 Mechanical Keyboard – Xbox Edition for $134.95 delivered in the Boxing Day sale (listed RRP $229.95). Sold and shipped by Amazon AU; in stock … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 11:59:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990965",
-          "url": "https://www.ozbargain.com.au/node/990965",
-          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 (Was $220) Delivered @ Coles Mobile",
-          "summary": "Coles Mobile 175GB 365 Day Prepaid Plan $149 (Was $220) – eSIM Available Pretty decent deal from Coles Mobile, works out to just $12.42 a month with around 14.6GB of data per month if you spread … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 11:59:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990955",
-          "url": "https://www.ozbargain.com.au/node/990955",
-          "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
-          "summary": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150. Pick up two and make … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 10:58:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/so-did-your-ram-price-prediction-come-true/",
+          "url": "https://lowendbox.com/blog/so-did-your-ram-price-prediction-come-true/",
+          "title": "So Did Your RAM Price Prediction Come True?",
+          "summary": "Back in January, we asked you to predict RAM prices for December 31, 2026. How'd you do? The post So Did Your RAM Price Prediction Come True? appeared first on LowEndBox . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 12:00:58 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/lock-down-your-synology-a-15-point-security-checklist-before-ransomware-ruins-your-day/",
           "url": "https://lowendbox.com/blog/lock-down-your-synology-a-15-point-security-checklist-before-ransomware-ruins-your-day/",
@@ -477,24 +489,60 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
-          "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
-          "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
-          "summary": "A few weeks ago, LowEndTalk put out a call for providers selling GPU containers and AI-friendly VPSes to make themselves known. We've received quite a few replies and we're going to be featuring them over the next couple weeks. Up first: dataforest! The post Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany! appeared first on LowEndBox . ]]>",
-          "publishedAt": "Thu, 10 Dec 2026 12:00:13 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
+          "title": "Crayola “Teachers’ Lounge Makeover” Sweepstakes",
+          "summary": "One lucky classroom community could score a full teachers’ lounge makeover with $5,000 in goodies. GOOD LUCK! 🎉✨ The post Crayola “Teachers’ Lounge Makeover” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 23:00:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/what-to-buy-every-month-of-the-year-5.html",
+          "url": "https://www.freebieshark.com/2026/12/what-to-buy-every-month-of-the-year-5.html",
+          "title": "What to Buy Every Month of The Year",
+          "summary": "Every month of the year has special deals, sales, discounts, and promotions. But how do you know what to buy […] The post What to Buy Every Month of The Year appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 22:30:14 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-210.html",
+          "url": "https://www.freebieshark.com/2026/12/tiktok-made-me-buy-it-viral-tiktok-products-210.html",
+          "title": "TikTok Made Me Buy It – Viral TikTok Products",
+          "summary": "TikTok definitely influences us in a lot of ways. You may find yourself humming a popular song, trying a trend, […] The post TikTok Made Me Buy It – Viral TikTok Products appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 22:30:07 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/bloom-treat-yourself-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/bloom-treat-yourself-sweepstakes.html",
+          "title": "Bloom “Treat Yourself” Sweepstakes",
+          "summary": "Enter once for your shot at $5,000 in Visa® gift cards before December 31st. GOOD LUCK! 🎉💰 The post Bloom “Treat Yourself” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 22:00:47 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/trolli-sour-sandworm-crawlers-sweepstakes-2200-winners.html",
           "url": "https://www.freebieshark.com/2026/12/trolli-sour-sandworm-crawlers-sweepstakes-2200-winners.html",
@@ -722,54 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/powernation-new-wheels-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/powernation-new-wheels-sweepstakes.html",
-          "title": "PowerNation “New Wheels” Sweepstakes",
-          "summary": "Enter once for your shot at a set of 4 wheels from The Wheel Group! GOOD LUCK! 🎉🔧 The post PowerNation “New Wheels” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 21:00:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/ed-hardy-500-shopping-spree-sweepstakes.html",
-          "title": "Ed Hardy “$500 Shopping Spree” Sweepstakes",
-          "summary": "Win a $500 Ed Hardy shopping spree and refresh your wardrobe in style! GOOD LUCK! 🎉🛒 The post Ed Hardy “$500 Shopping Spree” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 20:00:25 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/visit-myrtle-beach-make-your-myrtle-moment-sweepstakes.html",
-          "title": "Visit Myrtle Beach “Make Your Myrtle Moment” Sweepstakes",
-          "summary": "Enter once for your shot at a 4-night Myrtle Beach getaway for two! GOOD LUCK! 🎉🏖 The post Visit Myrtle Beach “Make Your Myrtle Moment” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 19:00:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-20-oz-sprite-bottle.html",
-          "url": "https://www.freebieshark.com/2026/12/free-20-oz-sprite-bottle.html",
-          "title": "FREE 20 oz. Sprite Bottle",
-          "summary": "🥤 Coca-Cola is handing out digital coupons for a FREE 20 oz. Sprite, but only the first 115,000 people can claim one! The post FREE 20 oz. Sprite Bottle appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 18:44:27 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -834,21 +834,6 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-          "title": "The Seven Enchantments (Epic Games) Giveaway",
-          "summary": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
-          "publishedAt": "2026-12-25 17:02:30",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$9.99",
-            "platforms": "PC, Epic Games Store"
           }
         },
         {
@@ -1374,6 +1359,21 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+          "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+          "title": "Best Plumber (IndieGala) Giveaway",
+          "summary": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+          "publishedAt": "2026-09-25 13:41:01",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$29.99",
+            "platforms": "PC, DRM-Free"
           }
         }
       ]
