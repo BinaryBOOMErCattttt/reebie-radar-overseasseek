@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:10:26.914Z",
+  "generatedAt": "2026-12-29T17:10:26.196Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -186,6 +186,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990966",
+          "url": "https://www.ozbargain.com.au/node/990966",
+          "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
+          "summary": "Amazon AU has the officially licensed 8BitDo Retro 87 Mechanical Keyboard – Xbox Edition for $134.95 delivered in the Boxing Day sale (listed RRP $229.95). Sold and shipped by Amazon AU; in stock … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 11:59:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990965",
           "url": "https://www.ozbargain.com.au/node/990965",
           "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 (Was $220) Delivered @ Coles Mobile",
@@ -227,18 +239,6 @@
           "title": "LEGO Ideas Godzilla 21375 $519.99 (RRP $649.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
           "summary": "More Lego Sets Added To The Boxing Day Sale Effective 20% Off This Set Could Be ATL For this Set ]]>",
           "publishedAt": "Tue, 29 Dec 2026 06:45:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990937",
-          "url": "https://www.ozbargain.com.au/node/990937",
-          "title": "Panasonic LUMIX G97 Camera + 12-60mm f/3.5-5.6 Lens Kit $693.50 Delivered (+ Free $100 Gift Card + 14% Cashback) @ digiDirect",
-          "summary": "Panasonic LUMIX G97 Camera + 12-60mm f/3.5-5.6 Lens Kit $693.50 Delivered using coupon 'BYE26' + Bonus $100 Gift Card + +14% Cashback! refer to this comment by Fiximol Fiximol … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 04:38:25 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,54 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/denver-broncos-home-team-partner-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/denver-broncos-home-team-partner-sweepstakes.html",
+          "title": "Denver Broncos “Home Team Partner” Sweepstakes",
+          "summary": "One lucky winner scores VIP tailgate passes, field level tickets, and an autographed jersey to the Broncos vs Chargers! GOOD LUCK! 🎉🏈 The post Denver Broncos “Home Team Partner” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 15:00:30 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fandango-rental-more-today-only.html",
+          "url": "https://www.freebieshark.com/2026/12/t-mobile-tuesdays-free-fandango-rental-more-today-only.html",
+          "title": "T-Mobile Tuesdays: Free Fandango Rental + More (Today Only)",
+          "summary": "Calling all T-Mobile customers! Get their T-Mobile Tuesdays app to score some goodies! Today only, you may be able to […] The post T-Mobile Tuesdays: Free Fandango Rental + More (Today Only) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 14:33:56 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/dunkin-free-3-count-munchkins-january-8-14.html",
+          "url": "https://www.freebieshark.com/2026/12/dunkin-free-3-count-munchkins-january-8-14.html",
+          "title": "Dunkin’: FREE 3-Count Munchkins (January 8-14)",
+          "summary": "Dunkin' Rewards members can snag FREE 3-count Munchkins for a limited time, January 8-14 🍩 The post Dunkin’: FREE 3-Count Munchkins (January 8-14) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 14:12:41 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/ecco-domani-italian-getaway-sweepstakes-2.html",
+          "url": "https://www.freebieshark.com/2026/12/ecco-domani-italian-getaway-sweepstakes-2.html",
+          "title": "Ecco Domani Italian Getaway Sweepstakes",
+          "summary": "Say ciao to adventure with the Ecco Domani Italian Getaway Sweepstakes—one winner will jet off to their dream city in […] The post Ecco Domani Italian Getaway Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 14:00:49 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/target-free-wellness-kit-giveaway-january-2.html",
           "url": "https://www.freebieshark.com/2026/12/target-free-wellness-kit-giveaway-january-2.html",
           "title": "Target: FREE Wellness Kit Giveaway (January 2)",
@@ -722,54 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-jack-links-beef-jerky-half-pounder-bags-only-6.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-jack-links-beef-jerky-half-pounder-bags-only-6.html",
-          "title": "Amazon: Jack Link’s Beef Jerky Half Pounder Bags – Only $6",
-          "summary": "Clip a digital coupon and Subscribe & Save to snag Jack Link's Beef Jerky Half Pounder Bags for as low as $5 shipped on Amazon! 🥩 The post Amazon: Jack Link’s Beef Jerky Half Pounder Bags – Only $6 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 11:23:52 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/10-barrel-brewing-light-cash-sweepstakes-select-states.html",
-          "url": "https://www.freebieshark.com/2026/12/10-barrel-brewing-light-cash-sweepstakes-select-states.html",
-          "title": "10 Barrel Brewing “Light Cash” Sweepstakes (Select States)",
-          "summary": "One lucky winner will score $5,000 cash before the new year. GOOD LUCK! 🎉💰 The post 10 Barrel Brewing “Light Cash” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 00:00:48 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/simon-teen-25-reads-of-december-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/simon-teen-25-reads-of-december-sweepstakes.html",
-          "title": "Simon Teen “25 Reads of December” Sweepstakes",
-          "summary": "Cozy up with 25 new reads and a fresh journal this winter, one lucky winner will score this incredible book bundle! GOOD LUCK! 🎉📚 The post Simon Teen “25 Reads of December” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 23:00:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/wild-organic-win-a-year-of-supplements-sweepstakes-10-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/wild-organic-win-a-year-of-supplements-sweepstakes-10-winners.html",
-          "title": "Wild & Organic “Win a Year of Supplements” Sweepstakes (10 Winners)",
-          "summary": "A year’s worth of supplements could be yours, with 10 winners chosen! GOOD LUCK! 🎉✨ The post Wild & Organic “Win a Year of Supplements” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Sun, 27 Dec 2026 22:00:58 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -777,17 +777,17 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
-          "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
-          "title": "Alien: Isolation (Epic Games) Giveaway",
-          "summary": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
-          "publishedAt": "2026-12-28 11:03:09",
+          "externalId": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+          "title": "The Survivalists (Epic Games) Giveaway",
+          "summary": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
+          "publishedAt": "2026-12-29 11:06:57",
           "kindHint": "freebie",
           "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
           "raw": {
             "source": "gamerpower",
-            "worth": "$39.99",
+            "worth": "$24.99",
             "platforms": "PC, Epic Games Store"
           }
         },
