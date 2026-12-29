@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:10:27.120Z",
+  "generatedAt": "2026-12-29T21:10:25.767Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -20,9 +20,21 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991042",
           "url": "https://www.ozbargain.com.au/node/991042",
-          "title": "Dungeon Crawler Carl: Dungeon Crawler Carl, Book 1 Kindle $1.49 /+ Audible $3.69 @ Amazon AU",
+          "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
           "summary": "This title has lots of positive feedback when other kindles and audibles are posted, so I took a stab at this cheap price. Description from Kindle: The apocalypse will be televised! You know … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 00:45:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991041",
+          "url": "https://www.ozbargain.com.au/node/991041",
+          "title": "Bose QuietComfort Ultra Earbuds (2nd Gen, Deep Plum) $219 (RRP $449.95) Delivered @ Amazon AU",
+          "summary": "The Deep Plum colour of Bose’s second-generation QuietComfort Ultra earbuds is down to $219, sold and shipped by Amazon AU. In stock with free delivery shown when checked. Black is $328 and Desert … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 00:45:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -47,18 +59,6 @@
           "title": "Philips Hue Akari LED Down Light $59 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings | Delivered @ Amazon AU",
           "summary": "Down to the same price as the Garnea (white ambiance) and possibly ATL with the exception of this one time clearance back in 2024. Amazon link: https://www.amazon.com.au/dp/B09GFPXNJH EDIT: OW have … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 21:47:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991026",
-          "url": "https://www.ozbargain.com.au/node/991026",
-          "title": "Bose SoundLink Flex Portable Bluetooth Speaker (2nd Gen, Black) $119 (RRP $249.95) Delivered @ Amazon AU",
-          "summary": "black colour only. It's been a few years since last time this price. Soundlink Plus is $257 at TGG with pay less button. guess it's … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 21:20:44 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990972",
+          "url": "https://www.ozbargain.com.au/node/990972",
+          "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
+          "summary": "Super One More Jump Super One More Jump is a hand-crafted, frantic, one touch arcade platformer. From the studio that brought you Death Squared. Super One More Jump is a hand-crafted intense … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 12:21:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990966",
           "url": "https://www.ozbargain.com.au/node/990966",
           "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
@@ -227,18 +239,6 @@
           "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
           "summary": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150. Pick up two and make … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 10:58:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990945",
-          "url": "https://www.ozbargain.com.au/node/990945",
-          "title": "[Back Order] Motorola G57 4GB 128GB Android Smartphone $197 (RRP $299) Delivered @ Amazon AU",
-          "summary": "I found this deal when looking for this phone. It's an incredible price for 8gb ram but only applies to color 'Fluidity Cyan', other colour still shows 4gb. You may be eligible for … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 08:41:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/golftec-x-skytrak-holiday-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/golftec-x-skytrak-holiday-sweepstakes.html",
+          "title": "Golftec × Skytrak “Holiday” Sweepstakes",
+          "summary": "A Skytrak ST Pro Launch Monitor worth nearly $5,000 could be yours! GOOD LUCK! 🎉⛳ The post Golftec × Skytrak “Holiday” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 20:00:51 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/bauer-mvp-custom-stick-sweepstakes-30-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/bauer-mvp-custom-stick-sweepstakes-30-winners.html",
+          "title": "Bauer “MVP Custom Stick” Sweepstakes (30 Winners)",
+          "summary": "With 30 chances to win, a custom SUPREME FUSE hockey stick could be yours this winter. GOOD LUCK! 🎉🏒 The post Bauer “MVP Custom Stick” Sweepstakes (30 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 19:00:39 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/sea-doo-win-your-dream-sea-doo-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/sea-doo-win-your-dream-sea-doo-sweepstakes.html",
+          "title": "Sea-Doo “Win Your Dream Sea-Doo” Sweepstakes",
+          "summary": "Make waves with the Sea-Doo “Win Your Dream Sea-Doo” Sweepstakes! Customize your perfect ride and hit the water in style! […] The post Sea-Doo “Win Your Dream Sea-Doo” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 18:00:30 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/founders-brewing-beer-fridge-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/founders-brewing-beer-fridge-sweepstakes.html",
           "title": "Founders Brewing “Beer Fridge” Sweepstakes",
@@ -729,42 +765,6 @@
           "title": "Behr Rate & Win Sweepstakes",
           "summary": "Fill out the short form and you could win big in the Behr Rate & Win Sweepstakes—a $1,000 Home Depot […] The post Behr Rate & Win Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 28 Dec 2026 18:00:23 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/music-city-nashville-black-history-month-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/music-city-nashville-black-history-month-sweepstakes.html",
-          "title": "Music City Nashville “Black History Month” Sweepstakes",
-          "summary": "A 2-night Nashville cultural getaway could be yours this Black History Month. GOOD LUCK! 🎉🎵 The post Music City Nashville “Black History Month” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 17:00:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/dos-equis-beer-for-a-year-sweepstakes-12-31-26.html",
-          "url": "https://www.freebieshark.com/2026/12/dos-equis-beer-for-a-year-sweepstakes-12-31-26.html",
-          "title": "Dos Equis Beer for a Year Sweepstakes",
-          "summary": "Are you over the age of 21? You can enter this Dos Equis Beer for a Year Sweepstakes for your […] The post Dos Equis Beer for a Year Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 16:00:09 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/universal-pictures-focker-in-law-sweepstakes.html",
-          "title": "Universal Pictures “Focker In-Law” Sweepstakes",
-          "summary": "A $150 Sur La Table cooking class gift card plus a $200 Visa gift card could be yours! GOOD LUCK! 🎉🍳 The post Universal Pictures “Focker In-Law” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 15:00:48 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
