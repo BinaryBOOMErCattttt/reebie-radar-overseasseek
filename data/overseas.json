@@ -1,14 +1,26 @@
 {
-  "generatedAt": "2026-12-29T07:10:26.945Z",
+  "generatedAt": "2026-12-29T09:10:27.825Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/991019",
+          "url": "https://www.ozbargain.com.au/node/991019",
+          "title": "Spend $150 Save 15%, $200 Save 20%, $250 Save 25% - Online Only @ Supercheap Auto",
+          "summary": "Supercheap Auto are dipping their toes into the Spend & Save pool but online only. Discount automatically applied to the cart. Shipping extra or free for click & collect. ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 19:03:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991017",
           "url": "https://www.ozbargain.com.au/node/991017",
-          "title": "Star Fox - Nintendo Switch 2 | $69 (RRP $99.95) Delivered @ Amazon AU",
+          "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
           "summary": "Starfox for Switch 2 Decent price Game lives on the game cart ]]>",
           "publishedAt": "Tue, 29 Dec 2026 17:39:42 +1100",
           "kindHint": "deal",
@@ -18,10 +30,34 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991016",
+          "url": "https://www.ozbargain.com.au/node/991016",
+          "title": "30 Chicken Nuggets for $10 Pickup @ KFC (Online/App Order Required)",
+          "summary": "30 Chicken Nuggets for $10 is on again for Wicked Wednesday at KFC. Valid for app/online pickup orders until 10pm. ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 17:38:46 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991015",
+          "url": "https://www.ozbargain.com.au/node/991015",
+          "title": "[SUBS] Coyote vs. Acme (2026) - Movie Streaming @ Paramount+",
+          "summary": "After ACME gadgets fail Wile E. Coyote, he hires a lawyer to sue the company. Users who wish to block deal posts featuring videos added to \"streaming subscription services\" can do so by … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 17:32:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991012",
           "url": "https://www.ozbargain.com.au/node/991012",
-          "title": "Under Armour 195 Basketball $5 + Shipping/Free C&C @ Rebel Sport",
-          "summary": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Free Click and collect or shipping was $10.99 for me. ]]>",
+          "title": "Under Armour 195 Basketball $5 (In-Store Only) @ Rebel",
+          "summary": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Available in store only. ]]>",
           "publishedAt": "Tue, 29 Dec 2026 17:07:14 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -47,18 +83,6 @@
           "title": "Logitech G515 Lightspeed TKL Wireless Gaming Keyboard, Black/White $125 (RRP $269) Delivered @ Amazon AU",
           "summary": "Was $135 at Amazon on 18 Dec, so a bit less again now. Mwave wants $189 for the same one and PLE is at $219. ]]>",
           "publishedAt": "Tue, 29 Dec 2026 15:06:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990999",
-          "url": "https://www.ozbargain.com.au/node/990999",
-          "title": "Free Delivery (min $35 Spend) @ MILKRUN",
-          "summary": "Woolworths scrambling to get back online and claw some customers back from the Coles monopoly. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 14:59:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -102,18 +126,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990972",
-          "url": "https://www.ozbargain.com.au/node/990972",
-          "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
-          "summary": "Super One More Jump Super One More Jump is a hand-crafted, frantic, one touch arcade platformer. From the studio that brought you Death Squared. Super One More Jump is a hand-crafted intense … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 12:21:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990966",
           "url": "https://www.ozbargain.com.au/node/990966",
           "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
@@ -143,18 +155,6 @@
           "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
           "summary": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150. Pick up two and make … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 10:58:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990946",
-          "url": "https://www.ozbargain.com.au/node/990946",
-          "title": "Makita DUB184RT 18V Brushless Blower + Battery Kit $285 Delivered @ Sydney Tools",
-          "summary": "Was looking for a hikoki leaf blower. Stumbled on this. Edit: Some say cant Price beat at bunnings (Villawood always works for me), I have price beat before…. guess roll the dice on which … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 09:15:43 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
