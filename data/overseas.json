@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-29T09:10:27.825Z",
+  "generatedAt": "2026-12-29T11:10:28.115Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/991019",
-          "url": "https://www.ozbargain.com.au/node/991019",
-          "title": "Spend $150 Save 15%, $200 Save 20%, $250 Save 25% - Online Only @ Supercheap Auto",
-          "summary": "Supercheap Auto are dipping their toes into the Spend & Save pool but online only. Discount automatically applied to the cart. Shipping extra or free for click & collect. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 19:03:30 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991029",
+          "url": "https://www.ozbargain.com.au/node/991029",
+          "title": "Keji Pens, Exercise Book, Highlighters, Sharpener, Eraser, Pencil Case $0.10 Each + Del ($0 C&C/In-Store/OnePass) @ Officeworks",
+          "summary": "Officeworks Back to School Sale Keji Ballpoint Pens 1mm Assorted 10 Pack - $0.10 Keji A4 55gsm 8mm Ruled Exercise Book 48 Page - $0.10 Keji 9x7\" 55gsm 8mm Ruled Exercise Book 48 Page - … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 21:50:58 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991026",
+          "url": "https://www.ozbargain.com.au/node/991026",
+          "title": "Bose SoundLink Flex Portable Bluetooth Speaker (2nd Gen, Black) $119 (RRP $249.95) Delivered @ Amazon AU",
+          "summary": "black colour only. It's been a few years since last time this price. Soundlink Plus is $257 at TGG with pay less button. guess it's … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 21:20:44 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991025",
+          "url": "https://www.ozbargain.com.au/node/991025",
+          "title": "Pay with PayPal for US$14 off US$140 Spend @ AliExpress",
+          "summary": "As part of the upcoming AliExpress sale on the 1st is the return of the PayPal discount that's applied automatically at checkout. This stacks with coupon codes and cashback. The discount has a … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 20:50:20 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991023",
+          "url": "https://www.ozbargain.com.au/node/991023",
+          "title": "NutriBullet 1200W Turbo Ultimate Pack $84 via Pay Less Button + Delivery / C&C @ The Good Guys",
+          "summary": "good price for 1200w Key Features Portable blender with 1200 Watt peak power Up to 900ml capacity for smoothies and shakes Rapid extractor blade breaks down ice, skins and nuts Handled tumbler … ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 19:57:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -21,7 +57,7 @@
           "externalId": "https://www.ozbargain.com.au/node/991017",
           "url": "https://www.ozbargain.com.au/node/991017",
           "title": "[Switch 2] Star Fox $69 (RRP $99.95) Delivered @ Amazon AU",
-          "summary": "Starfox for Switch 2 Decent price Game lives on the game cart ]]>",
+          "summary": "Starfox for Switch 2. Decent price. Game lives on the game cart. User ne-us mentions there's a free demo available on the eshop that you can try before committing. ]]>",
           "publishedAt": "Tue, 29 Dec 2026 17:39:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -69,7 +105,7 @@
           "externalId": "https://www.ozbargain.com.au/node/991011",
           "url": "https://www.ozbargain.com.au/node/991011",
           "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $27 off $215, $39 off $319, $55 off $449 Spend (in USD) @ AliExpress",
-          "summary": "Kicking off from January 1st at 7pm is the next proper AliExpress sale. Expect to see upsized cashback and the rest. Each coupon code is limited to one use per account. The minimum spend excludes … ]]>",
+          "summary": "Kicking off from January 1st at 7pm is the next proper AliExpress sale. Expect to see upsized cashback. This stacks with the US$14 off US$140 Spend with PayPal discount Each coupon code is limited … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 16:48:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -126,35 +162,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/990966",
-          "url": "https://www.ozbargain.com.au/node/990966",
-          "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
-          "summary": "Amazon AU has the officially licensed 8BitDo Retro 87 Mechanical Keyboard – Xbox Edition for $134.95 delivered in the Boxing Day sale (listed RRP $229.95). Sold and shipped by Amazon AU; in stock … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 11:59:52 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/990965",
           "url": "https://www.ozbargain.com.au/node/990965",
-          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 Delivered (Was $220) @ Coles Mobile",
+          "title": "Coles Mobile 365-Day Prepaid Mobile Plan: 4G 175GB $149 (Was $220) Delivered @ Coles Mobile",
           "summary": "Coles Mobile 175GB 365 Day Prepaid Plan $149 (Was $220) – eSIM Available Pretty decent deal from Coles Mobile, works out to just $12.42 a month with around 14.6GB of data per month if you spread … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 11:59:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990955",
-          "url": "https://www.ozbargain.com.au/node/990955",
-          "title": "LEGO Star Wars Imperial Lambda-Class Shuttle 75459 $149.99 (RRP $249.99) + Delivery ($0 C&C) @ AG LEGO Certified Stores",
-          "summary": "A part of their LEGO Boxing Day Sales. Effective 40% off RRP. Lowest ever according to price trackers. I’ve been waiting for a decent sale for this set to get it under $150. Pick up two and make … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 10:58:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[SA] Free Public Transport for SA Senior Card Holders, Free 14-Day Off-Peak Public Transport for Interstate Senior Card Holders",
           "summary": "See original post by bargainsgrabber It appears that this DID become a thing after all. (South Australia) From 1 July 2022, Seniors Card members can travel free on bus, train and trams at all … ]]>",
           "publishedAt": "Tue, 05 Jul 2022 00:48:30 +1000",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990919",
-          "url": "https://www.ozbargain.com.au/node/990919",
-          "title": "Dwarf Lab Dwarf Mini Smart Telescope $538.84 Delivered @ DWARF LAB via Amazon AU",
-          "summary": "Cool little telescope lower than Black Friday pricing. Amazon page doesn't mention it's a Boxing day deal Features: 【Pocket Size & Ultra-Lightweight】Weighing only 840g … ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 22:23:24 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
