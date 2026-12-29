@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-29T14:25:04.117Z",
+  "generatedAt": "2026-12-29T15:10:26.914Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991042",
+          "url": "https://www.ozbargain.com.au/node/991042",
+          "title": "Dungeon Crawler Carl: Dungeon Crawler Carl, Book 1 Kindle $1.49 /+ Audible $3.69 @ Amazon AU",
+          "summary": "This title has lots of positive feedback when other kindles and audibles are posted, so I took a stab at this cheap price. Description from Kindle: The apocalypse will be televised! You know … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 00:45:55 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991029",
           "url": "https://www.ozbargain.com.au/node/991029",
@@ -167,18 +179,6 @@
           "title": "Billabong Greyman Backpack in Black $33.00 (70% Off) + $9.95 Delivery ($0 Gold/Platinum Member / $99 Order) @ MYER",
           "summary": "According to below Billabong official website, it is 29L. https://www.billabong.com.au/products/greyman-backpack-24d65… Description Fabrication: 100% Polyester Lining: Polyester Extra Info: … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 12:46:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990966",
-          "url": "https://www.ozbargain.com.au/node/990966",
-          "title": "8BitDo Retro 87 Wireless Mechanical Keyboard (Xbox Edition) $134.95 Delivered @ Amazon AU",
-          "summary": "Amazon AU has the officially licensed 8BitDo Retro 87 Mechanical Keyboard – Xbox Edition for $134.95 delivered in the Boxing Day sale (listed RRP $229.95). Sold and shipped by Amazon AU; in stock … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 11:59:52 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
