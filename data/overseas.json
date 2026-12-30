@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-30T15:10:26.055Z",
+  "generatedAt": "2026-12-30T17:10:29.161Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991161",
+          "url": "https://www.ozbargain.com.au/node/991161",
+          "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-5cc2b4fdaa2d4c… ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 02:04:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991158",
           "url": "https://www.ozbargain.com.au/node/991158",
@@ -191,18 +203,6 @@
           "title": "Lenovo LOQ 15.6\" Core i5 16/512GB 5060 Gaming Laptop $1597 + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
           "summary": "Haven't seen many deals on 5060 gaming laptops. Good brand, decent specs, good retailer. Sub $1600 price tag ]]>",
           "publishedAt": "Wed, 30 Dec 2026 12:07:32 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991067",
-          "url": "https://www.ozbargain.com.au/node/991067",
-          "title": "Ride On UTV 4WD 24V $187.50 C&C from Limited Stores Only @ Supercheap Auto",
-          "summary": "Part of the Spend $250 & Save 25% promotion (https://www.ozbargain.com.au/node/991019). Limited locations, pickup only. Not sure if online only. The listing details are sparse but it has 4 … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 11:26:31 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/daytona-500-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/daytona-500-sweepstakes.html",
+          "title": "Daytona 500 Sweepstakes",
+          "summary": "Feel the roar of race day by entering the Daytona 500 Sweepstakes, featuring 1 total prize for NASCAR fans! PRIZES: […] The post Daytona 500 Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 16:00:17 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/eatingwell-grocery-grab-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/eatingwell-grocery-grab-sweepstakes.html",
+          "title": "EatingWell “Grocery Grab” Sweepstakes",
+          "summary": "Picture filling your cart with absolutely anything you want, that could be your reality with a $25,000 grocery win. GOOD LUCK! 🎉🛒 The post EatingWell “Grocery Grab” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 15:00:05 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/red-stripe-beer-for-a-year-sweepstakes-4.html",
           "url": "https://www.freebieshark.com/2026/12/red-stripe-beer-for-a-year-sweepstakes-4.html",
           "title": "Red Stripe “Beer For A Year” Sweepstakes",
@@ -746,36 +770,27 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/td-boston-celtics-new-year-sweepstakes-select-states.html",
-          "url": "https://www.freebieshark.com/2026/12/td-boston-celtics-new-year-sweepstakes-select-states.html",
-          "title": "TD “Boston Celtics New Year” Sweepstakes (Select States)",
-          "summary": "Courtside at a Celtics game with pre-game warmup access could be your New Year gift, enter for your shot at this once-in-a-season experience! GOOD LUCK! 🎉🏀 The post TD “Boston Celtics New Year” Sweepstakes (Select States) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 02:18:55 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/oreilly-auto-parts-slime-free-set-of-tires-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/oreilly-auto-parts-slime-free-set-of-tires-sweepstakes.html",
-          "title": "O’Reilly Auto Parts/Slime “Free Set of Tires” Sweepstakes",
-          "summary": "A $1,800 tire and Slime prize package could be yours before the new year! GOOD LUCK! 🎉🚗 The post O’Reilly Auto Parts/Slime “Free Set of Tires” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 00:00:51 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+          "title": "Another Crab's Treasure (Epic Games) Giveaway",
+          "summary": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+          "publishedAt": "2026-12-30 11:04:30",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "$29.99",
+            "platforms": "PC, Epic Games Store"
+          }
+        },
         {
           "externalId": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
           "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
@@ -789,21 +804,6 @@
             "source": "gamerpower",
             "worth": "$19.99",
             "platforms": "PC, GOG"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-          "title": "The Survivalists (Epic Games) Giveaway",
-          "summary": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
-          "publishedAt": "2026-12-29 11:06:57",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$24.99",
-            "platforms": "PC, Epic Games Store"
           }
         },
         {
