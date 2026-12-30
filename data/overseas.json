@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-30T11:29:37.902Z",
+  "generatedAt": "2026-12-30T13:10:39.197Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991146",
+          "url": "https://www.ozbargain.com.au/node/991146",
+          "title": "BANDAI Model Kits 20% off (In-Store Only) @ HobbyCo",
+          "summary": "HobbyCo has 20% off all Bandai model kits (items require assembly) in store only. Offer Details: Discount off RRP. Items already discounted 20% or more are not further reduced. In-store only at QVB, … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 22:47:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991142",
+          "url": "https://www.ozbargain.com.au/node/991142",
+          "title": "Pencil Case, Ruler, Glue Stick $0.05 Each, School Polo $1.50 (In-Store Only) @ BIG W",
+          "summary": "BIG W Back to School Sale In-Store only for now, since the website is still down. Pencil Case - $0.05 30cm Ruler - $0.05 15cm Ruler - $0.05 Glue Sticks 35g 2 Pack - $0.05 Short Sleeves School Polo … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 21:55:34 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991123",
           "url": "https://www.ozbargain.com.au/node/991123",
@@ -33,7 +57,7 @@
           "externalId": "https://www.ozbargain.com.au/node/991118",
           "url": "https://www.ozbargain.com.au/node/991118",
           "title": "AGL Energy Customers: nbn 100/20 or 500/50 $59/Month for 6 Months (New & Existing Moving Customers) @ AGL",
-          "summary": "Thought it was a pretty good price, needed to jump ship from my Amaysim $50 expiring soon 100/20 for nbn FTTN, FTTC and FTTB. 500/50 for nbn FTTP and HFC and homes changing from FTTN/FTTC to … ]]>",
+          "summary": "Thought it was a pretty good price, needed to jump ship from my Amaysim $50 expiring soon 100/20 for nbn FTTN, FTTC and FTTB. 500/50 for nbn FTTP, HFC and homes changing from FTTN/FTTC to FTTP. … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 18:39:12 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -42,11 +66,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991107",
-          "url": "https://www.ozbargain.com.au/node/991107",
-          "title": "Samsung Galaxy S26 Ultra 256GB for $1,404.90 Delivered @ Samsung NAB Goodies",
-          "summary": "S26 Ultra 256GB for $1404.90 with an eligible Nab credit or debit card at checkout! Apply following discounts on Sale price of $1609.70 Coupon 1 - 5% New Account Purchase discount Automatic during … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 17:21:19 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991113",
+          "url": "https://www.ozbargain.com.au/node/991113",
+          "title": "[SA] Free Public Transport (NYE 5pm to NYD 6am, BBL Cricket 3:30pm) @ Adelaide Metro",
+          "summary": "31/12/26 from 5pm to 01/01/27 6.00 AM All public transport Free For BBL match goers , free transport starts at 330. Whether you're heading to the beachside fireworks or partying it up in the … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 17:31:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -71,6 +95,18 @@
           "title": "10% off Ultimate Everyone (Incl. Variable), Kids, Thank You, Restaurant Choice, Uber & Uber Eats Gift Cards @ Coles",
           "summary": "Credit to GCDB. Next week’s Coles gift card deal will see 10% off Ultimate Everyone, Kids, Thank You, Restaurant Choice and Uber & Uber Eats gift cards, starting Wednesday 6 January. Includes … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 16:00:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991095",
+          "url": "https://www.ozbargain.com.au/node/991095",
+          "title": "Anko Set of 5 Kitchen Utensils $.50, Vegetable peeler with Catcher $.25 + More Clearance Items @ Target",
+          "summary": "Lots of good deals at Target. They're doing a big clearance on men's, women's, kids and baby clothing (mostly winter, but some of it is summer appropriate). Target baby clothes are … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 15:38:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -162,6 +198,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991067",
+          "url": "https://www.ozbargain.com.au/node/991067",
+          "title": "Ride On UTV 4WD 24V $187.50 C&C from Limited Stores Only @ Supercheap Auto",
+          "summary": "Part of the Spend $250 & Save 25% promotion (https://www.ozbargain.com.au/node/991019). Limited locations, pickup only. Not sure if online only. The listing details are sparse but it has 4 … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 11:26:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991063",
           "url": "https://www.ozbargain.com.au/node/991063",
           "title": "Inflatable Light Up Santa $10 (RRP $40), Bricks Ocean Life Advent Calendar $5 (RRP $15) + Delivery ($0 C&C/In-Store) @ BCF",
@@ -186,59 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991052",
-          "url": "https://www.ozbargain.com.au/node/991052",
-          "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
-          "summary": "10packs of 6% 196 Suntory are $31.50 after cashback. Pay with Apple Pay using a card linked to your ShopBack account. The linked card should come from Westpac / St George, Bank of Melbourne, Bank … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 07:51:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991050",
           "url": "https://www.ozbargain.com.au/node/991050",
           "title": "Men's Suit Jackets / Trousers $39.20 + $10 Delivery ($0 with $75 Order) @ Oxford Shop",
           "summary": "Found a link to this in a past deal, seems it’s back on sale. Very limited sizes available, requires a bit of searching. Trousers are also available cheaper here ]]>",
           "publishedAt": "Wed, 30 Dec 2026 06:35:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991046",
-          "url": "https://www.ozbargain.com.au/node/991046",
-          "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
-          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-bc05c0fbe89a44… ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 02:02:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991045",
-          "url": "https://www.ozbargain.com.au/node/991045",
-          "title": "Logitech G RS50 System for Xbox/PC $598 + Delivery ($0 C&C/In-Store) @ EB Games",
-          "summary": "ATL AFAIK, keep in mind Logitech doesn't include pedals. This is the full kit (not just the base). Delivery is around ~$40 for me, first post in years so idk if i did everything right. Hope it … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 01:40:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991042",
-          "url": "https://www.ozbargain.com.au/node/991042",
-          "title": "[eBook] Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
-          "summary": "This title has lots of positive feedback when other kindles and audibles are posted, so I took a stab at this cheap price. Description from Kindle: The apocalypse will be televised! You know … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 00:45:55 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -250,6 +250,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://lowendbox.com/blog/howd-we-do-on-our-2026-predictions-and-a-fresh-batch-for-2027/",
+          "url": "https://lowendbox.com/blog/howd-we-do-on-our-2026-predictions-and-a-fresh-batch-for-2027/",
+          "title": "How’d We Do On Our 2026 Predictions? And a Fresh Batch for 2027!",
+          "summary": "It's that time of year! Last year I broke out my crystal ball and peer out to see what would come in 2026. Let's see how I did, and take a look into the future. The post How’d We Do On Our 2026 Predictions? And a Fresh Batch for 2027! appeared first on LowEndBox . ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 12:00:53 +0000",
+          "kindHint": "deal",
+          "categoryHint": "vps",
+          "raw": {
+            "source": "lowendbox"
+          }
+        },
         {
           "externalId": "https://lowendbox.com/blog/so-did-your-ram-price-prediction-come-true/",
           "url": "https://lowendbox.com/blog/so-did-your-ram-price-prediction-come-true/",
@@ -477,24 +489,24 @@
           "raw": {
             "source": "lowendbox"
           }
-        },
-        {
-          "externalId": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
-          "url": "https://lowendbox.com/blog/we-cannot-slow-down-interview-with-matt-russell-ceo-of-cloudlinux-about-the-hosting-industry-and-its-future/",
-          "title": "“We Cannot Slow Down”: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future",
-          "summary": "We were lucky to grab a few minutes with Matt Russell, CEO of CloudLinux. You might recall our interview with Igor Seletskiy a few years ago. Now we have an update on where this important company thinks the hosting market is at, where it's going, and how they are evolving. This is a fireside chat with a huge player in the hosting world. Enjoy! The post “We Cannot Slow Down”: Interview with Matt Russell, CEO of CloudLinux, About the Hosting Industry and Its Future appeared first on LowEndBox . ]]>",
-          "publishedAt": "Fri, 11 Dec 2026 12:00:57 +0000",
-          "kindHint": "deal",
-          "categoryHint": "vps",
-          "raw": {
-            "source": "lowendbox"
-          }
         }
       ]
     },
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/french-bee-airlines-10-amour-years-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/french-bee-airlines-10-amour-years-sweepstakes.html",
+          "title": "French Bee Airlines “10 Amour Years” Sweepstakes",
+          "summary": "One grand prize winner will score a Premium cabin flight to Paris or Tahiti plus a four-night hotel stay. GOOD LUCK! 🎉✈️ The post French Bee Airlines “10 Amour Years” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 13:00:05 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/unreal-snacks-home-for-the-holidays-instagram-giveaway.html",
           "url": "https://www.freebieshark.com/2026/12/unreal-snacks-home-for-the-holidays-instagram-giveaway.html",
@@ -753,18 +765,6 @@
           "title": "Topgolf Cash App “Block Party Challenge” Sweepstakes",
           "summary": "One lucky winner will score $5,000 cash via Cash App. GOOD LUCK! 🎉💰 The post Topgolf Cash App “Block Party Challenge” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 28 Dec 2026 23:00:26 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/the-biggest-sales-of-the-year-the-best-days-to-shop-4.html",
-          "url": "https://www.freebieshark.com/2026/12/the-biggest-sales-of-the-year-the-best-days-to-shop-4.html",
-          "title": "The Biggest Sales of The Year – The Best Days to Shop!",
-          "summary": "When you know the biggest sales of the year, you know the best days to shop. This is the information […] The post The Biggest Sales of The Year – The Best Days to Shop! appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 22:30:27 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
