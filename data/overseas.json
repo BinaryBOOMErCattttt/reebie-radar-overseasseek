@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-30T05:10:23.418Z",
+  "generatedAt": "2026-12-30T07:10:43.817Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991107",
+          "url": "https://www.ozbargain.com.au/node/991107",
+          "title": "Samsung Galaxy S26 Ultra 256GB for $1,404.90 Delivered @ Samsung NAB Goodies",
+          "summary": "S26 Ultra 256GB for $1404.90 with an eligible Nab credit or debit card at checkout! Apply following discounts on Sale price of $1609.70 Coupon 1 - 5% New Account Purchase discount Automatic during … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 17:21:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991101",
+          "url": "https://www.ozbargain.com.au/node/991101",
+          "title": "Boost Mobile $300 Prepaid SIM Card Starter Pack $238 @ Cellpoint ($226.10 Price Beat @ Officeworks)",
+          "summary": "Found Boost starter pack on sales at Cellpoint. Got it for $226.10 after price beat at Officeworks (walk-in), easy and quick transaction. Sim card expiry is 05 May 2028. Not sure when the sales at … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 16:53:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991097",
+          "url": "https://www.ozbargain.com.au/node/991097",
+          "title": "10% off Ultimate Everyone (Incl. Variable), Kids, Thank You, Restaurant Choice, Uber & Uber Eats Gift Cards @ Coles",
+          "summary": "Credit to GCDB. Next week’s Coles gift card deal will see 10% off Ultimate Everyone, Kids, Thank You, Restaurant Choice and Uber & Uber Eats gift cards, starting Wednesday 6 January. Includes … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 16:00:04 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991095",
+          "url": "https://www.ozbargain.com.au/node/991095",
+          "title": "Five Kitchen Utensils for 50c, Discounted Kitchen Items, Clearance Clothing, Christmas Items and More @ Target",
+          "summary": "Lots of good deals at Target. They're doing a big clearance on men's, women's, kids and baby clothing (mostly winter, but some of it is summer appropriate). Target baby clothes are … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 15:38:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991088",
           "url": "https://www.ozbargain.com.au/node/991088",
@@ -23,18 +71,6 @@
           "title": "Samsung Galaxy S25 512GB $899 (RRP $1599) Delivered @ Amazon AU",
           "summary": "Happy New Year Eve to you all! It should be ATL and beat other retailers. I ordered the 512GB version with same-day delivery. Fingers crossed it's a genuine 512GB! Order now and regret … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 13:09:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991079",
-          "url": "https://www.ozbargain.com.au/node/991079",
-          "title": "[PC, Steam] Humble Choice Dec - DOOM: The Dark Ages (Battle.net), Echo Point Nova, Neva, Cuisineer + More $11.18 @ Humble Bundle",
-          "summary": "Humble Bundle has launched a New Year's promotion dropping the regular $20.95 AUD/month regional price of Humble Choice (December 2026) down to $11.18 AUD for a single month with coupon code … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 13:00:46 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -102,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991067",
-          "url": "https://www.ozbargain.com.au/node/991067",
-          "title": "Ride On UTV 4WD 24V $187.50 C&C from Limited Stores Only @ Supercheap Auto",
-          "summary": "Part of the Spend $250 & Save 25% promotion (https://www.ozbargain.com.au/node/991019). Limited locations, pickup only. Not sure if online only. The listing details are sparse but it has 4 … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 11:26:31 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991063",
           "url": "https://www.ozbargain.com.au/node/991063",
           "title": "Inflatable Light Up Santa $10 (RRP $40), Bricks Ocean Life Advent Calendar $5 (RRP $15) + Delivery ($0 C&C/In-Store) @ BCF",
@@ -143,18 +167,6 @@
           "title": "Liquorland 20% Cashback ($40 Cap) + 10% Apple Pay Bonus Cashback ($25 Cap) @ ShopBack",
           "summary": "10packs of 6% 196 Suntory are $31.50 after cashback. Pay with Apple Pay using a card linked to your ShopBack account. The linked card should come from Westpac / St George, Bank of Melbourne, Bank … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 07:51:02 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991050",
-          "url": "https://www.ozbargain.com.au/node/991050",
-          "title": "Men's Suit Jackets / Trousers $39.20 + $10 Delivery ($0 with $75 Order) @ Oxford Shop",
-          "summary": "Found a link to this in a past deal, seems it’s back on sale. Very limited sizes available, requires a bit of searching. Trousers are also available cheaper here ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 06:35:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Pay with PayPal for US$14 off US$140 Spend @ AliExpress",
           "summary": "As part of the upcoming AliExpress sale on the 1st is the return of the PayPal discount that's applied automatically at checkout. This stacks with coupon codes and cashback. The discount has a … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 20:50:20 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991023",
-          "url": "https://www.ozbargain.com.au/node/991023",
-          "title": "NutriBullet 1200W Turbo Ultimate Pack $84 via Pay Less Button + Delivery ($0 C&C) @ The Good Guys",
-          "summary": "good price for 1200w Key Features Portable blender with 1200 Watt peak power Up to 900ml capacity for smoothies and shakes Rapid extractor blade breaks down ice, skins and nuts Handled tumbler … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 19:57:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
