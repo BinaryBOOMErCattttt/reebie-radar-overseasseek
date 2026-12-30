@@ -1,16 +1,28 @@
 {
-  "generatedAt": "2026-12-29T23:10:22.523Z",
+  "generatedAt": "2026-12-30T01:10:25.873Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.ozbargain.com.au/node/991056",
-          "url": "https://www.ozbargain.com.au/node/991056",
-          "title": "UA 195 Basketball Orange $5 @Rebel",
-          "summary": "This deal was posted yesterday but I think Rebel removed the page or OOS. I searched the same basketball and looks like they posted a new link. It's still $5, available for CC ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 09:50:18 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991063",
+          "url": "https://www.ozbargain.com.au/node/991063",
+          "title": "Inflatable Light Up Santa $10 (RRP $40), Bricks Ocean Life Advent Calendar $5 (RRP $15) + Delivery ($0 C&C/In-Store) @ BCF",
+          "summary": "A couple of good deals if you are wanting to get some items for next year or just want to build the animals from the advent calendar. Santa is 210cm high with built-in lighting and requires 240v. … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 10:47:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991058",
+          "url": "https://www.ozbargain.com.au/node/991058",
+          "title": "[CommBank Yello] Joy Pass Free Movie After Watching 7 Hours Prime Video (Activation Required) @ Amazon",
+          "summary": "I jumped onto Amazon this morning and saw a Commbank JoyPass ad, it states if you are a Commbank member and Amazon you can earn a free Movie by watching 7 hours of PRIME and all you had to do is … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 10:11:54 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -44,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991042",
           "url": "https://www.ozbargain.com.au/node/991042",
-          "title": "Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
+          "title": "[eBook] Dungeon Crawler Carl (Book 1) Kindle $1.49, Audible $3.69 @ Amazon AU",
           "summary": "This title has lots of positive feedback when other kindles and audibles are posted, so I took a stab at this cheap price. Description from Kindle: The apocalypse will be televised! You know … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 00:45:55 +1100",
           "kindHint": "deal",
@@ -80,8 +92,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991028",
           "url": "https://www.ozbargain.com.au/node/991028",
-          "title": "Philips Hue Akari LED Down Light $59 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings | Delivered @ Amazon AU",
-          "summary": "Down to the same price as the Garnea (white ambiance) and possibly ATL with the exception of this one time clearance back in 2024. Amazon link: https://www.amazon.com.au/dp/B09GFPXNJH EDIT: OW have … ]]>",
+          "title": "Philips Hue Akari LED Down Light $59 + Delivery ($0 C&C/In-Store/OnePass) @ Bunnings | Delivered @ Amazon AU (OOS)",
+          "summary": "Down to the same price as the Garnea (white ambiance) and possibly ATL with the exception of this one time clearance back in 2024. Amazon link - Out of Stock EDIT: OW have price matched, before … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 21:47:41 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -162,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991012",
+          "url": "https://www.ozbargain.com.au/node/991012",
+          "title": "Under Armour 195 Basketball $5 + Shipping ($0 Click & Collect) @ Rebel",
+          "summary": "Sizes 5, 6 and 7 available. Seems to be stock in most stores. Available in store only. ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 17:07:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991011",
           "url": "https://www.ozbargain.com.au/node/991011",
           "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $27 off $215, $39 off $319, $55 off $449 Spend (in USD) @ AliExpress",
@@ -198,47 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/990999",
+          "url": "https://www.ozbargain.com.au/node/990999",
+          "title": "Free Delivery (min $35 Spend) @ MILKRUN",
+          "summary": "Woolworths scrambling to get back online and claw some customers back from the Coles monopoly. ]]>",
+          "publishedAt": "Tue, 29 Dec 2026 14:59:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/990995",
           "url": "https://www.ozbargain.com.au/node/990995",
           "title": "Duolingo Super 12mth Plan: Individual EGP£289.99 (~A$9.10) @ Duolingo (VPN Req)",
           "summary": "Repost of this deal from last year. Can confirm that it's working this year as well (mine expired today). Steps: Activate a VPN and connect to Egypt (I used UrbanVPN myself which is … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 14:40:10 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990988",
-          "url": "https://www.ozbargain.com.au/node/990988",
-          "title": "[Switch] Limbo $1.75 @ Nintendo eShop",
-          "summary": "Uncertain of his sister's fate, a boy enters Limbo. Limbo is an award-winning indie adventure, critically acclaimed for its captivating puzzle design and immersive sound and visuals. Its dark, … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 14:02:54 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990974",
-          "url": "https://www.ozbargain.com.au/node/990974",
-          "title": "Billabong Greyman Backpack in Black $33.00 (70% Off) + $9.95 Delivery ($0 Gold/Platinum Member / $99 Order) @ MYER",
-          "summary": "According to below Billabong official website, it is 29L. https://www.billabong.com.au/products/greyman-backpack-24d65… Description Fabrication: 100% Polyester Lining: Polyester Extra Info: … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 12:46:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990972",
-          "url": "https://www.ozbargain.com.au/node/990972",
-          "title": "[Switch] Death Squared $2.24, Super One More Jump $1.50 @ Nintendo eShop",
-          "summary": "Super One More Jump Super One More Jump is a hand-crafted, frantic, one touch arcade platformer. From the studio that brought you Death Squared. Super One More Jump is a hand-crafted intense … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 12:21:19 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/melissa-doug-december-sweepstakes-5-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/melissa-doug-december-sweepstakes-5-winners.html",
+          "title": "Melissa & Doug “December” Sweepstakes (5 Winners)",
+          "summary": "Winter gifting just got a boost with a chance to win a $200 Melissa & Doug e-gift card! GOOD LUCK! 🎉🎮 The post Melissa & Doug “December” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 00:00:24 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
@@ -753,18 +765,6 @@
           "title": "Harney & Sons “December” Sweepstakes (9 Winners)",
           "summary": "Nine Harney & Sons teas plus a $90 gift card could be yours in this cozy end-of-year giveaway. GOOD LUCK! 🎉☕ The post Harney & Sons “December” Sweepstakes (9 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Mon, 28 Dec 2026 22:00:18 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-sharkys-top-10-deals-56.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-sharkys-top-10-deals-56.html",
-          "title": "Amazon: Sharky’s Top 10 Deals",
-          "summary": "Amazon is definitely Sharky’s go-to for everything from laundry soap to board games, kitchen storage to summer clothing, and unique […] The post Amazon: Sharky’s Top 10 Deals appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Mon, 28 Dec 2026 21:30:49 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
@@ -1029,21 +1029,6 @@
             "source": "gamerpower",
             "worth": "$2.99",
             "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
-          "url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
-          "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
-          "summary": "Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you're trapped in the passenger seat. The playtest ends December 31.",
-          "publishedAt": "2026-12-21 22:20:21",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "N/A",
-            "platforms": "PC, Steam"
           }
         },
         {
@@ -1374,6 +1359,21 @@
             "source": "gamerpower",
             "worth": "$29.99",
             "platforms": "PC, DRM-Free"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
+          "title": "Warframe Igaro Syandana and Ice Colour Picker Pack Key Giveaway",
+          "summary": "Claim your free Warframe Igaro Syandana and Ice Colour Picker Pack Key via Alienware Arena!",
+          "publishedAt": "2026-09-23 13:46:52",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6ab4108cdb221.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
           }
         }
       ]
