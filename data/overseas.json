@@ -1,10 +1,82 @@
 {
-  "generatedAt": "2026-12-30T01:10:25.873Z",
+  "generatedAt": "2026-12-30T02:32:25.737Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991078",
+          "url": "https://www.ozbargain.com.au/node/991078",
+          "title": "[Pre Order] Samsung 75\" Mini LED M1EH 4K TV + 27\" Odyssey Gaming Monitor $640.73 (with Trade-in) + $49 Delivery @ Samsung Edu",
+          "summary": "Samsung Mini LED for around $700 delivered with a free monitor. Make sure to select the $50 trade in for an old tv. You get a free computer monitor too. To purchase you need a Samsung Education … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 12:55:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991077",
+          "url": "https://www.ozbargain.com.au/node/991077",
+          "title": "Apple Music: 224% Cashback (Was 90%) – $14.99 Individual Plan, Approx. $15.54 Profit @ ShopBack",
+          "summary": "ShopBack has upsized its Apple Music membership cashback from 90% to 224% until 11:59pm on 31 December 2026. Individual plan example: Subscription: $14.99/month Estimated cashback (excluding GST): … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 12:47:30 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/854499",
+          "url": "https://www.ozbargain.com.au/node/854499",
+          "title": "Free Timber Cutting Service with Timber Purchased (in-Store Only) @ Bunnings",
+          "summary": "Just in case people didn't know about this. If you buy large timber at a Bunnings, you can have it cut at least once for free. As much as I would love to own a track saw, this service has meant … ]]>",
+          "publishedAt": "Wed, 03 Jul 2024 11:33:32 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/913330",
+          "url": "https://www.ozbargain.com.au/node/913330",
+          "title": "Westacre Dairy Tasty Cheese Block 1kg $8.79 (Was $9.49) @ ALDI",
+          "summary": "Whilst reading the Weekly Times I saw this article and realised ALDI have dropped their price again. Whilst not as low as last years it’s still a good deal. Personally I buy it above $10/kg and … ]]>",
+          "publishedAt": "Wed, 02 Jul 2025 11:24:09 +1000",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991070",
+          "url": "https://www.ozbargain.com.au/node/991070",
+          "title": "Lenovo LOQ 15.6\" Core i5 16/512GB 5060 Gaming Laptop $1597 + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
+          "summary": "Haven't seen many deals on 5060 gaming laptops. Good brand, decent specs, good retailer. Sub $1600 price tag ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 12:07:32 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991067",
+          "url": "https://www.ozbargain.com.au/node/991067",
+          "title": "Ride On UTV 4WD 24V $187.50 C&C from Limited Stores Only @ Supercheap Auto",
+          "summary": "Part of the Spend $250 & Save 25% promotion (https://www.ozbargain.com.au/node/991019). Limited locations, pickup only. Not sure if online only. The listing details are sparse but it has 4 … ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 11:26:31 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991063",
           "url": "https://www.ozbargain.com.au/node/991063",
@@ -66,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991032",
-          "url": "https://www.ozbargain.com.au/node/991032",
-          "title": "Jetstar: Domestic O/W from SYD-Avalon $59, Gold Coast-Dunedin $179, MEL-Singapore $205 @ Beat That Flight",
-          "summary": "Jetstar's After Christmas Sale ends tomorrow night! I've put together the full list of 125 advertised fares and travel date windows across 79 routes. ALso see the Virgin Australia sale … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 21:58:59 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991029",
           "url": "https://www.ozbargain.com.au/node/991029",
           "title": "Keji Pens, Exercise Book, Highlighters, Sharpener, Eraser, Pencil Case $0.10 Each + Del ($0 C&C/In-Store/OnePass) @ Officeworks",
@@ -119,18 +179,6 @@
           "title": "NutriBullet 1200W Turbo Ultimate Pack $84 via Pay Less Button + Delivery ($0 C&C) @ The Good Guys",
           "summary": "good price for 1200w Key Features Portable blender with 1200 Watt peak power Up to 900ml capacity for smoothies and shakes Rapid extractor blade breaks down ice, skins and nuts Handled tumbler … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 19:57:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991019",
-          "url": "https://www.ozbargain.com.au/node/991019",
-          "title": "Spend $150 & Save 15%, Spend $200 & Save 20%, Spend $250 & Save 25% + Delivery ($0 C&C) @ Supercheap Auto (Online Only)",
-          "summary": "Supercheap Auto are dipping their toes into the Spend & Save pool but online only. Discount automatically applied to the cart. Shipping extra or free for click & collect. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 19:03:30 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "$2 off $15, $4 off $30, $8 off $65, $15 off $120, $27 off $215, $39 off $319, $55 off $449 Spend (in USD) @ AliExpress",
           "summary": "Kicking off from January 1st at 7pm is the next proper AliExpress sale. Expect to see upsized cashback. This stacks with the US$14 off US$140 Spend with PayPal discount Each coupon code is limited … ]]>",
           "publishedAt": "Tue, 29 Dec 2026 16:48:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991009",
-          "url": "https://www.ozbargain.com.au/node/991009",
-          "title": "[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store",
-          "summary": "Hi everyone. I am the developer of PhotoWoven, and I work on it alone. PhotoWoven shows the photos and videos from your iPhone and from your own storage in one timeline. It can also save iPhone … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 16:34:25 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991000",
-          "url": "https://www.ozbargain.com.au/node/991000",
-          "title": "Logitech G515 Lightspeed TKL Wireless Gaming Keyboard, Black/White $125 (RRP $269) Delivered @ Amazon AU",
-          "summary": "Was $135 at Amazon on 18 Dec, so a bit less again now. Mwave wants $189 for the same one and PLE is at $219. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 15:06:42 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990999",
-          "url": "https://www.ozbargain.com.au/node/990999",
-          "title": "Free Delivery (min $35 Spend) @ MILKRUN",
-          "summary": "Woolworths scrambling to get back online and claw some customers back from the Coles monopoly. ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 14:59:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/990995",
-          "url": "https://www.ozbargain.com.au/node/990995",
-          "title": "Duolingo Super 12mth Plan: Individual EGP£289.99 (~A$9.10) @ Duolingo (VPN Req)",
-          "summary": "Repost of this deal from last year. Can confirm that it's working this year as well (mine expired today). Steps: Activate a VPN and connect to Egypt (I used UrbanVPN myself which is … ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 14:40:10 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
