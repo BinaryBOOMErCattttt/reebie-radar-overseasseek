@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-31T01:10:21.882Z",
+  "generatedAt": "2026-12-31T03:10:27.355Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/991195",
+          "url": "https://www.ozbargain.com.au/node/991195",
+          "title": "HP OmniDesk Slim Desktop: Intel i7-14700, 16GB RAM, 256GB SSD, Win 11 Home $699 Delivered @ HP eBay",
+          "summary": "Good deal for a brand new HP Slim Desktop PC, delivered. Intel 14700 CPU with 20 cores, 28 threads; 16GB DDR5 5600Mhz RAM; 256GB SSD hard drive. Integrated graphics, Wifi, keyboard and mouse … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 12:57:03 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/942688",
           "url": "https://www.ozbargain.com.au/node/942688",
           "title": "[AAMI] $10 Cashback on One Minimum $50 Spend Per Month at JB Hi-Fi (Eligibility & Activation Required) @ AAMI Driver Rewards",
           "summary": "New month Same set of offers Dec’25 Offer - https://www.ozbargain.com.au/node/937778 For eligible drivers in the AAMI Driver Rewards Program Noteworthy Jan’26 Cashback offers : JB Hi-Fi : $10 … ]]>",
           "publishedAt": "Thu, 01 Jan 2026 12:00:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991186",
+          "url": "https://www.ozbargain.com.au/node/991186",
+          "title": "Sony Α7r VI Full-Frame High-Resolution Camera + Bonus 240GB CEA-G Series CFexpress Type A Memory Card $6767 Delivered @ Sony AU",
+          "summary": "Note that they price match George’s camera for $5604 and the bonus cfe card is still added for the best deal for a7r6 Also $500 cashback at sony ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 11:57:28 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -198,47 +222,23 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991103",
+          "url": "https://www.ozbargain.com.au/node/991103",
+          "title": "Anko Pizza Maker $37 (Was $149) (In-Store) @ Kmart",
+          "summary": "Anko Pizza maker reduced heavily from $149 after Boxing Day. 2000Watt fits up to 12\" pizza. Claims 400deg C max temp. ]]>",
+          "publishedAt": "Wed, 30 Dec 2026 17:05:25 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991101",
           "url": "https://www.ozbargain.com.au/node/991101",
           "title": "Boost Mobile $300 Prepaid SIM Card Starter Pack $238 @ Cellpoint ($226.10 Price Beat @ Officeworks)",
           "summary": "Found Boost starter pack on sales at Cellpoint. Got it for $226.10 after price beat at Officeworks (walk-in), easy and quick transaction. Sim card expiry is 05 May 2028. Not sure when the sales at … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 16:53:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991097",
-          "url": "https://www.ozbargain.com.au/node/991097",
-          "title": "10% off Ultimate Everyone (Incl. Variable), Kids, Thank You, Restaurant Choice, Uber & Uber Eats Gift Cards @ Coles",
-          "summary": "Credit to GCDB. Next week’s Coles gift card deal will see 10% off Ultimate Everyone, Kids, Thank You, Restaurant Choice and Uber & Uber Eats gift cards, starting Wednesday 6 January. Includes … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 16:00:04 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991095",
-          "url": "https://www.ozbargain.com.au/node/991095",
-          "title": "Anko Set of 5 Kitchen Utensils $.50, Vegetable peeler with Catcher $.25 + More Clearance Items @ Target",
-          "summary": "Lots of good deals at Target. They're doing a big clearance on men's, women's, kids and baby clothing (mostly winter, but some of it is summer appropriate). Target baby clothes are … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 15:38:41 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991088",
-          "url": "https://www.ozbargain.com.au/node/991088",
-          "title": "Ubiquiti Unifi Dream Wall All in One Internet Gateway $549 + Delivery ($0 to Metro Areas/ C&C/ in-Store) @ Scorptec",
-          "summary": "Very cheap-Ubiquiti UniFi Dream Wall, WiFi 6, 1x 2.5Gbe WAN Port, 4x Gigabit PoE Ports, 4x Gigabit PoE+ Ports, 4x Gigabit PoE++ Ports, 1x Gigabit Port, 1x SFP+ Port, 1x 512GB MicroSD Card, 4.7inch … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 14:24:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
