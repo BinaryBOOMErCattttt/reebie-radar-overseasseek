@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-31T09:10:28.566Z",
+  "generatedAt": "2026-12-31T11:10:25.106Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991238",
+          "url": "https://www.ozbargain.com.au/node/991238",
+          "title": "[Prime] HPM Standard 6 Outlet Powerboard Black $5.85 Delivered @ Amazon AU",
+          "summary": "I think I am just the power board guy at this point. ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 21:51:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991236",
+          "url": "https://www.ozbargain.com.au/node/991236",
+          "title": "Free KFC Kwench (Minimum $10 Spend in App) @ KFC",
+          "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. https://kfcau-web.app.link/e/hju9cUaEo8b Terms and conditions: 1 … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991226",
           "url": "https://www.ozbargain.com.au/node/991226",
@@ -45,7 +69,7 @@
           "externalId": "https://www.ozbargain.com.au/node/991211",
           "url": "https://www.ozbargain.com.au/node/991211",
           "title": "Xiaomi Smart Band 11 Active $34.50 + $9.90 Delivery ($0 with $69 Spend) @ Xiaomi AU",
-          "summary": "Specifications • Display: 1.47-inch TFT colour screen (320 × 172), 60Hz refresh rate, 2.5D curved cover glass, up to 450 nits peak brightness. • Build & Colours: 43.5 × 25.8 × 10.2 mm; … ]]>",
+          "summary": "EDIT: Use Code: APP10 $10 Off, once per account, if going through the Mi Store App. Thanks to @jaydee4 for that tip. Specifications • Display: 1.47-inch TFT colour screen (320 × 172), 60Hz … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 15:40:25 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -128,8 +152,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991173",
           "url": "https://www.ozbargain.com.au/node/991173",
-          "title": "All-Access Digital $90/Year @ The Guardian",
-          "summary": "All-access digital $90/year $90/year for the first year, then $250/year* Far fewer asks for support Ad-free reading on all your devices Unlimited access to the premium Guardian app … ]]>",
+          "title": "All-Access Digital Newspaper Subscription $90 First Year (Ongoing $250/Year) @ The Guardian",
+          "summary": "All-access digital $90 for the first year, then $250/year* Far fewer asks for support Ad-free reading on all your devices Unlimited access to the premium Guardian app Exclusive … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 09:25:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -215,30 +239,6 @@
           "title": "[Apple Pay, Bank] 7% Cashback on $100 (OOS), 6% Cashback on $5, $50, $150, $200 & $500 ShopBack Super Swap Gift Cards @ ShopBack",
           "summary": "4% ($100) or 3% ($5, $50, $150, $200 & $500) upsized cashback + 3% bonus cashback, must be paid in full through Apple Pay with your linked eligible Westpac, St.George, Bank of Melbourne or BankSA … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 00:05:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991152",
-          "url": "https://www.ozbargain.com.au/node/991152",
-          "title": "30% off Activities (Min 2 People, Online Booking Only) @ Funlab (Strike, Holey Moley, Archie Brothers, Hijinx Hotel)",
-          "summary": "That weird week where nobody knows what day it is just got cheaper. Use code BOXINGDAY30 for 30% off activities at Strike, Holey Moley, Archie Brothers and Hijinx Hotel 🎳 Bowling, mini golf, … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:59:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991150",
-          "url": "https://www.ozbargain.com.au/node/991150",
-          "title": "[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store",
-          "summary": "Hi all, I'm the developer of Decadio, based in Germany. It's a music party game. A song plays and you place it on your timeline: before 1985, or somewhere between 1985 and 1992? Then you … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:45:36 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
