@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-31T07:10:49.687Z",
+  "generatedAt": "2026-12-31T08:52:50.692Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991226",
+          "url": "https://www.ozbargain.com.au/node/991226",
+          "title": "[PC, Steam] Just Cause 3 $3.44 @ Steam",
+          "summary": "The Mediterranean republic of Medici is suffering under the brutal control of General Di Ravello, a dictator with an insatiable appetite for power. Enter Rico Rodriguez, a man on a mission to … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 18:35:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991216",
+          "url": "https://www.ozbargain.com.au/node/991216",
+          "title": "[PC, Steam] Thunder Wolves $2.24 @ Steam",
+          "summary": "Thunder Wolves is an arcade helicopter combat shooter, you play as a mercenary helicopter pilot (\"Wolf One\" / Max) fighting global threats with over-the-top 1980s/90s action-movie … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 16:37:35 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991213",
           "url": "https://www.ozbargain.com.au/node/991213",
@@ -44,8 +68,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991207",
           "url": "https://www.ozbargain.com.au/node/991207",
-          "title": "Changi Transit Voucher on Again 1 Sep 2026-31 Mar 2027: SGD10 One Way or SGD20 Return Transit @ Changi Airport",
-          "summary": "Fly SG with transit through Changi and get voucher for SGD10 (one way transit) or SGD20 (return transit). Valid 1 Sep 2026 to 31 March 2027. … ]]>",
+          "title": "Changi Transit Voucher on Again 1 Sep 2026-31 Mar 2027: SGD10 One Way or SGD20 Return Transit @ Changi Airport (new URL)",
+          "summary": "Fly SG with transit through Changi and get voucher for SGD10 (one way transit) or SGD20 (return transit). Valid 1 Sep 2026 to 31 March 2027. Details (this link replaces old problem … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 14:53:35 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -71,18 +95,6 @@
           "title": "Anko Highlighters, Sharpener, Pencil Case, Pens, Exercise Book $0.10 Each + Delivery ($0 C&C/In-Store/OnePass) @ Kmart & Target",
           "summary": "Kmart Back to School Sale 4 Pack Highlighters - $0.10 2 Pack 2 Hole Sharpener - $0.10 Name Pencil Case - Small, Assorted - $0.10 10 Pack Ballpoint Pens - $0.10 64 Page 9x7in. Exercise Book - … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 12:12:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/942688",
-          "url": "https://www.ozbargain.com.au/node/942688",
-          "title": "[AAMI] $10 Cashback on One Minimum $50 Spend Per Month at JB Hi-Fi (Eligibility & Activation Required) @ AAMI Driver Rewards",
-          "summary": "New month Same set of offers Dec’25 Offer - https://www.ozbargain.com.au/node/937778 For eligible drivers in the AAMI Driver Rewards Program Noteworthy Jan’26 Cashback offers : JB Hi-Fi : $10 … ]]>",
-          "publishedAt": "Thu, 01 Jan 2026 12:00:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,18 +215,6 @@
           "title": "[Apple Pay, Bank] 7% Cashback on $100 (OOS), 6% Cashback on $5, $50, $150, $200 & $500 ShopBack Super Swap Gift Cards @ ShopBack",
           "summary": "4% ($100) or 3% ($5, $50, $150, $200 & $500) upsized cashback + 3% bonus cashback, must be paid in full through Apple Pay with your linked eligible Westpac, St.George, Bank of Melbourne or BankSA … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 00:05:36 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991152",
-          "url": "https://www.ozbargain.com.au/node/991152",
-          "title": "30% off Activities (Min 2 People, Online Booking Only) @ Funlab (Strike, Holey Moley, Archie Brothers, Hijinx Hotel)",
-          "summary": "That weird week where nobody knows what day it is just got cheaper. Use code BOXINGDAY30 for 30% off activities at Strike, Holey Moley, Archie Brothers and Hijinx Hotel 🎳 Bowling, mini golf, … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:59:08 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
