@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-31T19:10:21.702Z",
+  "generatedAt": "2026-12-31T21:10:17.015Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991251",
+          "url": "https://www.ozbargain.com.au/node/991251",
+          "title": "Teen Wolf (1985) - Free to Stream with Ads @ YouTube Movies & TV Channel",
+          "summary": "After sitting on the shelf for some time, Teen Wolf was released on the heels of the hugely successful Back to the Future in an attempt to cash in on the huge popularity of star Michael J. Fox. Teen … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 06:23:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991246",
           "url": "https://www.ozbargain.com.au/node/991246",
@@ -47,18 +59,6 @@
           "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
           "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. https://kfcau-web.app.link/e/hju9cUaEo8b Terms and conditions: 1 … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991230",
-          "url": "https://www.ozbargain.com.au/node/991230",
-          "title": "Starter Box Subscription $199 + $2.49 Fees Delivered + Free Tomahawk Steak & Free Protein for Life @ Our Cow (New Subscribers)",
-          "summary": "Was looking into a few meat subscription services and came across what seems like a pretty decent deal with Our Cow. Currently offering a free Tomahawk steak with your first subscription box and … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 19:32:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/regal-cinemas-heroes-unite-prize-pack-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/regal-cinemas-heroes-unite-prize-pack-sweepstakes.html",
+          "title": "Regal Cinemas “Heroes Unite Prize Pack” Sweepstakes",
+          "summary": "Up for grabs: a signed Marvel Avengers Doomsday poster and Hot Topic collectibles worth over $684! Enter now for your shot. GOOD LUCK! 🎉✨ The post Regal Cinemas “Heroes Unite Prize Pack” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 21:00:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/49ers-x-toyota-brock-on-the-clock-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/49ers-x-toyota-brock-on-the-clock-sweepstakes.html",
+          "title": "49ers x Toyota “Brock on the Clock” Sweepstakes",
+          "summary": "FreebieSharkers, your shot at a one-of-a-kind Brock Purdy doll and storybook set is here, enter now for your chance to win! GOOD LUCK! 🎉🏈 The post 49ers x Toyota “Brock on the Clock” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 20:00:46 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/valvoline-winter-visa-gift-card-sweepstakes-6-winners.html",
           "url": "https://www.freebieshark.com/2026/12/valvoline-winter-visa-gift-card-sweepstakes-6-winners.html",
           "title": "Valvoline “Winter Visa Gift Card” Sweepstakes (6 Winners)",
@@ -741,30 +765,6 @@
           "title": "LEGO Store: FREE Tropical Parrot Make & Take (January 10)",
           "summary": "Score a FREE LEGO Tropical Parrot build for ages 6+ at participating LEGO Stores on January 10 from 12-2pm, while supplies last 🦜 The post LEGO Store: FREE Tropical Parrot Make & Take (January 10) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 30 Dec 2026 17:16:10 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/deschutes-brewery-patiofyre-sweepstakes-3-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/deschutes-brewery-patiofyre-sweepstakes-3-winners.html",
-          "title": "Deschutes Brewery “Patiofyre” Sweepstakes (3 Winners)",
-          "summary": "Keep the good times going long after sunset with the Deschutes Brewery “Patiofyre” Sweepstakes, where three winners will each score […] The post Deschutes Brewery “Patiofyre” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 17:00:29 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/daytona-500-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/daytona-500-sweepstakes.html",
-          "title": "Daytona 500 Sweepstakes",
-          "summary": "Feel the roar of race day by entering the Daytona 500 Sweepstakes, featuring 1 total prize for NASCAR fans! PRIZES: […] The post Daytona 500 Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 16:00:17 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
