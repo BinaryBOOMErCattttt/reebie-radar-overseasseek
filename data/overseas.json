@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2026-12-31T15:10:22.593Z",
+  "generatedAt": "2026-12-31T17:10:25.408Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991246",
+          "url": "https://www.ozbargain.com.au/node/991246",
+          "title": "[Android, Epic] Free - Mark of the Deep @ Epic Games",
+          "summary": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 02:18:52 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991245",
+          "url": "https://www.ozbargain.com.au/node/991245",
+          "title": "[PC, Epic] Free - PAYDAY 3 @ Epic Games",
+          "summary": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-8962863aee2f4e… ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 02:04:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991244",
           "url": "https://www.ozbargain.com.au/node/991244",
@@ -23,18 +47,6 @@
           "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
           "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. https://kfcau-web.app.link/e/hju9cUaEo8b Terms and conditions: 1 … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991230",
-          "url": "https://www.ozbargain.com.au/node/991230",
-          "title": "Starter Box Subscription $199 + $2.49 Fees Delivered + Free Tomahawk Steak & Free Protein for Life @ Our Cow (New Subscribers)",
-          "summary": "Was looking into a few meat subscription services and came across what seems like a pretty decent deal with Our Cow. Currently offering a free Tomahawk steak with your first subscription box and … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 19:32:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,18 +227,6 @@
           "title": "[PC, Steam] Yakuza Kiwami $2.49 @ Steam",
           "summary": "Great game for a great price. Other titles in the series are also on sale. ]]>",
           "publishedAt": "Thu, 31 Dec 2026 11:25:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991176",
-          "url": "https://www.ozbargain.com.au/node/991176",
-          "title": "Join Webull, Get 1 Qantas Point Per A$1 on Eligible Deposits & Share Transfers (Hold until 31/3/2027, Min A$10000, Max 25k Pts)",
-          "summary": "Earn up to 25,000 bonus Qantas Points: Deposit and transfer existing shares from external brokers OR make additional cash deposits of A$10,000 or more to earn 1 Qantas Point per A$1 on eligible … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 09:59:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/wise-big-game-sweepstakes-10-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/wise-big-game-sweepstakes-10-winners.html",
+          "title": "Wise “Big Game” Sweepstakes (10 Winners)",
+          "summary": "Your shot at a PS5, a 55-inch 4K TV, and a full gaming bundle starts now, 10 winners will score big! GOOD LUCK! 🎉🎮 The post Wise “Big Game” Sweepstakes (10 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 16:00:05 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/bud-light-super-bowl-lxi-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2026/12/bud-light-super-bowl-lxi-sweepstakes.html",
+          "title": "Bud Light “Super Bowl LXI” Sweepstakes",
+          "summary": "Winter just got more exciting with a shot at Super Bowl LXI tickets, hotel, and $2,000 to spend! GOOD LUCK! 🎉🏈 The post Bud Light “Super Bowl LXI” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 15:00:25 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/possible-free-blue-buffalo-health-bars-chatterbox-kit.html",
           "url": "https://www.freebieshark.com/2026/12/possible-free-blue-buffalo-health-bars-chatterbox-kit.html",
           "title": "Possible FREE Blue Buffalo Health Bars Chatterbox Kit",
@@ -746,30 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/melissa-doug-december-sweepstakes-5-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/melissa-doug-december-sweepstakes-5-winners.html",
-          "title": "Melissa & Doug “December” Sweepstakes (5 Winners)",
-          "summary": "Winter gifting just got a boost with a chance to win a $200 Melissa & Doug e-gift card! GOOD LUCK! 🎉🎮 The post Melissa & Doug “December” Sweepstakes (5 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 00:00:24 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/crayola-teachers-lounge-makeover-sweepstakes.html",
-          "title": "Crayola “Teachers’ Lounge Makeover” Sweepstakes",
-          "summary": "One lucky classroom community could score a full teachers’ lounge makeover with $5,000 in goodies. GOOD LUCK! 🎉✨ The post Crayola “Teachers’ Lounge Makeover” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Tue, 29 Dec 2026 23:00:49 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -777,14 +777,14 @@
       "sourceId": "rss-overseas",
       "items": [
         {
-          "externalId": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-          "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-          "title": "Another Crab's Treasure (Epic Games) Giveaway",
-          "summary": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
-          "publishedAt": "2026-12-30 11:04:30",
+          "externalId": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+          "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+          "title": "PAYDAY 3 (Epic Games) Giveaway",
+          "summary": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+          "publishedAt": "2026-12-31 11:06:14",
           "kindHint": "freebie",
           "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
           "raw": {
             "source": "gamerpower",
             "worth": "$29.99",
