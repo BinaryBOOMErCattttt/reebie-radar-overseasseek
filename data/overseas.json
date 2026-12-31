@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-31T21:10:17.015Z",
+  "generatedAt": "2026-12-31T23:03:11.745Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991254",
+          "url": "https://www.ozbargain.com.au/node/991254",
+          "title": "NBN 25/10 @ $38.99 for 6M, 500/50 @ $57.99 for 6M, new customers, eero 7 option (18M minimum) @ ARCTEL",
+          "summary": "Thought we would enter the NY with the best NBN prices on offer once again! NBN 25/10 @ $38.99 for 6M, then $51.99 (still the cheapest price) on-going! NBN 500/50 @ $57.99 for 6M, then $84.99 (also … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 07:56:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991251",
           "url": "https://www.ozbargain.com.au/node/991251",
@@ -57,8 +69,32 @@
           "externalId": "https://www.ozbargain.com.au/node/991236",
           "url": "https://www.ozbargain.com.au/node/991236",
           "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
-          "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. https://kfcau-web.app.link/e/hju9cUaEo8b Terms and conditions: 1 … ]]>",
+          "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991235",
+          "url": "https://www.ozbargain.com.au/node/991235",
+          "title": "[iOS] FormClub Workout Tracker – Free Lifetime Ad Removal (Normally $2.99, First 1,000) @ Apple App Store",
+          "summary": "Hi OzBargain, Fardin here. I’m the Melbourne developer behind FormClub. OZBFORM removes ads permanently for free (normally $2.99) for the first 1,000 Australian Apple accounts that haven’t made … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 20:50:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991230",
+          "url": "https://www.ozbargain.com.au/node/991230",
+          "title": "Starter Box Subscription $199 + $2.49 Fees Delivered + Free Tomahawk Steak & Free Protein for Life @ Our Cow (New Subscribers)",
+          "summary": "Was looking into a few meat subscription services and came across what seems like a pretty decent deal with Our Cow. Currently offering a free Tomahawk steak with your first subscription box and … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 19:32:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "[AAMI] $10 Cashback on One Minimum $50 Spend Per Month at JB Hi-Fi (Eligibility & Activation Required) @ AAMI Driver Rewards",
           "summary": "New month Same set of offers Dec’25 Offer - https://www.ozbargain.com.au/node/937778 For eligible drivers in the AAMI Driver Rewards Program Noteworthy Jan’26 Cashback offers : JB Hi-Fi : $10 … ]]>",
           "publishedAt": "Thu, 01 Jan 2026 12:00:49 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991186",
-          "url": "https://www.ozbargain.com.au/node/991186",
-          "title": "Sony Α7r VI Full-Frame High-Resolution Camera + Bonus 240GB CEA-G Series CFexpress Type A Memory Card $6767 Delivered @ Sony AU",
-          "summary": "Note that they price match George’s camera for $5604 and the bonus cfe card is still added for the best deal for a7r6 Also $500 cashback at sony ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 11:57:28 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991185",
-          "url": "https://www.ozbargain.com.au/node/991185",
-          "title": "LEGO Spring Festival Auspicious Pixiu Under Fortune Tree 80122 $79, LEGO Spring Festival Voyage 80123 $119 Delivered @ Kmart",
-          "summary": "New sets of spring festival Legos are now available at Kmart. RRP for 80122 is $109.99 and 80123 is $149.99 at Lego. ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 11:44:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991183",
-          "url": "https://www.ozbargain.com.au/node/991183",
-          "title": "[PC, Steam] Yakuza Kiwami $2.49 @ Steam",
-          "summary": "Great game for a great price. Other titles in the series are also on sale. ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 11:25:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/happy-new-year-from-freebieshark-16.html",
+          "url": "https://www.freebieshark.com/2026/12/happy-new-year-from-freebieshark-16.html",
+          "title": "Happy New Year from FreebieShark!",
+          "summary": "Well, 2026 is officially behind us, and 2027 is here! I want to take a moment to say THANK YOU […] The post Happy New Year from FreebieShark! appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 22:00:17 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/something-i-need-something-i-want-22.html",
+          "url": "https://www.freebieshark.com/2026/12/something-i-need-something-i-want-22.html",
+          "title": "Something I Need, Something I Want",
+          "summary": "Welcome to Something I Need, Something I Want! Here, you’ll find awesome deals on items you probably NEED around your […] The post Something I Need, Something I Want appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 21:30:02 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/regal-cinemas-heroes-unite-prize-pack-sweepstakes.html",
           "url": "https://www.freebieshark.com/2026/12/regal-cinemas-heroes-unite-prize-pack-sweepstakes.html",
           "title": "Regal Cinemas “Heroes Unite Prize Pack” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "Marriott Bonvoy “Celine Dion” Sweepstakes (3 Winners)",
           "summary": "3 winners will score a Paris concert experience with Celine Dion and a hotel stay fit for a star. GOOD LUCK! 🎉🎶 The post Marriott Bonvoy “Celine Dion” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 30 Dec 2026 18:00:47 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/target-free-beverage-frother-wellness-samples-more-january-9.html",
-          "url": "https://www.freebieshark.com/2026/12/target-free-beverage-frother-wellness-samples-more-january-9.html",
-          "title": "Target: FREE Beverage Frother, Wellness Samples + More (January 9)",
-          "summary": "Target is hosting a wellness event on January 9 at select stores with a free beverage frother, take-home samples, and a protein snack giveaway 🥤 The post Target: FREE Beverage Frother, Wellness Samples + More (January 9) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 17:16:13 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/lego-store-free-tropical-parrot-make-take-january-10.html",
-          "url": "https://www.freebieshark.com/2026/12/lego-store-free-tropical-parrot-make-take-january-10.html",
-          "title": "LEGO Store: FREE Tropical Parrot Make & Take (January 10)",
-          "summary": "Score a FREE LEGO Tropical Parrot build for ages 6+ at participating LEGO Stores on January 10 from 12-2pm, while supplies last 🦜 The post LEGO Store: FREE Tropical Parrot Make & Take (January 10) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 17:16:10 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
