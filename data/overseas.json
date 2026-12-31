@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:40:01.432Z",
+  "generatedAt": "2026-12-31T19:10:21.702Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -47,6 +47,18 @@
           "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
           "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. https://kfcau-web.app.link/e/hju9cUaEo8b Terms and conditions: 1 … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991230",
+          "url": "https://www.ozbargain.com.au/node/991230",
+          "title": "Starter Box Subscription $199 + $2.49 Fees Delivered + Free Tomahawk Steak & Free Protein for Life @ Our Cow (New Subscribers)",
+          "summary": "Was looking into a few meat subscription services and came across what seems like a pretty decent deal with Our Cow. Currently offering a free Tomahawk steak with your first subscription box and … ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 19:32:29 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "[PC, Steam] Yakuza Kiwami $2.49 @ Steam",
           "summary": "Great game for a great price. Other titles in the series are also on sale. ]]>",
           "publishedAt": "Thu, 31 Dec 2026 11:25:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991166",
-          "url": "https://www.ozbargain.com.au/node/991166",
-          "title": "JBL PartyBox 130 Portable Party Speaker $345 (RRP $599.95) Delivered @ Amazon AU",
-          "summary": "Options: same price at GG and Use Payless button for $335 - tnx @Harsh Deep $329 at costco membership required - tnx @martyroz The JBL PartyBox 130 is the newer model, while the JBL PartyBox Club … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 07:48:59 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2026/12/valvoline-winter-visa-gift-card-sweepstakes-6-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/valvoline-winter-visa-gift-card-sweepstakes-6-winners.html",
+          "title": "Valvoline “Winter Visa Gift Card” Sweepstakes (6 Winners)",
+          "summary": "A $500 Visa gift card could be yours in this winter giveaway from Valvoline Instant Oil Change, with 6 winners total. GOOD LUCK! 🎉💳 The post Valvoline “Winter Visa Gift Card” Sweepstakes (6 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 19:00:47 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/walgreens-free-8x10-photo-print.html",
+          "url": "https://www.freebieshark.com/2026/12/walgreens-free-8x10-photo-print.html",
+          "title": "Walgreens: FREE 8×10 Photo Print",
+          "summary": "Grab a FREE 8x10 photo print at Walgreens with code CONFETTI and free store pickup, now through January 2 📸 The post Walgreens: FREE 8×10 Photo Print appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 18:30:41 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2026/12/tabanero-national-hot-sauce-day-sweepstakes-2203-winners.html",
+          "url": "https://www.freebieshark.com/2026/12/tabanero-national-hot-sauce-day-sweepstakes-2203-winners.html",
+          "title": "Tabañero “National Hot Sauce Day” Sweepstakes (2,203 Winners)",
+          "summary": "OVER 2,200 winners will score free Tabañero hot sauce, merch, and more, enter now for your shot at the Golden Ticket! GOOD LUCK! 🎉🔥 The post Tabañero “National Hot Sauce Day” Sweepstakes (2,203 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 18:00:02 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2026/12/valpak-puppy-bowl-sweepstakes-50-winners.html",
           "url": "https://www.freebieshark.com/2026/12/valpak-puppy-bowl-sweepstakes-50-winners.html",
           "title": "Valpak “Puppy Bowl” Sweepstakes (50 Winners)",
@@ -729,42 +765,6 @@
           "title": "Daytona 500 Sweepstakes",
           "summary": "Feel the roar of race day by entering the Daytona 500 Sweepstakes, featuring 1 total prize for NASCAR fans! PRIZES: […] The post Daytona 500 Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 30 Dec 2026 16:00:17 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/eatingwell-grocery-grab-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/eatingwell-grocery-grab-sweepstakes.html",
-          "title": "EatingWell “Grocery Grab” Sweepstakes",
-          "summary": "Picture filling your cart with absolutely anything you want, that could be your reality with a $25,000 grocery win. GOOD LUCK! 🎉🛒 The post EatingWell “Grocery Grab” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 15:00:05 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/red-stripe-beer-for-a-year-sweepstakes-4.html",
-          "url": "https://www.freebieshark.com/2026/12/red-stripe-beer-for-a-year-sweepstakes-4.html",
-          "title": "Red Stripe “Beer For A Year” Sweepstakes",
-          "summary": "Cheers to the Red Stripe “Beer For A Year” Sweepstakes and your chance to enjoy free beer for a whole […] The post Red Stripe “Beer For A Year” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 14:00:14 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/french-bee-airlines-10-amour-years-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/french-bee-airlines-10-amour-years-sweepstakes.html",
-          "title": "French Bee Airlines “10 Amour Years” Sweepstakes",
-          "summary": "One grand prize winner will score a Premium cabin flight to Paris or Tahiti plus a four-night hotel stay. GOOD LUCK! 🎉✈️ The post French Bee Airlines “10 Amour Years” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 13:00:05 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
