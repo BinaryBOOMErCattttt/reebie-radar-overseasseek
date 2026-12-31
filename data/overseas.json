@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-31T00:49:45.661Z",
+  "generatedAt": "2026-12-31T01:10:21.882Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/942688",
+          "url": "https://www.ozbargain.com.au/node/942688",
+          "title": "[AAMI] $10 Cashback on One Minimum $50 Spend Per Month at JB Hi-Fi (Eligibility & Activation Required) @ AAMI Driver Rewards",
+          "summary": "New month Same set of offers Dec’25 Offer - https://www.ozbargain.com.au/node/937778 For eligible drivers in the AAMI Driver Rewards Program Noteworthy Jan’26 Cashback offers : JB Hi-Fi : $10 … ]]>",
+          "publishedAt": "Thu, 01 Jan 2026 12:00:49 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991185",
+          "url": "https://www.ozbargain.com.au/node/991185",
+          "title": "LEGO Spring Festival Auspicious Pixiu Under Fortune Tree 80122 $79, LEGO Spring Festival Voyage 80123 $119 Delivered @ Kmart",
+          "summary": "New sets of spring festival Legos are now available at Kmart. RRP for 80122 is $109.99 and 80123 is $149.99 at Lego. ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 11:44:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991183",
+          "url": "https://www.ozbargain.com.au/node/991183",
+          "title": "[PC, Steam] Yakuza Kiwami $2.49 @ Steam",
+          "summary": "Great game for a great price. Other titles in the series are also on sale. ]]>",
+          "publishedAt": "Thu, 31 Dec 2026 11:25:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991173",
           "url": "https://www.ozbargain.com.au/node/991173",
@@ -20,7 +56,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991166",
           "url": "https://www.ozbargain.com.au/node/991166",
-          "title": "JBL PartyBox 130, Amp up the Energy with JBL Legendary Sound $345 (RRP $599.95) Delivered @ Amazon AU",
+          "title": "JBL PartyBox 130 Portable Party Speaker $345 (RRP $599.95) Delivered @ Amazon AU",
           "summary": "Options: same price at GG and Use Payless button for $335 - tnx @Harsh Deep $329 at costco membership required - tnx @martyroz The JBL PartyBox 130 is the newer model, while the JBL PartyBox Club … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 07:48:59 +1100",
           "kindHint": "deal",
@@ -56,8 +92,8 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991157",
           "url": "https://www.ozbargain.com.au/node/991157",
-          "title": "Austin Powers: International Man of Mystery Movie, Ready Player One (1080p) - Free to Watch with Ads @ YouTube",
-          "summary": "Unlike the SBS On Demand version, this one is available at 1080p so you can have a shagadelic good time with greater clarity. Austin Powers: International Man of Mystery Ready Player One ]]>",
+          "title": "Austin Powers: International Man of Mystery Movie - Free to Stream with Ads @ YouTube Movies & TV Channel",
+          "summary": "Unlike the SBS On Demand version, this one is available at 1080p so you can have a shagadelic good time with greater clarity. Austin Powers: International Man of Mystery Ready Player One Mod … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 01:06:31 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
@@ -90,18 +126,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991152",
-          "url": "https://www.ozbargain.com.au/node/991152",
-          "title": "30% off Activities (Min 2 People, Online Booking Only) @ Funlab (Strike, Holey Moley, Archie Brothers, Hijinx Hotel)",
-          "summary": "That weird week where nobody knows what day it is just got cheaper. Use code BOXINGDAY30 for 30% off activities at Strike, Holey Moley, Archie Brothers and Hijinx Hotel 🎳 Bowling, mini golf, … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:59:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991150",
           "url": "https://www.ozbargain.com.au/node/991150",
           "title": "[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store",
@@ -119,18 +143,6 @@
           "title": "[NSW] 20% off Bandai Model Kits (In-Store Only) @ Hobbyco (Membership Required)",
           "summary": "HobbyCo has 20% off all Bandai model kits (items require assembly) in store only. Offer Details: - Discount off RRP. Items already discounted 20% or more are not further reduced. - In-store only … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 22:47:19 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991142",
-          "url": "https://www.ozbargain.com.au/node/991142",
-          "title": "Pencil Case, Ruler, Glue Stick $0.05 Each, School Polo $1.50 (In-Store Only) @ BIG W",
-          "summary": "BIG W Back to School Sale In-Store only for now, since the website is still down. Pencil Case - $0.05 30cm Ruler - $0.05 15cm Ruler - $0.05 Glue Sticks 35g 2 Pack - $0.05 Short Sleeves School Polo … ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 21:55:34 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -179,18 +191,6 @@
           "title": "[SA] Free Public Transport (NYE 5pm to NYD 6am, BBL Cricket 3:30pm) @ Adelaide Metro",
           "summary": "31/12/26 from 5pm to 01/01/27 6.00 AM All public transport Free For BBL match goers , free transport starts at 330. Whether you're heading to the beachside fireworks or partying it up in the … ]]>",
           "publishedAt": "Wed, 30 Dec 2026 17:31:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991103",
-          "url": "https://www.ozbargain.com.au/node/991103",
-          "title": "Anko Pizza Maker $37 (Was $149) (In-Store) @ Kmart",
-          "summary": "Anko Pizza maker reduced heavily from $149 after Boxing Day. 2000Watt fits up to 12\" pizza. Claims 400deg C max temp. ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 17:05:25 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
