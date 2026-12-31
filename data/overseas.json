@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-31T23:03:11.745Z",
+  "generatedAt": "2026-12-31T23:10:28.904Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991264",
+          "url": "https://www.ozbargain.com.au/node/991264",
+          "title": "PicassoTiles 120-Piece Mini Diamond Magnetic Tile Set $15.50 Delivered @ Amazon AU",
+          "summary": "Hey guys, and a happy 2027 to you all! Not sure if this is a pricing error, but 3x Camels shows it's never been below $58. Enjoy, and have a wonderful year ahead :) Don't forget to use … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 10:00:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991254",
           "url": "https://www.ozbargain.com.au/node/991254",
@@ -227,18 +239,6 @@
           "title": "Anko Highlighters, Sharpener, Pencil Case, Pens, Exercise Book $0.10 Each + Delivery ($0 C&C/In-Store/OnePass) @ Kmart & Target",
           "summary": "Kmart Back to School Sale 4 Pack Highlighters - $0.10 2 Pack 2 Hole Sharpener - $0.10 Name Pencil Case - Small, Assorted - $0.10 10 Pack Ballpoint Pens - $0.10 64 Page 9x7in. Exercise Book - … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 12:12:37 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/942688",
-          "url": "https://www.ozbargain.com.au/node/942688",
-          "title": "[AAMI] $10 Cashback on One Minimum $50 Spend Per Month at JB Hi-Fi (Eligibility & Activation Required) @ AAMI Driver Rewards",
-          "summary": "New month Same set of offers Dec’25 Offer - https://www.ozbargain.com.au/node/937778 For eligible drivers in the AAMI Driver Rewards Program Noteworthy Jan’26 Cashback offers : JB Hi-Fi : $10 … ]]>",
-          "publishedAt": "Thu, 01 Jan 2026 12:00:49 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
