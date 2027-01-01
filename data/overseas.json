@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2027-01-01T14:22:00.719Z",
+  "generatedAt": "2027-01-01T15:10:19.807Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991332",
+          "url": "https://www.ozbargain.com.au/node/991332",
+          "title": "Free Standard Burger In-Store (Free Relish Membership Required) @ Grill'd",
+          "summary": "Navigate to the referrals section under your grill’d profile, and apply the code BTV-FESTIVAL or click this link T&C’s: Get a free Standard Burger via a single use coupon valid for dine in … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 01:34:02 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991328",
           "url": "https://www.ozbargain.com.au/node/991328",
@@ -23,18 +35,6 @@
           "title": "Gigabyte Aorus RTX 5090 AI BOX, 32GB - $11,999 Delivered ($1,000 off) ($0 NSW/QLD/VIC C&C) @ Scorptec",
           "summary": "On special: Gigabyte AORUS RTX 5090 AI BOX, 32GB [GV-N5090IXEB-32GD] for $11,999! Gigabyte AORUS RTX 5090 AI BOX (Clock: 2407 MHz), 32GB GDDR7 (28Gbps), PCI-E 5.0 x16, 3x DisplayPort 2.1, 1x HDMI … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 20:51:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991315",
-          "url": "https://www.ozbargain.com.au/node/991315",
-          "title": "ASUS ROG Strix OLED XG27AQWMG 27\" 1440p 280Hz 0.03ms Gaming Monitor $699 (Was $1199) + Delivery ($0 C&C/ in-Store) @ Centre Com",
-          "summary": "Oled go brrr. Finally back in stock but at 699 instead of 599. Still a pretty good deal for this level of monitor. ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 19:49:03 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2027/01/possible-free-oxiclean-odor-blasters-laundry-spray.html",
+          "url": "https://www.freebieshark.com/2027/01/possible-free-oxiclean-odor-blasters-laundry-spray.html",
+          "title": "Possible FREE OxiClean Odor Blasters Laundry Spray",
+          "summary": "You could get picked to try OxiClean Odor Blasters Laundry Odor & Stain Remover Spray for FREE 🧺 The post Possible FREE OxiClean Odor Blasters Laundry Spray appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 15:00:37 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/amazon-nutella-biscuits-only-5-20.html",
+          "url": "https://www.freebieshark.com/2027/01/amazon-nutella-biscuits-only-5-20.html",
+          "title": "Amazon: Nutella Biscuits – Only $5.20",
+          "summary": "Treat yourself to Nutella Biscuits for as low as $4.65 shipped on Amazon 🍫 The post Amazon: Nutella Biscuits – Only $5.20 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 14:15:23 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/simon-schuster-audio-winter-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/simon-schuster-audio-winter-sweepstakes.html",
+          "title": "Simon & Schuster Audio “Winter” Sweepstakes",
+          "summary": "1 winner will score 10 eAudio titles worth nearly $290 this winter. GOOD LUCK! 🎉🎧 The post Simon & Schuster Audio “Winter” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 14:00:46 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2027/01/macmillan-booked-for-the-new-year-sweepstakes-30-winners.html",
           "url": "https://www.freebieshark.com/2027/01/macmillan-booked-for-the-new-year-sweepstakes-30-winners.html",
           "title": "Macmillan “Booked for the New Year” Sweepstakes (30 Winners)",
@@ -729,42 +765,6 @@
           "title": "Harry Potter “Welcome to Hogwarts!” Sweepstakes (28 Winners)",
           "summary": "One lucky winner will score a magical Harry Potter plush bundle plus in-game rewards! GOOD LUCK! 🎉✨ The post Harry Potter “Welcome to Hogwarts!” Sweepstakes (28 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Wed, 30 Dec 2026 22:00:08 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-231.html",
-          "url": "https://www.freebieshark.com/2026/12/sharkys-top-five-crazy-amazon-finds-231.html",
-          "title": "Sharky’s Top Five Crazy Amazon Finds",
-          "summary": "Amazon is awesome! You can load up on diapers, cereal, Swiffer refills, and toothpaste. Add some new seasonal decor or […] The post Sharky’s Top Five Crazy Amazon Finds appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 21:30:53 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/williams-racing-sim-bundle-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/williams-racing-sim-bundle-sweepstakes.html",
-          "title": "Williams Racing “Sim Bundle” Sweepstakes",
-          "summary": "Rev up your setup with the Williams Racing “Sim Bundle” Sweepstakes featuring 1 grand prize winner who will score a […] The post Williams Racing “Sim Bundle” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 21:00:03 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/possible-free-arm-hammer-simply-saline-sport-nasal-mist.html",
-          "url": "https://www.freebieshark.com/2026/12/possible-free-arm-hammer-simply-saline-sport-nasal-mist.html",
-          "title": "Possible FREE Arm & Hammer Simply Saline Sport Nasal Mist",
-          "summary": "🤞 There's a possible FREE Arm & Hammer Simply Saline Sport Nasal Mist up for grabs, apply for a chance to try one! The post Possible FREE Arm & Hammer Simply Saline Sport Nasal Mist appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 20:00:25 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
