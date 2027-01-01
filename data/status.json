@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T09:10:22.902Z",
+  "generatedAt": "2027-01-01T11:10:42.493Z",
   "sources": [
     {
       "source": "ozbargain",
       "name": "Ozbargain",
       "ok": true,
       "count": 20,
-      "ms": 638
+      "ms": 501
     },
     {
       "source": "lowendbox",
@@ -20,14 +20,14 @@
       "name": "Freebieshark",
       "ok": true,
       "count": 23,
-      "ms": 1808
+      "ms": 1507
     },
     {
       "source": "gamerpower",
       "name": "GamerPower",
       "ok": true,
       "count": 40,
-      "ms": 475
+      "ms": 19751
     }
   ]
 }

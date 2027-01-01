@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2027-01-01T09:10:22.902Z",
+  "generatedAt": "2027-01-01T11:10:42.493Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991322",
+          "url": "https://www.ozbargain.com.au/node/991322",
+          "title": "Scanpan STS Stainless Steel 2 Piece Covered Saucepan Set, 16cm $119 (RRP $299) Delivered @ Amazon AU",
+          "summary": "This set seems to be at an all time low according to the camels. The STS has more ergonomic handles than the cheaper Impact series. Features: Sleek seamless impact bonded sandwich base … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 21:06:43 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991314",
+          "url": "https://www.ozbargain.com.au/node/991314",
+          "title": "HUAWEI Watch G6 46mm Smart Watch Grey US$138.82 (~A$214.69) with PayPal Pay Later AU Stock Delivered @ Lumixar Store AliExpress",
+          "summary": "Excellent price on this Huawei smart watch and beating the August Amazon/JB deal by a good amount. The colour grey is cheapest followed by green and black. This ships locally for faster delivery and … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 19:48:56 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991313",
           "url": "https://www.ozbargain.com.au/node/991313",
@@ -143,30 +167,6 @@
           "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
           "summary": "New year, same me. Happy New Year OzB family. Here’s a SHiFT code for 5 loot keys for Wonderlands and the Borderlands looter shooters: SFXT3-BXHSB-33TT3-3TTB3-ZJ6FX Redeem in-game or at … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 12:27:07 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991267",
-          "url": "https://www.ozbargain.com.au/node/991267",
-          "title": "Duracell 9V Coppertop Batteries 2pk $7, 4pk $12.99 + Delivery ($0 C&C/ in-Store/ OnePass) @ Bunnings Warehouse",
-          "summary": "Thanks to PriceHipster Duracell 9V 4pk $12.99 Happy New Year to All ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 10:57:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991263",
-          "url": "https://www.ozbargain.com.au/node/991263",
-          "title": "Open a Choice Youth & Eligible Savings Account, Deposit $50 (Youth Acc), within 15 Days, Get $50 @ Westpac",
-          "summary": "Identical deal to https://www.ozbargain.com.au/node/963421 which expired in Sep 2026, so repeating the text from there. Similar ongoing offer for 18+ account holders is … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 09:54:56 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
