@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2027-01-01T03:10:23.886Z",
+  "generatedAt": "2027-01-01T04:58:36.222Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991298",
+          "url": "https://www.ozbargain.com.au/node/991298",
+          "title": "BYD Atto 2 EV Dynamic $28,990, Premium $32,990 + On Road Costs @ BYD",
+          "summary": "Cheapest the BYD Atto 2 EV has been with a $3000 discount. Factory Bonus is deducted from the driveaway price at the time of purchase and is not redeemable for cash. ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 15:07:27 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991294",
+          "url": "https://www.ozbargain.com.au/node/991294",
+          "title": "[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
+          "summary": "New (official) all-time low for this game. Can be had for slightly cheaper at $24.70 AUD @ Gamivo (a grey market keyshop) with code DEALSGG at checkout - personally haven't had any issues with … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 14:32:14 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991293",
+          "url": "https://www.ozbargain.com.au/node/991293",
+          "title": "$20 off $50+ Spend for Adventure Club Members @ Anaconda",
+          "summary": "Targeted / account-based voucher — check your email (subject: \"haven’t seen you in a while\") or log in to see if it's attached to your Adventure Club account. Offer: $20 off next … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 14:23:50 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991282",
           "url": "https://www.ozbargain.com.au/node/991282",
@@ -198,47 +234,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991227",
-          "url": "https://www.ozbargain.com.au/node/991227",
-          "title": "Four Seasons - Lush Aloe Vera Lubricant 200ml $8 + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "Usually $9.5 on sale. This is the lowest yet to my knowledge. Good quality inexpensive Lube (Water based), in a convenient 200ml pump bottle. contains: Aloe Vera gel, purified water, glycerine, … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 18:35:45 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991226",
           "url": "https://www.ozbargain.com.au/node/991226",
           "title": "[PC, Steam] Just Cause 3 $3.44 @ Steam",
           "summary": "The Mediterranean republic of Medici is suffering under the brutal control of General Di Ravello, a dictator with an insatiable appetite for power. Enter Rico Rodriguez, a man on a mission to … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 18:35:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991216",
-          "url": "https://www.ozbargain.com.au/node/991216",
-          "title": "[PC, Steam] Thunder Wolves $2.24 @ Steam",
-          "summary": "Thunder Wolves is an arcade helicopter combat shooter, you play as a mercenary helicopter pilot (\"Wolf One\" / Max) fighting global threats with over-the-top 1980s/90s action-movie … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 16:37:35 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991213",
-          "url": "https://www.ozbargain.com.au/node/991213",
-          "title": "Lexar 128GB (2-Pack) Professional 1667x SDXC Memory Cards $151.82 Delivered @ Amazon US via AU",
-          "summary": "Effectively 256GB. Seems like good value compared to local pricing Get high-speed performance with UHS-II technology (U3) for a read transfer speed up to 250MB/s Captures high-quality images and … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 16:12:04 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
