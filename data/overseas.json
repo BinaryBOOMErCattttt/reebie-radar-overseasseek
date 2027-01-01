@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2027-01-01T15:10:19.807Z",
+  "generatedAt": "2027-01-01T17:10:20.742Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/942907",
+          "url": "https://www.ozbargain.com.au/node/942907",
+          "title": "SJÖSS 45W 2-Port USB C Fast Charger $19 (Was $25) + Delivery ($5 C&C under $50 Spend/ $0 in-Store) @ IKEA",
+          "summary": "Price reduced to $19. Seems to have good reviews. Use SJÖSS 45W USB-C charger to charge 2 devices simultaneously. Quick and efficient – at home or on the go. Suitable for phones, tablets and … ]]>",
+          "publishedAt": "Sat, 03 Jan 2026 03:04:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991332",
           "url": "https://www.ozbargain.com.au/node/991332",
@@ -227,18 +239,6 @@
           "title": "nbn 25/10 $38.99/M for 6-Months, 500/50 $57.99/M for 6-Months, eero 7 Router $0 After 18-Months (New Customers) @ Arctel",
           "summary": "Thought we would enter the NY with the best NBN prices on offer once again! NBN 25/10 @ $38.99 for 6M, then $51.99 (still the cheapest price) on-going! NBN 500/50 @ $57.99 for 6M, then $84.99 (also … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 07:56:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991249",
-          "url": "https://www.ozbargain.com.au/node/991249",
-          "title": "[PC, Steam] Deus Ex: Mankind Divided $4.49 @ Steam",
-          "summary": "The year is 2029, and mechanically augmented humans have now been deemed outcasts, living a life of complete and total segregation from the rest of society. Crime and acts of terror serve as a thin … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 05:12:15 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2027/01/pottery-barn-x-6666-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/pottery-barn-x-6666-sweepstakes.html",
+          "title": "Pottery Barn “x 6666” Sweepstakes",
+          "summary": "Don’t miss your chance at a Fort Worth getaway with custom boots, a private club dinner, and a $1,000 Visa gift card! GOOD LUCK! 🎉🤠 The post Pottery Barn “x 6666” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 17:00:57 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/sunny-wines-find-your-balance-sweepstakes-3-winners-3.html",
+          "url": "https://www.freebieshark.com/2027/01/sunny-wines-find-your-balance-sweepstakes-3-winners-3.html",
+          "title": "Sunny Wines “Find Your Balance” Sweepstakes (3 Winners)",
+          "summary": "Enter for your shot at a $450 fitness tracker gift card plus wellness gear from Sunny Wines! GOOD LUCK! 🎉💪 The post Sunny Wines “Find Your Balance” Sweepstakes (3 Winners) appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 16:00:42 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/amazon-premier-protein-coffeehouse-mocha-protein-shakes-12-pack-only-12-96.html",
+          "url": "https://www.freebieshark.com/2027/01/amazon-premier-protein-coffeehouse-mocha-protein-shakes-12-pack-only-12-96.html",
+          "title": "Amazon: Premier Protein Mocha Shakes 12-Pack – Only $12.96",
+          "summary": "Mocha fans, grab a 12-pack of Premier Protein shakes for just $12.96 with Subscribe & Save ☕ The post Amazon: Premier Protein Mocha Shakes 12-Pack – Only $12.96 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 15:45:23 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2027/01/possible-free-oxiclean-odor-blasters-laundry-spray.html",
           "url": "https://www.freebieshark.com/2027/01/possible-free-oxiclean-odor-blasters-laundry-spray.html",
           "title": "Possible FREE OxiClean Odor Blasters Laundry Spray",
@@ -729,42 +765,6 @@
           "title": "Penguin Random House “New Year, New Book” Sweepstakes",
           "summary": "A fresh stack of 10 new books could be yours this New Year! GOOD LUCK! 🎉📚 The post Penguin Random House “New Year, New Book” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 31 Dec 2026 00:00:46 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/free-2027-david-austin-handbook-of-roses.html",
-          "url": "https://www.freebieshark.com/2026/12/free-2027-david-austin-handbook-of-roses.html",
-          "title": "FREE 2027 David Austin Handbook of Roses",
-          "summary": "Plan your spring garden with a FREE 2027 David Austin Handbook of Roses 🌹 The post FREE 2027 David Austin Handbook of Roses appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:55:34 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/gambinos-trip-to-new-orleans-sweepstakes-2.html",
-          "url": "https://www.freebieshark.com/2026/12/gambinos-trip-to-new-orleans-sweepstakes-2.html",
-          "title": "Gambino’s “Trip to New Orleans” Sweepstakes",
-          "summary": "I would love to see some FreebieSharkers win a Mardi Gras trip for two to New Orleans! GOOD LUCK! 🎉🎆 The post Gambino’s “Trip to New Orleans” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 23:00:51 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/harry-potter-welcome-to-hogwarts-sweepstakes-28-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/harry-potter-welcome-to-hogwarts-sweepstakes-28-winners.html",
-          "title": "Harry Potter “Welcome to Hogwarts!” Sweepstakes (28 Winners)",
-          "summary": "One lucky winner will score a magical Harry Potter plush bundle plus in-game rewards! GOOD LUCK! 🎉✨ The post Harry Potter “Welcome to Hogwarts!” Sweepstakes (28 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Wed, 30 Dec 2026 22:00:08 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
