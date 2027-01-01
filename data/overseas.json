@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:10:20.742Z",
+  "generatedAt": "2027-01-01T19:10:32.222Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -174,6 +174,18 @@
           }
         },
         {
+          "externalId": "https://www.ozbargain.com.au/node/991279",
+          "url": "https://www.ozbargain.com.au/node/991279",
+          "title": "Botanika Blends 1kg Vegan Protein Powder (Apple Pie, Custard Cinnamon Donut, Golden Chai Latte) $34.99 @ ALDI (Special Buys)",
+          "summary": "Botanika Blends is back at Aldi! Great tasting (but not the cheapest) protein powders. ~25g protein per serve Flavours: Apple Pie, Golden Chai Latte, Custard Cinnamon Donut Made from organic pea … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 13:10:23 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991278",
           "url": "https://www.ozbargain.com.au/node/991278",
           "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store/OnePass) @ Bunnings",
@@ -227,18 +239,6 @@
           "title": "Single-Vineyard Adelaide Hills Pinot Noir 2026 6-Bottles Delivered $75 (RRP $180, $0 SA C&C) @ Bec Hardy Wines",
           "summary": "🍷 Knocked over two bottles of this at lunch recently when I really wasn't planning on drinking at all! That's how good it is. Honestly, the best Pinot Noir we've produced. 🍇 … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 09:39:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991254",
-          "url": "https://www.ozbargain.com.au/node/991254",
-          "title": "nbn 25/10 $38.99/M for 6-Months, 500/50 $57.99/M for 6-Months, eero 7 Router $0 After 18-Months (New Customers) @ Arctel",
-          "summary": "Thought we would enter the NY with the best NBN prices on offer once again! NBN 25/10 @ $38.99 for 6M, then $51.99 (still the cheapest price) on-going! NBN 500/50 @ $57.99 for 6M, then $84.99 (also … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 07:56:14 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,30 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2027/01/san-diego-bird-festival-galapagos-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/san-diego-bird-festival-galapagos-sweepstakes.html",
+          "title": "San Diego Bird Festival “Galapagos” Sweepstakes",
+          "summary": "This New Year, your dream Galapagos Islands trip for two could be one entry away. GOOD LUCK! 🎉✈️ The post San Diego Bird Festival “Galapagos” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 19:00:41 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/melissas-seasons-best-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/melissas-seasons-best-sweepstakes.html",
+          "title": "Melissa’s “Season’s Best” Sweepstakes",
+          "summary": "Enter once for your shot at a year’s worth of Dutch Yellow Potatoes! GOOD LUCK! 🎉🥔 The post Melissa’s “Season’s Best” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 18:00:18 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2027/01/pottery-barn-x-6666-sweepstakes.html",
           "url": "https://www.freebieshark.com/2027/01/pottery-barn-x-6666-sweepstakes.html",
           "title": "Pottery Barn “x 6666” Sweepstakes",
@@ -741,30 +765,6 @@
           "title": "Ride 509 “Polaris Snowmobile” Sweepstakes",
           "summary": "Winter just got wild with a shot at a brand-new 2027 Polaris Snowmobile! GOOD LUCK! 🎉❄️ The post Ride 509 “Polaris Snowmobile” Sweepstakes appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Thu, 31 Dec 2026 13:00:25 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/amazon-arizona-lemon-tea-12-pack-only-6-64.html",
-          "url": "https://www.freebieshark.com/2026/12/amazon-arizona-lemon-tea-12-pack-only-6-64.html",
-          "title": "Amazon: AriZona Lemon Tea 12-Pack – Only $6.64",
-          "summary": "Grab a 12-pack of AriZona Lemon Tea for just $6.64 shipped on Amazon 🍋 The post Amazon: AriZona Lemon Tea 12-Pack – Only $6.64 appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 12:05:29 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/penguin-random-house-new-year-new-book-sweepstakes.html",
-          "url": "https://www.freebieshark.com/2026/12/penguin-random-house-new-year-new-book-sweepstakes.html",
-          "title": "Penguin Random House “New Year, New Book” Sweepstakes",
-          "summary": "A fresh stack of 10 new books could be yours this New Year! GOOD LUCK! 🎉📚 The post Penguin Random House “New Year, New Book” Sweepstakes appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 00:00:46 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
