@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2027-01-01T07:10:22.657Z",
+  "generatedAt": "2027-01-01T09:10:22.902Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991313",
+          "url": "https://www.ozbargain.com.au/node/991313",
+          "title": "Nothing Ear (a) Wireless Buds - White US$39.32 (~A$60.81) AU Stock Delivered @ QualiTech Store AliExpress",
+          "summary": "Back with these previously popular earphones at a new all time low price for the colour white. This is shipping from Australia for faster delivery and stacks with 25% cashback at TopCashback. The … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 19:22:59 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991311",
+          "url": "https://www.ozbargain.com.au/node/991311",
+          "title": "Philips 2000 Series 6.2 Litre XL Airfryer $69 with Price Check ($64 with Pay Less) + Delivery ($0 C&C) @ The Good Guys",
+          "summary": "Further price-drop from the previous deal, most likely to compete with the MYER Deal Key Features Air fryer with 6.2 Litre capacity, 800g Fries capacity Variable temperature ranges up … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 18:39:47 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991304",
           "url": "https://www.ozbargain.com.au/node/991304",
@@ -68,7 +92,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991294",
           "url": "https://www.ozbargain.com.au/node/991294",
-          "title": "[PC, Steam] 70% off - Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
+          "title": "[PC, Steam] Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
           "summary": "New (official) all-time low for this game. Can be had for slightly cheaper at $24.70 AUD @ Gamivo (a grey market keyshop) with code DEALSGG at checkout - personally haven't had any issues with … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 14:32:14 +1100",
           "kindHint": "deal",
@@ -104,7 +128,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991278",
           "url": "https://www.ozbargain.com.au/node/991278",
-          "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store) @ Bunnings",
+          "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store/OnePass) @ Bunnings",
           "summary": "Smart plug to control devices and monitor power and energy use. Note this is the TP-Link Tapo P110 - the P100 does not monitor energy use. Be careful in store because the packaging looks … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 12:34:44 +1100",
           "kindHint": "deal",
@@ -131,18 +155,6 @@
           "title": "Duracell 9V Coppertop Batteries 2pk $7, 4pk $12.99 + Delivery ($0 C&C/ in-Store/ OnePass) @ Bunnings Warehouse",
           "summary": "Thanks to PriceHipster Duracell 9V 4pk $12.99 Happy New Year to All ]]>",
           "publishedAt": "Fri, 01 Jan 2027 10:57:08 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991266",
-          "url": "https://www.ozbargain.com.au/node/991266",
-          "title": "3M Command General Purpose 28 Hook Value Pack $19.99 Delivered (Was $36.99, Save $17) @ Costco (Membership Required)",
-          "summary": "Today only (01/01/2027) — Costco online has the 3M Command General Purpose 28 Hook Value Pack for $19.99 delivered, down from $36.99 (save $17, 46% off). Works out to about $0.71 per hook. Same … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 10:43:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "$10 off $200 Spend in 1 Transaction on Eligible Items with Mastercard @ Amazon AU",
           "summary": "Receive $10 off when you spend $200 or more in one transaction on eligible items on Amazon.com.au or in the Amazon app, use the promotion code MCAMZ10 at the checkout, and use an eligible Mastercard … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 00:06:51 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991236",
-          "url": "https://www.ozbargain.com.au/node/991236",
-          "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
-          "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. Update: received an email from them saying it was activated. … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
