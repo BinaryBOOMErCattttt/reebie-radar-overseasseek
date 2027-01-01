@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2027-01-01T05:10:19.527Z",
+  "generatedAt": "2027-01-01T07:10:22.657Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991304",
+          "url": "https://www.ozbargain.com.au/node/991304",
+          "title": "10% off TCN Restaurant, Pamper, Cinema, Deluxe, Google Play & Holiday & Hotel Gift Cards (In-Store Only) @ Woolworths",
+          "summary": "Credit to GCDB for the retailer information. Next week's upcoming Woolworths gift card deal! Gift Card Where is this gift card accepted? TCN Restaurant Restaurants (MCC 5812) … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 17:15:06 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991302",
+          "url": "https://www.ozbargain.com.au/node/991302",
+          "title": "Google AI Plus (400GB) $1.99/Month for 3 Months ($5.97 Total) @ Google One",
+          "summary": "Found this in my Google One offers today (1 January). To check if you’re eligible, sign in at https://one.google.com/upgrade and look for the Google AI Plus promotion. Includes: Gemini Helium … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 16:15:13 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991300",
+          "url": "https://www.ozbargain.com.au/node/991300",
+          "title": "Scrub Mommy Sponge $3.99 ($3.59 Sub & Save, RRP $5.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "Features: THE SPONGY SIDE FOR WIPING UP SPILLS: Scrub Mommy’s spongy ResoFoam side is perfect for creating a soapy lather and wiping up spills FIRM IN COLD WATER, SOFT IN WARM WATER: … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 15:32:40 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991299",
+          "url": "https://www.ozbargain.com.au/node/991299",
+          "title": "Oris Divers Sixty-Five 40mm Automatic Watch 01 733 7707 4053-07 8 20 18 $1,899 (Was $3,900) Delivered / C&C @ StarBuy",
+          "summary": "Swiss automatic diver money, but make it half price. This grey dial Divers Sixty-Five on steel bracelet is $1899 delivered, down from $3900 RRP, so $2001 stays in your pocket for the next bad … ]]>",
+          "publishedAt": "Fri, 01 Jan 2027 15:13:53 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991298",
           "url": "https://www.ozbargain.com.au/node/991298",
@@ -47,18 +95,6 @@
           "title": "HP 15.6\" Laptop: Intel Core Ultra 5-225U CPU, 24GB RAM, 512GB SSD, Intel iGPU $1029 Delivered @ Hub by Triforce",
           "summary": "Price seems decent with 24GB DDR5 ram. Price at Harvey Norman was around $1200 yesterday, now $2599 Brand HP Model 15-FD2085TU Colour Natural Silver Features Next Gen Ai Processor Brand … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 13:28:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991279",
-          "url": "https://www.ozbargain.com.au/node/991279",
-          "title": "Botanika Blends 1kg Vegan Protein Powder (Apple Pie, Custard Cinnamon Donut, Golden Chai Latte) $34.99 @ ALDI (Special Buys)",
-          "summary": "Botanika Blends is back at Aldi! Great tasting (but not the cheapest) protein powders. ~25g protein per serve Flavours: Apple Pie, Golden Chai Latte, Custard Cinnamon Donut Made from organic pea … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 13:10:23 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -203,42 +239,6 @@
           "title": "Free KFC Kwench with Minimum $10 Spend in App @ KFC",
           "summary": "From BBL game today. Free drink with $10 spend in app. Will update if exclusive to SA. May take up to 24 hours to show in the app. Update: received an email from them saying it was activated. … ]]>",
           "publishedAt": "Thu, 31 Dec 2026 20:55:48 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991235",
-          "url": "https://www.ozbargain.com.au/node/991235",
-          "title": "[iOS] FormClub Workout Tracker – Free Lifetime Ad Removal (Normally $2.99, First 1,000) @ Apple App Store",
-          "summary": "Hi OzBargain, Fardin here. I’m the Melbourne developer behind FormClub. OZBFORM removes ads permanently for free (normally $2.99) for the first 1,000 Australian Apple accounts that haven’t made … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 20:50:50 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991230",
-          "url": "https://www.ozbargain.com.au/node/991230",
-          "title": "Starter Box Subscription $199 + $2.49 Fees Delivered + Free Tomahawk Steak & Free Protein for Life @ Our Cow (New Subscribers)",
-          "summary": "Was looking into a few meat subscription services and came across what seems like a pretty decent deal with Our Cow. Currently offering a free Tomahawk steak with your first subscription box and … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 19:32:29 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991226",
-          "url": "https://www.ozbargain.com.au/node/991226",
-          "title": "[PC, Steam] Just Cause 3 $3.44 @ Steam",
-          "summary": "The Mediterranean republic of Medici is suffering under the brutal control of General Di Ravello, a dictator with an insatiable appetite for power. Enter Rico Rodriguez, a man on a mission to … ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 18:35:27 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
