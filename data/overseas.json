@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2027-01-02T01:10:17.955Z",
+  "generatedAt": "2027-01-02T02:23:22.816Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991365",
+          "url": "https://www.ozbargain.com.au/node/991365",
+          "title": "GWM Ora 5 Lux EV from $32,990 Driveaway @ GWM",
+          "summary": "Back on sale again with $1000 off for Driveaway until end of month. Been considering this for a while but would like to hear from other people who owns the car or have previously owned or tested … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 13:03:15 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991358",
+          "url": "https://www.ozbargain.com.au/node/991358",
+          "title": "Meguiar's Heavy Duty Multi-Purpose Cleaner 710 ml $12.90 (RRP $27.99) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
+          "summary": "Item Weight: 709 g Size: 709 ml (Pack of 1) Country of Origin: USA Features: Powerful Cleaning Performance: Quickly removes stubborn dirt, grease, grime, and built-up contaminants from … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 12:13:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991357",
+          "url": "https://www.ozbargain.com.au/node/991357",
+          "title": "Bandai Hobby SD Gundam EX-Standard 004 Wing Gundam Zero (EW) $7.95 (RRP $12.50) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
+          "summary": "SD sized Gundam on sale. Added to the pile as I haven't gotten this model yet. $6.95 @ HobbiesOnline but shipping is $7.26 to metro Syd (I don't think these guys have a C&C … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 12:11:19 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991350",
           "url": "https://www.ozbargain.com.au/node/991350",
@@ -47,6 +83,18 @@
           "title": "[WA] Free 5x 6-Week Dance Courses (Normally $108 ea) for New Customers Under 45 yrs of age - Help Keep Social Dancing Alive",
           "summary": "Social dancing only survives if each generation passes it on to the next. Our regulars have kept this dance floor alive for years — now we want their kids and grandkids on it too. Here's a … ]]>",
           "publishedAt": "Sat, 02 Jan 2027 09:31:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991341",
+          "url": "https://www.ozbargain.com.au/node/991341",
+          "title": "OXO Good Grips Prep Peeler 3-Piece Set $21.95 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
+          "summary": "OXO 3 peeler set includes: - Straight peeler - Serrated peeler - Julienne peeler ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 08:55:39 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -191,54 +239,6 @@
           "title": "Scrub Mommy Sponge $3.99 ($3.59 Sub & Save, RRP $5.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
           "summary": "Features: THE SPONGY SIDE FOR WIPING UP SPILLS: Scrub Mommy’s spongy ResoFoam side is perfect for creating a soapy lather and wiping up spills FIRM IN COLD WATER, SOFT IN WARM WATER: … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 15:32:40 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991299",
-          "url": "https://www.ozbargain.com.au/node/991299",
-          "title": "Oris Divers Sixty-Five 40mm Automatic Watch 01 733 7707 4053-07 8 20 18 $1,899 (Was $3,900) Delivered / C&C @ StarBuy",
-          "summary": "Swiss automatic diver money, but make it half price. This grey dial Divers Sixty-Five on steel bracelet is $1899 delivered, down from $3900 RRP, so $2001 stays in your pocket for the next bad … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 15:13:53 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991298",
-          "url": "https://www.ozbargain.com.au/node/991298",
-          "title": "BYD Atto 2 EV Dynamic $28,990, Premium $32,990 + On Road Costs @ BYD",
-          "summary": "Cheapest the BYD Atto 2 EV has been with a $3000 discount. Factory Bonus is deducted from the driveaway price at the time of purchase and is not redeemable for cash. ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 15:07:27 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991294",
-          "url": "https://www.ozbargain.com.au/node/991294",
-          "title": "[PC, Steam] Kingdom Come: Deliverance II $26.98 (Was $89.95) @ Steam",
-          "summary": "New (official) all-time low for this game. Can be had for slightly cheaper at $24.70 AUD @ Gamivo (a grey market keyshop) with code DEALSGG at checkout - personally haven't had any issues with … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 14:32:14 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991293",
-          "url": "https://www.ozbargain.com.au/node/991293",
-          "title": "$20 off Minimum $50 Spend for Adventure Club Members @ Anaconda",
-          "summary": "Targeted / account-based voucher — check your email (subject: \"haven’t seen you in a while\") or log in to see if it's attached to your Adventure Club account. Offer: $20 off next … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 14:23:50 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
