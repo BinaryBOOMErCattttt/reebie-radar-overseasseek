@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2027-01-02T03:10:21.442Z",
+  "generatedAt": "2027-01-02T05:10:20.316Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991383",
+          "url": "https://www.ozbargain.com.au/node/991383",
+          "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Min. Spend Online (WNBL27 Round 12) @ Hungry Jack's App",
+          "summary": "CLICK HERE FOR A FREE CHEESEBURGER! Read all the tips that the real MVP new2onlineshopping gives us for claiming your cheeseburger= Click here to view the info CODE WORD: … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 15:42:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991375",
+          "url": "https://www.ozbargain.com.au/node/991375",
+          "title": "[PC, GOG, Steam] Stellaris: Anniversary Portraits DLC Free @ Steam",
+          "summary": "Needs the base game currently $6.99 @ Steam, https://store.steampowered.com/app/281990/Stellaris/ RELEASE DATE: 9 May, 2017 Gog link: … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 14:56:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/824779",
           "url": "https://www.ozbargain.com.au/node/824779",
@@ -20,7 +44,7 @@
         {
           "externalId": "https://www.ozbargain.com.au/node/991367",
           "url": "https://www.ozbargain.com.au/node/991367",
-          "title": "[Android] Free: Kepto+ Lifetime Unlock (Was A$14.99), 420 Codes - Receipt & Warranty Tracker @ Kepto",
+          "title": "[iOS, Android] Free: Kepto+ Lifetime Unlock (Was A$14.99) - Receipt & Warranty Tracker @ Kepto",
           "summary": "Hey OzBargain, Rohan from Retriever Labs, I make Kepto. Back in November (https://www.ozbargain.com.au/node/982427) about 2,600 people on iPhone got Kepto+ for free, but only 495 on Android, because … ]]>",
           "publishedAt": "Sat, 02 Jan 2027 13:27:57 +1100",
           "kindHint": "deal",
@@ -114,11 +138,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991341",
-          "url": "https://www.ozbargain.com.au/node/991341",
-          "title": "OXO Good Grips Prep Peeler 3-Piece Set $21.95 + Delivery ($0 with Prime/ $59 Spend) @ Amazon AU",
-          "summary": "OXO 3 peeler set includes: - Straight peeler - Serrated peeler - Julienne peeler ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 08:55:39 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991338",
+          "url": "https://www.ozbargain.com.au/node/991338",
+          "title": "Scanpan STS Stainless Steel 2 Piece Covered Saucepan Set (16cm+20cm) $101.15 (RRP $299) Delivered @ Scanpan",
+          "summary": "Posting this as the below deal is marked as OOS/expired. https://www.ozbargain.com.au/node/991322 15% discount on first order gives the above price. Unable to get the link of the comment but full … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 07:22:00 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -126,11 +150,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991338",
-          "url": "https://www.ozbargain.com.au/node/991338",
-          "title": "Scanpan STS Stainless Steel 2 Piece Covered Saucepan Set (16cm+20cm) $101.15 (RRP $299) Delivered @ Scanpan",
-          "summary": "Posting this as the below deal is marked as OOS/expired. https://www.ozbargain.com.au/node/991322 15% discount on first order gives the above price. Unable to get the link of the comment but full … ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 07:22:00 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991335",
+          "url": "https://www.ozbargain.com.au/node/991335",
+          "title": "Gaming PC, Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB Gen4 NVMe, B650M Wi-Fi $2,949 + Del (Est. $26–$88) @ NexusPCs",
+          "summary": "Hi OzBargain, I’m from NexusPCs in WA. We’re offering our Ryzen 5 7500F and RX 9070 XT build with 32GB DDR5 and a 1TB Gen4 NVMe SSD for $2,949 plus delivery. How to get the 1TB build The link … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 03:20:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -215,30 +239,6 @@
           "title": "Philips 2000 Series 6.2 Litre XL Airfryer $69 with Price Check ($64 with Pay Less) + Delivery ($0 C&C) @ The Good Guys",
           "summary": "Further price-drop from the previous deal, most likely to compete with the MYER Deal Key Features Air fryer with 6.2 Litre capacity, 800g Fries capacity Variable temperature ranges up … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 18:39:47 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991304",
-          "url": "https://www.ozbargain.com.au/node/991304",
-          "title": "10% off TCN Restaurant, Pamper, Cinema, Deluxe, Google Play & Holiday & Hotel Gift Cards (In-Store Only) @ Woolworths",
-          "summary": "Credit to GCDB for the retailer information. Next week's upcoming Woolworths gift card deal! Gift Card Where is this gift card accepted? TCN Restaurant Restaurants (MCC 5812) … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 17:15:06 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991302",
-          "url": "https://www.ozbargain.com.au/node/991302",
-          "title": "Google AI Plus (400GB) $1.99/Month for 3 Months ($5.97 Total) @ Google One",
-          "summary": "Found this in my Google One offers today (1 January). To check if you’re eligible, sign in at https://one.google.com/upgrade and look for the Google AI Plus promotion. Includes: Gemini Helium … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 16:15:13 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
