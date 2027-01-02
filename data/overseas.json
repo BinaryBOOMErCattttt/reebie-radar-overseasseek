@@ -1,10 +1,34 @@
 {
-  "generatedAt": "2027-01-02T02:23:22.816Z",
+  "generatedAt": "2027-01-02T03:10:21.442Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.ozbargain.com.au/node/824779",
+          "url": "https://www.ozbargain.com.au/node/824779",
+          "title": "[Android] HappyCow - Premium Features Now Ad Supported @ Google Play Store",
+          "summary": "December 29th, 2023 Update from developer: Based on your feedback HappyCow is NOW FREE for all Android users! Previously, some features were only available to those who upgraded to the premium … ]]>",
+          "publishedAt": "Sat, 06 Jan 2024 13:50:28 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991367",
+          "url": "https://www.ozbargain.com.au/node/991367",
+          "title": "[Android] Free: Kepto+ Lifetime Unlock (Was A$14.99), 420 Codes - Receipt & Warranty Tracker @ Kepto",
+          "summary": "Hey OzBargain, Rohan from Retriever Labs, I make Kepto. Back in November (https://www.ozbargain.com.au/node/982427) about 2,600 people on iPhone got Kepto+ for free, but only 495 on Android, because … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 13:27:57 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
         {
           "externalId": "https://www.ozbargain.com.au/node/991365",
           "url": "https://www.ozbargain.com.au/node/991365",
@@ -18,11 +42,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991358",
-          "url": "https://www.ozbargain.com.au/node/991358",
-          "title": "Meguiar's Heavy Duty Multi-Purpose Cleaner 710 ml $12.90 (RRP $27.99) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
-          "summary": "Item Weight: 709 g Size: 709 ml (Pack of 1) Country of Origin: USA Features: Powerful Cleaning Performance: Quickly removes stubborn dirt, grease, grime, and built-up contaminants from … ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 12:13:26 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991364",
+          "url": "https://www.ozbargain.com.au/node/991364",
+          "title": "66% off Belong $59 160GB SIM Starter Pack for $20 In-store @ Coles ($19 via 5% Price Beat @ Officeworks)",
+          "summary": "$59/month plan now includes 220GB/mth for 6mths if activated by Mon 22nd Feb (bonus 60GB/mth) alternatively, for 2mths usage, activate on $39 40GB plan, currently $29 100GB for 6mths, by Mon 22nd … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 13:02:42 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -30,11 +54,11 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991357",
-          "url": "https://www.ozbargain.com.au/node/991357",
-          "title": "Bandai Hobby SD Gundam EX-Standard 004 Wing Gundam Zero (EW) $7.95 (RRP $12.50) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "SD sized Gundam on sale. Added to the pile as I haven't gotten this model yet. $6.95 @ HobbiesOnline but shipping is $7.26 to metro Syd (I don't think these guys have a C&C … ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 12:11:19 +1100",
+          "externalId": "https://www.ozbargain.com.au/node/991358",
+          "url": "https://www.ozbargain.com.au/node/991358",
+          "title": "Meguiar's Heavy Duty Multi-Purpose Cleaner 710 ml $12.90 (RRP $27.99) + Delivery ($0 Prime / $59 Spend) @ Amazon AU",
+          "summary": "Item Weight: 709 g Size: 709 ml (Pack of 1) Country of Origin: USA Features: Powerful Cleaning Performance: Quickly removes stubborn dirt, grease, grime, and built-up contaminants from … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 12:13:26 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -107,18 +131,6 @@
           "title": "Scanpan STS Stainless Steel 2 Piece Covered Saucepan Set (16cm+20cm) $101.15 (RRP $299) Delivered @ Scanpan",
           "summary": "Posting this as the below deal is marked as OOS/expired. https://www.ozbargain.com.au/node/991322 15% discount on first order gives the above price. Unable to get the link of the comment but full … ]]>",
           "publishedAt": "Sat, 02 Jan 2027 07:22:00 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991335",
-          "url": "https://www.ozbargain.com.au/node/991335",
-          "title": "Gaming PC, Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB Gen4 NVMe, B650M Wi-Fi $2,949 + Del (Est. $26–$88) @ NexusPCs",
-          "summary": "Hi OzBargain, I’m from NexusPCs in WA. We’re offering our Ryzen 5 7500F and RX 9070 XT build with 32GB DDR5 and a 1TB Gen4 NVMe SSD for $2,949 plus delivery. How to get the 1TB build The link … ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 03:20:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -227,18 +239,6 @@
           "title": "Google AI Plus (400GB) $1.99/Month for 3 Months ($5.97 Total) @ Google One",
           "summary": "Found this in my Google One offers today (1 January). To check if you’re eligible, sign in at https://one.google.com/upgrade and look for the Google AI Plus promotion. Includes: Gemini Helium … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 16:15:13 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991300",
-          "url": "https://www.ozbargain.com.au/node/991300",
-          "title": "Scrub Mommy Sponge $3.99 ($3.59 Sub & Save, RRP $5.95) + Delivery ($0 Prime/$59 Spend) @ Amazon AU",
-          "summary": "Features: THE SPONGY SIDE FOR WIPING UP SPILLS: Scrub Mommy’s spongy ResoFoam side is perfect for creating a soapy lather and wiping up spills FIRM IN COLD WATER, SOFT IN WARM WATER: … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 15:32:40 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
