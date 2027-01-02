@@ -1,16 +1,76 @@
 {
-  "generatedAt": "2027-01-01T23:10:18.736Z",
+  "generatedAt": "2027-01-02T01:10:17.955Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.ozbargain.com.au/node/991350",
+          "url": "https://www.ozbargain.com.au/node/991350",
+          "title": "Macpac Torlesse V2 Hiking Pack 50L $135 @ BCF",
+          "summary": "S2 and S3 size available. Original RRP A$399.99 Currently $279.99 on Macpac website. ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 10:58:26 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991348",
+          "url": "https://www.ozbargain.com.au/node/991348",
+          "title": "Peter Alexander Kids Grinch Boxed Set PJs $27.30 @ Peter Alexander",
+          "summary": "All boxed gift sets on sale including adults. Instore and online is same pricing. I managed to pick up the ladies long set for $27.30 yesterday, down from $130. Womens onesie … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 10:40:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991346",
+          "url": "https://www.ozbargain.com.au/node/991346",
+          "title": "Logitech MK295 Silent Wireless Keyboard Mouse Combo $28.00 @ Bing Lee",
+          "summary": "SilentTouch technology reduces keyboard and mouse noise by over 90%, Reliable 2.4 GHz wireless connection with a 10m range for seamless use Full-size keyboard with 8 shortcuts and a numpad for easy … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 10:14:41 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991344",
+          "url": "https://www.ozbargain.com.au/node/991344",
+          "title": "[WA] Free 5x 6-Week Dance Courses (Normally $108 ea) for New Customers Under 45 yrs of age - Help Keep Social Dancing Alive",
+          "summary": "Social dancing only survives if each generation passes it on to the next. Our regulars have kept this dance floor alive for years — now we want their kids and grandkids on it too. Here's a … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 09:31:37 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
           "externalId": "https://www.ozbargain.com.au/node/991338",
           "url": "https://www.ozbargain.com.au/node/991338",
           "title": "Scanpan STS Stainless Steel 2 Piece Covered Saucepan Set (16cm+20cm) $101.15 (RRP $299) Delivered @ Scanpan",
           "summary": "Posting this as the below deal is marked as OOS/expired. https://www.ozbargain.com.au/node/991322 15% discount on first order gives the above price. Unable to get the link of the comment but full … ]]>",
           "publishedAt": "Sat, 02 Jan 2027 07:22:00 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991335",
+          "url": "https://www.ozbargain.com.au/node/991335",
+          "title": "Gaming PC, Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB Gen4 NVMe, B650M Wi-Fi $2,949 + Del (Est. $26–$88) @ NexusPCs",
+          "summary": "Hi OzBargain, I’m from NexusPCs in WA. We’re offering our Ryzen 5 7500F and RX 9070 XT build with 32GB DDR5 and a 1TB Gen4 NVMe SSD for $2,949 plus delivery. How to get the 1TB build The link … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 03:20:16 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -179,66 +239,6 @@
           "title": "$20 off Minimum $50 Spend for Adventure Club Members @ Anaconda",
           "summary": "Targeted / account-based voucher — check your email (subject: \"haven’t seen you in a while\") or log in to see if it's attached to your Adventure Club account. Offer: $20 off next … ]]>",
           "publishedAt": "Fri, 01 Jan 2027 14:23:50 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991284",
-          "url": "https://www.ozbargain.com.au/node/991284",
-          "title": "[PC, Steam] Ghostrunner Game Bundle $11.60 @ Steam",
-          "summary": "Experience an electrifying cyber thrill ride with the Ghostrunner Game Bundle, featuring the adrenaline-pumping original Ghostrunner and its highly anticipated sequel, Ghostrunner 2. With this … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 13:54:16 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991282",
-          "url": "https://www.ozbargain.com.au/node/991282",
-          "title": "HP 15.6\" Laptop: Intel Core Ultra 5-225U CPU, 24GB RAM, 512GB SSD, Intel iGPU $1029 Delivered @ Hub by Triforce",
-          "summary": "Price seems decent with 24GB DDR5 ram. Price at Harvey Norman was around $1200 yesterday, now $2599 Brand HP Model 15-FD2085TU Colour Natural Silver Features Next Gen Ai Processor Brand … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 13:28:21 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991279",
-          "url": "https://www.ozbargain.com.au/node/991279",
-          "title": "Botanika Blends 1kg Vegan Protein Powder (Apple Pie, Custard Cinnamon Donut, Golden Chai Latte) $34.99 @ ALDI (Special Buys)",
-          "summary": "Botanika Blends is back at Aldi! Great tasting (but not the cheapest) protein powders. ~25g protein per serve Flavours: Apple Pie, Golden Chai Latte, Custard Cinnamon Donut Made from organic pea … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 13:10:23 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991278",
-          "url": "https://www.ozbargain.com.au/node/991278",
-          "title": "TP-Link Tapo P110 Mini Energy Monitoring Smart Plug $18.90 + Delivery (C&C/In-Store/OnePass) @ Bunnings",
-          "summary": "Smart plug to control devices and monitor power and energy use. Note this is the TP-Link Tapo P110 - the P100 does not monitor energy use. Be careful in store because the packaging looks … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 12:34:44 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
-          "externalId": "https://www.ozbargain.com.au/node/991277",
-          "url": "https://www.ozbargain.com.au/node/991277",
-          "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-          "summary": "New year, same me. Happy New Year OzB family. Here’s a SHiFT code for 5 loot keys for Wonderlands and the Borderlands looter shooters: SFXT3-BXHSB-33TT3-3TTB3-ZJ6FX Redeem in-game or at … ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 12:27:07 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -495,6 +495,18 @@
     {
       "sourceId": "rss-overseas",
       "items": [
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/the-beast-supercross-vip-trip-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/the-beast-supercross-vip-trip-sweepstakes.html",
+          "title": "The Beast “Supercross VIP Trip” Sweepstakes",
+          "summary": "Up for grabs: a VIP trip for two to the 2027 Supercross Finals plus $2,500 for travel and hotels, enter daily for your shot! GOOD LUCK! 🎉🏍️ The post The Beast “Supercross VIP Trip” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 00:00:18 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
         {
           "externalId": "https://www.freebieshark.com/2027/01/johny-bootlegger-speakeasy-sweepstakes-31-winners.html",
           "url": "https://www.freebieshark.com/2027/01/johny-bootlegger-speakeasy-sweepstakes-31-winners.html",
@@ -758,18 +770,6 @@
           "raw": {
             "source": "freebieshark"
           }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/valpak-puppy-bowl-sweepstakes-50-winners.html",
-          "url": "https://www.freebieshark.com/2026/12/valpak-puppy-bowl-sweepstakes-50-winners.html",
-          "title": "Valpak “Puppy Bowl” Sweepstakes (50 Winners)",
-          "summary": "A $100 e.l.f. gift card could be yours, and all it takes is a cute pet photo! GOOD LUCK! 🎉🐾 The post Valpak “Puppy Bowl” Sweepstakes (50 Winners) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 17:00:55 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
         }
       ]
     },
@@ -852,21 +852,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-          "title": "Hotdog Killer (Itch.io) Giveaway",
-          "summary": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-          "publishedAt": "2026-12-25 09:37:18",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$3.50",
-            "platforms": "PC, Itch.io"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
           "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
           "title": "Labyrinthine Dreams (Itch.io) Giveaway",
@@ -912,21 +897,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-          "title": "Liminal Lane (itch.io) Giveaway",
-          "summary": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-          "publishedAt": "2026-12-23 14:20:40",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$1.99",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
           "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
           "title": "Easy as Pi (Itch.io) Giveaway",
@@ -957,21 +927,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-          "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-          "title": "Liminal Space Holiday (Itch.io) Giveaway",
-          "summary": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-          "publishedAt": "2026-12-23 09:13:46",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$3.00",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
           "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
           "title": "Madness Inside (itch.io) Giveaway",
@@ -983,21 +938,6 @@
           "raw": {
             "source": "gamerpower",
             "worth": "$6.99",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
-          "externalId": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-          "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-          "title": "The Lost Painter (itchio) Giveaway",
-          "summary": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-          "publishedAt": "2026-12-23 08:07:10",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$2.99",
             "platforms": "PC, Itch.io, DRM-Free"
           }
         },
@@ -1347,21 +1287,6 @@
           }
         },
         {
-          "externalId": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-          "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-          "title": "Sleep Demon (Itchio) Giveaway",
-          "summary": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-          "publishedAt": "2026-07-01 20:24:19",
-          "kindHint": "freebie",
-          "categoryHint": "game",
-          "imageUrl": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-          "raw": {
-            "source": "gamerpower",
-            "worth": "$1.99",
-            "platforms": "PC, Itch.io, DRM-Free"
-          }
-        },
-        {
           "externalId": "https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys",
           "url": "https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys",
           "title": "Crystal Saga Nova: Free Gift Pack Keys",
@@ -1374,6 +1299,81 @@
             "source": "gamerpower",
             "worth": "N/A",
             "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway",
+          "url": "https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway",
+          "title": "Neverwinter: Cape of the Noble North Key Giveaway",
+          "summary": "Claim your free Neverwinter Cape of the Noble North key, unlock this cosmetic item, and explore Neverwinter in style.",
+          "publishedAt": "2026-06-08 15:28:34",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6a2717e22a61f.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
+          "url": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
+          "title": "007 First Light: Ops Radiant Outfit Key Giveaway",
+          "summary": "Redeem the 007 First Light: Ops Radiant Outfit Key to unlock the Ops Radiant outfit for 007. Please note this giveaway requires 5 ARP (Alienware Rewards Points) to claim a key. Fortunately, you can earn ARP daily for free.",
+          "publishedAt": "2026-05-27 12:27:07",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6a171b5b30add.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
+          "url": "https://www.gamerpower.com/open/world-of-tanks-blitz-welcome-bundle-steam-giveaway",
+          "title": "World of Tanks Blitz - Welcome Bundle (Steam) Giveaway",
+          "summary": "Claim your free World of Tanks Blitz - Welcome Bundle DLC via Steam until June 15 and unlock 500,000 credits, 1 Thunder and Lightning Rare camo certificate, plus 3 days of premium account.",
+          "publishedAt": "2026-05-10 08:14:42",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/6a0076b2a84f1.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Steam"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
+          "url": "https://www.gamerpower.com/open/without-a-hitch-ufo-hat-key-giveaway",
+          "title": "Without a Hitch UFO Hat Key Giveaway",
+          "summary": "Grab your free Without a Hitch UFO hat and show off your extraterrestrial style!",
+          "publishedAt": "2026-05-05 13:07:38",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69fa23daacfcb.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC"
+          }
+        },
+        {
+          "externalId": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "url": "https://www.gamerpower.com/open/arknights-endfield-gift-pack-key-giveaway",
+          "title": "Arknights: Endfield Gift Pack Key Giveaway",
+          "summary": "Claim your free Arknights: Endfield Gift Pack Key and unlock 5,000 T-Creds and 10 Intermediate Combat Records. Please note that 5 ARP (Arena Rewards Points) are required to claim this key.",
+          "publishedAt": "2026-04-17 11:51:50",
+          "kindHint": "freebie",
+          "categoryHint": "game",
+          "imageUrl": "https://www.gamerpower.com/offers/1b/69e2571643f8d.jpg",
+          "raw": {
+            "source": "gamerpower",
+            "worth": "N/A",
+            "platforms": "PC, Playstation 5, Android, iOS"
           }
         }
       ]
