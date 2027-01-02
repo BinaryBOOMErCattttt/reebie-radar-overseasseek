@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:10:24.568Z",
+  "generatedAt": "2027-01-02T17:10:22.137Z",
   "sourceId": "rss-overseas",
   "batches": [
     {
@@ -138,18 +138,6 @@
           }
         },
         {
-          "externalId": "https://www.ozbargain.com.au/node/991367",
-          "url": "https://www.ozbargain.com.au/node/991367",
-          "title": "[iOS, Android] Free: Kepto+ Lifetime Unlock (Was $14.99) - Receipt & Warranty Tracker @ Kepto",
-          "summary": "Hey OzBargain, Rohan from Retriever Labs, I make Kepto. Back in November (https://www.ozbargain.com.au/node/982427) about 2,600 people on iPhone got Kepto+ for free. Here's another round for … ]]>",
-          "publishedAt": "Sat, 02 Jan 2027 13:27:57 +1100",
-          "kindHint": "deal",
-          "categoryHint": "goods",
-          "raw": {
-            "source": "ozbargain"
-          }
-        },
-        {
           "externalId": "https://www.ozbargain.com.au/node/991365",
           "url": "https://www.ozbargain.com.au/node/991365",
           "title": "GWM Ora 5 Lux EV from $32,990 Driveaway @ GWM",
@@ -167,6 +155,18 @@
           "title": "66% off Belong $59 160GB SIM Starter Pack for $20 In-store @ Coles ($19 via 5% Price Beat @ Officeworks)",
           "summary": "$59/month plan now includes 220GB/mth for 6mths if activated by Mon 22nd Feb (bonus 60GB/mth) alternatively, for 2mths usage, activate on $39 40GB plan, currently $29 100GB for 6mths, by Mon 22nd … ]]>",
           "publishedAt": "Sat, 02 Jan 2027 13:02:42 +1100",
+          "kindHint": "deal",
+          "categoryHint": "goods",
+          "raw": {
+            "source": "ozbargain"
+          }
+        },
+        {
+          "externalId": "https://www.ozbargain.com.au/node/991354",
+          "url": "https://www.ozbargain.com.au/node/991354",
+          "title": "Geely Starray EM-i, EX2 & EX5 0.09% p.a. Comparison Rate 36-Month Finance Offer + Free 7 kW Charger/1,000 kWh Credit @ Geely",
+          "summary": "Geely STARRAY EM-i, EX2 & EX5 0.09% P.A COMPARISON RATE $0 deposit requirement for a 36-Month Term. + Free 7 kW EV Home Wall Charger (hardware only) OR 1,000 kWh Evie Public Charging … ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 11:57:22 +1100",
           "kindHint": "deal",
           "categoryHint": "goods",
           "raw": {
@@ -496,6 +496,42 @@
       "sourceId": "rss-overseas",
       "items": [
         {
+          "externalId": "https://www.freebieshark.com/2027/01/amazon-maruchan-instant-lunch-chicken-flavor-ramen-noodles-12-pack-only-5-04.html",
+          "url": "https://www.freebieshark.com/2027/01/amazon-maruchan-instant-lunch-chicken-flavor-ramen-noodles-12-pack-only-5-04.html",
+          "title": "Amazon: Maruchan Instant Lunch Chicken Ramen 12-Pack – Only $5.04",
+          "summary": "Stock up on easy lunches with this Maruchan ramen 12-pack, as low as $4.51 shipped on Amazon! 🍜 The post Amazon: Maruchan Instant Lunch Chicken Ramen 12-Pack – Only $5.04 appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 16:35:33 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/matchstick-tour-epic-pass-sweepstakes.html",
+          "url": "https://www.freebieshark.com/2027/01/matchstick-tour-epic-pass-sweepstakes.html",
+          "title": "Matchstick Tour “Epic Pass” Sweepstakes",
+          "summary": "Picture carving fresh powder all season long on a free Epic Pass, and that dream could be yours! GOOD LUCK! 🎉⛷ The post Matchstick Tour “Epic Pass” Sweepstakes appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 16:00:04 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
+          "externalId": "https://www.freebieshark.com/2027/01/free-wondercow-colostrum-gummies-sample.html",
+          "url": "https://www.freebieshark.com/2027/01/free-wondercow-colostrum-gummies-sample.html",
+          "title": "FREE WonderCow Colostrum Gummies Sample",
+          "summary": "Want to try colostrum gummies? Fill out a quick form to request a FREE WonderCow sample 🐮 The post FREE WonderCow Colostrum Gummies Sample appeared first on FreebieShark.com . ]]>",
+          "publishedAt": "Sat, 02 Jan 2027 15:20:21 +0000",
+          "kindHint": "freebie",
+          "categoryHint": "other",
+          "raw": {
+            "source": "freebieshark"
+          }
+        },
+        {
           "externalId": "https://www.freebieshark.com/2027/01/boating-safety-mag-test-your-aye-aye-q-sweepstakes.html",
           "url": "https://www.freebieshark.com/2027/01/boating-safety-mag-test-your-aye-aye-q-sweepstakes.html",
           "title": "Boating Safety Mag “Test Your Aye-Aye-Q” Sweepstakes",
@@ -729,42 +765,6 @@
           "title": "Macmillan “Booked for the New Year” Sweepstakes (30 Winners)",
           "summary": "A brand-new book could be yours just in time for the New Year! GOOD LUCK! 🎉📚 The post Macmillan “Booked for the New Year” Sweepstakes (30 Winners) appeared first on FreebieShark.com . ]]>",
           "publishedAt": "Fri, 01 Jan 2027 13:00:17 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2027/01/dunkin-free-hot-or-iced-coffee-through-january-3.html",
-          "url": "https://www.freebieshark.com/2027/01/dunkin-free-hot-or-iced-coffee-through-january-3.html",
-          "title": "Dunkin’: FREE Hot or Iced Coffee (Through January 3)",
-          "summary": "Start 2027 with a FREE hot or iced coffee at Dunkin' when you enter code FIRSTCUPOF2027 in the app by January 3 ☕ The post Dunkin’: FREE Hot or Iced Coffee (Through January 3) appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Fri, 01 Jan 2027 12:20:07 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/happy-new-year-from-freebieshark-16.html",
-          "url": "https://www.freebieshark.com/2026/12/happy-new-year-from-freebieshark-16.html",
-          "title": "Happy New Year from FreebieShark!",
-          "summary": "Well, 2026 is officially behind us, and 2027 is here! I want to take a moment to say THANK YOU […] The post Happy New Year from FreebieShark! appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 22:00:17 +0000",
-          "kindHint": "freebie",
-          "categoryHint": "other",
-          "raw": {
-            "source": "freebieshark"
-          }
-        },
-        {
-          "externalId": "https://www.freebieshark.com/2026/12/something-i-need-something-i-want-22.html",
-          "url": "https://www.freebieshark.com/2026/12/something-i-need-something-i-want-22.html",
-          "title": "Something I Need, Something I Want",
-          "summary": "Welcome to Something I Need, Something I Want! Here, you’ll find awesome deals on items you probably NEED around your […] The post Something I Need, Something I Want appeared first on FreebieShark.com . ]]>",
-          "publishedAt": "Thu, 31 Dec 2026 21:30:02 +0000",
           "kindHint": "freebie",
           "categoryHint": "other",
           "raw": {
